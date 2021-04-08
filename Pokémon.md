@@ -14,7 +14,7 @@ El Acronimo va hacer un varchar  y corresponde al apodo del pokémon
 
 * Descripcion 
 
-La Descripcion va hacer y  corresponde a la descripción del pokémon 
+La Descripcion va hacer varchar corresponde a la descripción del pokémon 
 
 * Tipo1
 
@@ -22,5 +22,5 @@ El Tipo1 corresponde a elemento principal que tiene cada pokémon y va hacer un 
  
 * Tipo2
 
-El Tipo2 corresponde a elemento secundario que puede tener un  pokémon y va a hacer un  enum
+El Tipo2 corresponde a elemento secundario que puede tener un  pokémon y tendrá  enum
 
