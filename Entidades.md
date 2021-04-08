@@ -14,13 +14,13 @@ Las entidades de la base de datos de PokemonDb son:
 
   [Villano](https://github.com/RubenGonz/PokemonDb/wiki/Villano)
 
-  Campeon_liga
+  [Campeon_liga](https://github.com/RubenGonz/PokemonDb/wiki/Campeon_liga)
 
-  Lider_gimnasio
+  [Lider_gimnasio](https://github.com/RubenGonz/PokemonDb/wiki/Lider_gimnas)
  
-  Alto_mando 
+  [Alto_mando]()
 
-  Entrenador_casual 
+  [Entrenador_casual]()
 
   Objeto_comun 
 
