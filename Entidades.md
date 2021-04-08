@@ -8,7 +8,7 @@ Las entidades de la base de datos de PokemonDb son:
 
   [Objeto](https://github.com/RubenGonz/PokemonDb/wiki/Objeto)
 
-  [Entrenador]()
+  [Entrenador](https://github.com/RubenGonz/PokemonDb/wiki/Entrenador)
 
   Estados
 
