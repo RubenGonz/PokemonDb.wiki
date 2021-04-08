@@ -1,1 +1,0 @@
-Los atributos  de esta  base de datos 
