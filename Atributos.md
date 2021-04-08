@@ -1,1 +1,1 @@
-Los atributos  de las entidades  de la base de datos de PokemonDb
+Los atributos  de esta  base de datos 
