@@ -6,7 +6,7 @@ Alto_mando es una de ellas y los atributos que tiene son :
 
 Id: Es un int que actúa como la primary key de la entidad entrenador.
 
-+Nombre 
+* Nombre 
 
 Nombre: Es un varchar con el que nos referimos al nombre del entrenador.
 
