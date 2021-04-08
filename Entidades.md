@@ -10,7 +10,7 @@ Las entidades de la base de datos de PokemonDb son:
 
   [Entrenador](https://github.com/RubenGonz/PokemonDb/wiki/Entrenador)
 
-  Estados
+  [Estados](https://github.com/RubenGonz/PokemonDb/wiki/Estados)
 
   Villano
 
