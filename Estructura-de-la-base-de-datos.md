@@ -1,1 +1,1 @@
-Aqui foto del modelo relacional
+![modelo Pokemon](https://drive.google.com/file/d/1c6dhqi0aEo4naXgsABzpkQxOWwBlnypN/view?usp=sharing)
