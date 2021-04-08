@@ -1,6 +1,7 @@
 Dentro de objetos tenemos varios tipos diferenciados que tratamos como otras entidades ( ISA):
 
 * Objetos_comunes
+
 Objetos_comunes: Es el tipo de objeto más habitual.
 
 * Objetos_claves
