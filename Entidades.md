@@ -4,15 +4,15 @@ Las entidades de la base de datos de PokemonDb son:
 
   [Características](https://github.com/RubenGonz/PokemonDb/wiki/Características)
 
-  Movimiento
+  [Movimiento](https://github.com/RubenGonz/PokemonDb/wiki/Movimiento)
 
-  Objeto
+  Objeto()
 
-  Entrenador
+  Entrenador()
 
-  Estados
+  Estados()
 
-  Villano 
+  Villano()
 
   Campeon_liga
 
