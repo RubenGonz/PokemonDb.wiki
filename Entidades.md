@@ -1,27 +1,27 @@
 Las entidades de la base de datos de PokemonDb son:
 
 
-  [Pokémon](https://github.com/RubenGonz/PokemonDb/wiki/Pokémon)
+  * [Pokémon](https://github.com/RubenGonz/PokemonDb/wiki/Pokémon)
 
-  [Características](https://github.com/RubenGonz/PokemonDb/wiki/Características)
+  * [Características](https://github.com/RubenGonz/PokemonDb/wiki/Características)
 
-  [Movimiento](https://github.com/RubenGonz/PokemonDb/wiki/Movimiento)
+  * [Movimiento](https://github.com/RubenGonz/PokemonDb/wiki/Movimiento)
 
-  [Objeto](https://github.com/RubenGonz/PokemonDb/wiki/Objeto)
+  * [Objeto](https://github.com/RubenGonz/PokemonDb/wiki/Objeto)
 
-  [Entrenador](https://github.com/RubenGonz/PokemonDb/wiki/Entrenador)
+  * [Entrenador](https://github.com/RubenGonz/PokemonDb/wiki/Entrenador)
 
-  [Estados](https://github.com/RubenGonz/PokemonDb/wiki/Estados)
+  * [Estados](https://github.com/RubenGonz/PokemonDb/wiki/Estados)
 
-  [Villano](https://github.com/RubenGonz/PokemonDb/wiki/Villano)
+  * [Villano](https://github.com/RubenGonz/PokemonDb/wiki/Villano)
 
-  [Campeon_liga](https://github.com/RubenGonz/PokemonDb/wiki/Campeon_liga)
+  * [Campeon_liga](https://github.com/RubenGonz/PokemonDb/wiki/Campeon_liga)
 
-  [Lider_gimnasio](https://github.com/RubenGonz/PokemonDb/wiki/Lider_gimnas)
+  * [Lider_gimnasio](https://github.com/RubenGonz/PokemonDb/wiki/Lider_gimnas)
  
-  [Alto_mando](https://github.com/RubenGonz/PokemonDb/wiki/Alto_mando)
+  * [Alto_mando](https://github.com/RubenGonz/PokemonDb/wiki/Alto_mando)
 
-  [Entrenador_casual](https://github.com/RubenGonz/PokemonDb/wiki/Entrenador_casual)
+  * [Entrenador_casual](https://github.com/RubenGonz/PokemonDb/wiki/Entrenador_casual)
 
   Objeto_comun 
 
