@@ -2,7 +2,7 @@ Dentro de la entidad Pokémon tenemos unos atributos que van hacer :
 
 * Numero_pokedex 
 
-El Numero_pokedex  va a hacer  int y va hacer  primay key y corresponde a la id que tiene el pokémon 
+El Numero_pokedex  va a hacer  int y va hacer también  primay key y corresponde a la id que tiene el pokémon 
 
 * Nombre 
 
