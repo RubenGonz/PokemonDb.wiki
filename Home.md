@@ -15,8 +15,7 @@ Pokémon , Características , Movimiento , Objeto , Entrenador , Estados ,Villan
 
 ***
 
-Los  [atributos](https://github.com/RubenGonz/PokemonDb/wiki/Atributos)   correspondes la propiedad de cada entidad 
-de esta base de datos 
+
 
 
   
