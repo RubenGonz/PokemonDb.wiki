@@ -1,3 +1,4 @@
+“Movimiento” es una entidad ..  y  tiene estos atributos:
 
 * Id
 
