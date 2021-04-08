@@ -18,9 +18,9 @@ Las entidades de la base de datos de PokemonDb son:
 
   [Lider_gimnasio](https://github.com/RubenGonz/PokemonDb/wiki/Lider_gimnas)
  
-  [Alto_mando]()
+  [Alto_mando](https://github.com/RubenGonz/PokemonDb/wiki/Alto_mando)
 
-  [Entrenador_casual]()
+  [Entrenador_casual](https://github.com/RubenGonz/PokemonDb/wiki/Entrenador_casual)
 
   Objeto_comun 
 
