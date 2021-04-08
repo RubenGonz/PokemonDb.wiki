@@ -11,3 +11,23 @@ Las entidades de la base de datos de PokemonDb son :
   Entrenador
 
   Estados
+
+  Villano 
+
+  Campeon_liga
+
+  Lider_gimnasio
+ 
+  Alto_mando 
+
+  Entrenador_casual 
+
+  Objeto_comun 
+
+  Objeto_clave
+
+  Maquina_tecnica 
+
+  Maquina_oculta 
+
+  Baya
