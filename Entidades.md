@@ -12,7 +12,7 @@ Las entidades de la base de datos de PokemonDb son:
 
   [Estados](https://github.com/RubenGonz/PokemonDb/wiki/Estados)
 
-  Villano
+  [Villano](https://github.com/RubenGonz/PokemonDb/wiki/Villano)
 
   Campeon_liga
 
