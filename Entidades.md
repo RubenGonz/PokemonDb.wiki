@@ -1,7 +1,8 @@
 Las entidades de la base de datos de PokemonDb son:
 
+* Entidades
+  * [Pokémon](https://github.com/RubenGonz/PokemonDb/wiki/Pokémon) 
 
-  * [Pokémon](https://github.com/RubenGonz/PokemonDb/wiki/Pokémon)
 
   * [Características](https://github.com/RubenGonz/PokemonDb/wiki/Características)
 
@@ -23,12 +24,12 @@ Las entidades de la base de datos de PokemonDb son:
 
   * [Entrenador_casual](https://github.com/RubenGonz/PokemonDb/wiki/Entrenador_casual)
 
-  Objeto_comun 
+  * Objeto_comun 
 
-  Objeto_clave
+  * Objeto_clave
 
-  Maquina_tecnica 
+  * Maquina_tecnica 
 
-  Maquina_oculta 
+  * Maquina_oculta 
 
-  Baya
+  * Baya
