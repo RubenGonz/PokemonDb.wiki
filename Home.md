@@ -12,6 +12,9 @@ Esta base de datos va a tener 14 [entidades](https://github.com/RubenGonz/Pokemo
 
 Pokémon , Características , Movimiento , Objeto , Entrenador , Estados ,Villano ,Campeon_liga ,Lider_gimnasio , Alto_mando , Entrenador_casual ,Objeto_comun , Objeto_clave, Maquina_tecnica , Maquina_oculta y Baya .
 
+
+***
+
 Los  [atributos](https://github.com/RubenGonz/PokemonDb/wiki/Atributos)   correspondes la propiedad de cada entidad 
 de esta base de datos 
 
