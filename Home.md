@@ -15,7 +15,10 @@ Pokémon , Características , Movimiento , Objeto , Entrenador , Estados ,Villan
 
 ***
 
+Modelo relacional 
+ha pasado por varias fases y esta es la versión mas avanzada aunque posiblemente cambien
 
+![modelo relacional](https://drive.google.com/file/d/1c6dhqi0aEo4naXgsABzpkQxOWwBlnypN/view?usp=sharing)
 
 
   
