@@ -42,4 +42,6 @@ pokémon de nuestro equipo.
 
 * Proposito 
 
+Es una descripcion del propósito que tiene el villano
+
 
