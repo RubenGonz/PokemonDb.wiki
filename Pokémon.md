@@ -1,3 +1,5 @@
+“Pokémon” es una entidad fuerte  y tiene estos atributos:
+
 Dentro de la entidad Pokémon tenemos unos atributos que van hacer : 
 
 * Numero_pokedex 
