@@ -1,4 +1,5 @@
 Dentro de objetos tenemos varios tipos diferenciados que tratamos como otras entidades ( ISA):
+
 Objeto_comun es una de ellas y los atributos que tiene son :
 
 * Id_objeto_comun 
