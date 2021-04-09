@@ -1,5 +1,5 @@
-* Home
-* Entidades
+* [Home](https://github.com/RubenGonz/PokemonDb/wiki)
+* [Entidades](https://github.com/RubenGonz/PokemonDb/wiki/Entidades)
   * [Pokémon](https://github.com/RubenGonz/PokemonDb/wiki/Pokémon)
   * [Características](https://github.com/RubenGonz/PokemonDb/wiki/Características)
   * [Movimiento](https://github.com/RubenGonz/PokemonDb/wiki/Movimiento)
@@ -11,9 +11,10 @@
   * [Lider_gimnasio](https://github.com/RubenGonz/PokemonDb/wiki/Lider_gimnas)
   * [Alto_mando](https://github.com/RubenGonz/PokemonDb/wiki/Alto_mando)
   * [Entrenador_casual](https://github.com/RubenGonz/PokemonDb/wiki/Entrenador_casual)
-  * Objeto_comun
-  * Objeto_clave
-  * Maquina_tecnica
-  * Maquina_oculta
-  * Baya
-* Estructura de la base de datos
+  * [Objeto_comun](https://github.com/RubenGonz/PokemonDb/wiki/Objeto_comun)
+  * [Objeto_clave](https://github.com/RubenGonz/PokemonDb/wiki/Objeto_clave)
+  * [Maquina_tecnica](https://github.com/RubenGonz/PokemonDb/wiki/Maquina_tecn)
+  * [Maquina_oculta](https://github.com/RubenGonz/PokemonDb/wiki/Maquina_oculta)
+  * [Baya](https://github.com/RubenGonz/PokemonDb/wiki/Baya)
+  * [Pokeball](https://github.com/RubenGonz/PokemonDb/wiki/Pokeball)
+* [Estructura de la base de datos](https://github.com/RubenGonz/PokemonDb/wiki/Estructura-de-la-base-de-datos)
