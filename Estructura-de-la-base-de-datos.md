@@ -1,1 +1,1 @@
-![modelo Pokemon](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/Modelo%20relacional%20Pokemon%20.png)
+![modelo Pokemon](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/Modelo%20Pokemon%20.png)
