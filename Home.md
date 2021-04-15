@@ -21,7 +21,7 @@ Modelo relacional
 ha pasado por varias fases y esta es la versión mas avanzada aunque posiblemente cambien
 
 
-![modelo relacional](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/Modelo%20relacional%20Pokemon%20.png)
+![modelo relacional](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/Modelo%20Pokemon%20.png)
 
 
 ***
