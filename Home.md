@@ -1,4 +1,4 @@
-# Bienvenidos a la wiki de la base de datos de Pokémon 
+# Bienvenidos a la wiki de  PokémonDb 
 
 ![POKEDEX](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/Pokedex.png)
 
