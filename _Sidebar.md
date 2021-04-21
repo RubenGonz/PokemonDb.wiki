@@ -1,6 +1,7 @@
 * [Home](https://github.com/RubenGonz/PokemonDb/wiki)
 * [App PokemonDb ](https://github.com/RubenGonz/PokemonDb/wiki/La-App-de-Pok%C3%A9monDb)
 * [Base de datos PokemonDb](https://github.com/RubenGonz/PokemonDb/wiki/PokemonDb-base-de-datos)
+* [Estructura de la base de datos](https://github.com/RubenGonz/PokemonDb/wiki/Estructura-de-la-base-de-datos)
 * [Entidades](https://github.com/RubenGonz/PokemonDb/wiki/Entidades)
   * [Pokémon](https://github.com/RubenGonz/PokemonDb/wiki/Pokémon)
   * [Características](https://github.com/RubenGonz/PokemonDb/wiki/Características)
@@ -19,4 +20,3 @@
   * [Maquina_oculta](https://github.com/RubenGonz/PokemonDb/wiki/Maquina_oculta)
   * [Baya](https://github.com/RubenGonz/PokemonDb/wiki/Baya)
   * [Pokeball](https://github.com/RubenGonz/PokemonDb/wiki/Pokeball)
-* [Estructura de la base de datos](https://github.com/RubenGonz/PokemonDb/wiki/Estructura-de-la-base-de-datos)
