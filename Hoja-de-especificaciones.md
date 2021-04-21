@@ -3,9 +3,6 @@ Las entidades de la base de datos de PokemonDb son:
 * Entidades
   * [Pokémon](https://github.com/RubenGonz/PokemonDb/wiki/Pokémon) 
 
-
-  * [Características](https://github.com/RubenGonz/PokemonDb/wiki/Características)
-
   * [Movimiento](https://github.com/RubenGonz/PokemonDb/wiki/Movimiento)
 
   * [Objeto](https://github.com/RubenGonz/PokemonDb/wiki/Objeto)
