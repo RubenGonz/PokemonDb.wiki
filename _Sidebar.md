@@ -1,5 +1,5 @@
 * [Home](https://github.com/RubenGonz/PokemonDb/wiki)
-* [App PokemonDb ](https://github.com/RubenGonz/PokemonDb/wiki/La-App-de-Pok%C3%A9monDb)
+* [Aplicación PokemonDb ](https://github.com/RubenGonz/PokemonDb/wiki/La-App-de-Pok%C3%A9monDb)
 * [Base de datos PokemonDb](https://github.com/RubenGonz/PokemonDb/wiki/PokemonDb-base-de-datos)
 * [Estructura de la base de datos](https://github.com/RubenGonz/PokemonDb/wiki/Estructura-de-la-base-de-datos)
 * [Hoja de especificaciones](https://github.com/RubenGonz/PokemonDb/wiki/Entidades)
