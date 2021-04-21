@@ -1,4 +1,7 @@
+Estas son las características que va a tener nuestra app para la base de datos de PokemonDb
 
+Indice 
 
-El objetivo de crear esta  App es poder utilizar  como consulta para la base de dato de PokemonDb
+****
+
 
