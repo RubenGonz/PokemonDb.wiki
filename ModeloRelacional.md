@@ -1,0 +1,1 @@
+![ModeloRelacional](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/ModeloRelacional.png)
