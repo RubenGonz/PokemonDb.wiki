@@ -2,6 +2,7 @@
 * [Aplicación PokemonDb ](https://github.com/RubenGonz/PokemonDb/wiki/La-App-de-Pok%C3%A9monDb)
 * [Base de datos PokemonDb](https://github.com/RubenGonz/PokemonDb/wiki/PokemonDb-base-de-datos)
 * [Estructura de la base de datos](https://github.com/RubenGonz/PokemonDb/wiki/Estructura-de-la-base-de-datos)
+* [Modelo Relaciona](https://github.com/RubenGonz/PokemonDb/wiki/ModeloRelacional)
 * [Hoja de especificaciones](https://github.com/RubenGonz/PokemonDb/wiki/Entidades)
   * [Entidad Pokémon](https://github.com/RubenGonz/PokemonDb/wiki/Pokémon)
   * [Entidad Movimiento](https://github.com/RubenGonz/PokemonDb/wiki/Movimiento)
