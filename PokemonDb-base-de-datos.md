@@ -7,14 +7,9 @@ El objetivo de crear base de datos es poder extraer información con resultados 
 
 **Pokémon , Características ,Estadisticas_base, Movimiento , Objeto , Entrenador , Estados ,Villano ,Campeon_liga ,Lider_gimnasio , Alto_mando , Entrenador_casual ,Objeto_comun , Objeto_clave, Maquina_tecnica , Maquina_oculta y Baya**.
 
-## **Modelo relacional**
+## **Estructura de la base de datos**
 
+  La Esctructura va a contener [modelo relacional]() , [paso a tabla]() y [normalizacion]()
  El modelo relacional a variado varias veces y esta es la mas avanzada 
 
-![modeloo relacional](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/ModeloRelacional.png)
-
-## **El paso a tabla**
- El paso a tabla a tenido unos cambios esta es la avanzada pero  posiblemente cambien
-
-![Paso a tabla ]()
 
