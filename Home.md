@@ -24,7 +24,7 @@ Pokémon  , Movimiento , Objeto , Entrenador , Estados ,Villano ,Campeon_liga ,L
 ha pasado por varias fases y esta es la versión mas avanzada aunque posiblemente cambien
 
 
-![modeloo relacional](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/Modelo%20Pokemon%20.png)
+![modeloo relacional](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/ModeloRelacional.png)
 
 
 
