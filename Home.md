@@ -13,12 +13,7 @@ Esta app tiene dos partes :
 * [Base de datos PokemonDb ](https://github.com/RubenGonz/PokemonDb/wiki/PokemonDb-base-de-datos)
 
 
-## 
-## Esta base de datos va a tener 13 [entidades](https://github.com/RubenGonz/PokemonDb/wiki/Entidades) que van hacer : 
 
-Pokémon  , Movimiento , Objeto , Entrenador , Estados ,Villano ,Campeon_liga ,Lider_gimnasio , Alto_mando , Entrenador_casual ,Objeto_comun , Objeto_clave, Maquina_tecnica , Maquina_oculta y Baya .
-
-***
 
 
 
