@@ -11,7 +11,7 @@ El objetivo de crear base de datos es poder extraer información con resultados 
 
  El modelo relacional a variado varias veces y esta es la mas avanzada 
 
-![modeloo relacional](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/Modelo%20Pokemon%20.png)
+![modeloo relacional](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/ModeloRelacional.png)
 
 ## **El paso a tabla**
  El paso a tabla a tenido unos cambios esta es la avanzada pero  posiblemente cambien
