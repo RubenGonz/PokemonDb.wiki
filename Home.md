@@ -10,25 +10,16 @@ Esta app tiene dos partes :
 * [App PokemonDb](https://github.com/RubenGonz/PokemonDb/wiki/La-App-de-PokémonDb)
 
 
-* [Base de datos PokemonDb ]()
+* [Base de datos PokemonDb ](https://github.com/RubenGonz/PokemonDb/wiki/PokemonDb-base-de-datos)
 
 
+## 
 ## Esta base de datos va a tener 13 [entidades](https://github.com/RubenGonz/PokemonDb/wiki/Entidades) que van hacer : 
 
 Pokémon  , Movimiento , Objeto , Entrenador , Estados ,Villano ,Campeon_liga ,Lider_gimnasio , Alto_mando , Entrenador_casual ,Objeto_comun , Objeto_clave, Maquina_tecnica , Maquina_oculta y Baya .
 
 ***
 
-## Modelo relacional 
-
-ha pasado por varias fases y esta es la versión mas avanzada aunque posiblemente cambien
-
-
-![modeloo relacional](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/ModeloRelacional.png)
-
-
-
-***
 
 
 
