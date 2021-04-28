@@ -1,4 +1,4 @@
-# Las entidades de la base de datos de PokemonDb son:
+
 
 ##   Entidades
 
