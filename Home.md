@@ -28,10 +28,11 @@ El objetivo de crear esta app es poder hacer consultas de una base de datos que 
 
    ####  Hoja de especificaciones  
 
+   La hoja de especificaciones contienen las entidades que van a estar en la base de datos 
   
    #### Estructura de la base de datos
  
-
+   La Esctructura contienen el modelo relacional , paso a tabla y normalizacion . 
 
 
 
