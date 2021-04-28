@@ -2,7 +2,7 @@
 
 ![POKEDEX](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/Pokedex.png)
 
-El objetivo de crear esta app es poder hacer consultas de una base de datos que  extraer información con resultados similares a los que te puede aportar una pokédex sobre un pokémon en específico, información sobre los distintos objetos del juego, datos sobre los movimientos que puede aprender un pokémon y sus efectos… 
+El objetivo de crear esta app es poder hacer consultas de la base de datos PokemonDb  que  extraer información  sobre  pokémon en específico, información sobre los distintos objetos del juego, datos sobre los movimientos que puede aprender un pokémon y sus efectos… 
 
 ***
  ### Esta app tiene dos partes :
