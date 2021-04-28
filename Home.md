@@ -12,8 +12,9 @@ El objetivo de crear esta app es poder hacer consultas de una base de datos que 
 
 * [Base de datos PokemonDb ](https://github.com/RubenGonz/PokemonDb/wiki/PokemonDb-base-de-datos)
 
-## App PokemonDb 
+## Aplicación PokemonDb 
 
+ #### Modo de intalaccion 
 
 
 ****
