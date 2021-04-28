@@ -5,6 +5,6 @@ ha pasado por varias fases y esta es la versión mas avanzada aunque posiblement
 
 ***
 # Paso a tabla 
-
+![Paso a tabla ](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/PasoATabla.png)
 ***
 # Nomalizacion
