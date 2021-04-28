@@ -18,7 +18,7 @@ El objetivo de crear esta app es poder hacer consultas de una base de datos que 
 
  #### Manual del Usuario 
 
- #### Caso de uso 
+ #### [Caso de uso](https://github.com/RubenGonz/PokemonDb/wiki/Caso-de-uso) 
 
 
 
