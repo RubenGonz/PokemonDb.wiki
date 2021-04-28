@@ -16,6 +16,11 @@ El objetivo de crear esta app es poder hacer consultas de una base de datos que 
 
  #### Modo de intalaccion 
 
+ #### Manual del Usuario 
+
+ #### Caso de uso 
+
+
 
 ****
 ## Base de datos PokemonDb
