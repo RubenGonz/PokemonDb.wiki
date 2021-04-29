@@ -3,34 +3,24 @@
 **_NOTA: Siga con atención estas instrucciones para asegurarse una instalación sin problemas de estos componentes_**
 
 
-**Requisitos minimos:**
+**Requisitos del programa**
 
-* Windows 
 
-  * Vista, Xp Home hacia delante 
-  * Pentium 4/Atthlon a 1,4Ghz
-  * 1Gb de Ram (2Gb recomendado)
-  * Compatible con sistemas de 64 bits
-  * 2 GB de espacio en el disco duro para que no haya ningún problema
+Para el correcto funcionamiento del programa es necesario tener cubiertos una serie de
+requisitos, tanto hardware como software.
 
-* Linux 
-  
-  * Procesador de 1,5 GHz
-  * 1Gb de Ram (2Gb recomendado)
-  * Compatible con sistemas de 64 bits
-  * 2 GB de espacio en el disco duro para que no haya ningún problema
+Los requisitos previos de software instalado para poder ejecutar el programa serían:
+> Máquina Virtual Java 1.4 o superior
 
-* Mac 
-  
-  * Os X 10.8 o posterior
-  * 1Gb de Ram (2Gb recomendado)
-  * 2 GB de espacio en el disco duro para que no haya ningún problema
+Los requisitos mínimos de hardware serían los siguientes:
+> Procesador, al menos, Pentium 166 MHz, PowerPC 160 MHz, o UltraSparc 166 MHz
 
-### INSTRUCCIONES DE INSTALACIÓN: 
+> Al menos 32 MB de memoria RAM
 
-* Windows
+Maquina virtual java 
 
-* Linux 
+http://www.java.com o http://www.java.com/es en español.
 
-* Mac 
+Para lanzar el programa, basta ejecutar el archivo de proceso por lotes .bat, para
+sistemas tipo Windows, o .sh para sistemas tipo Linux, arrancando el interfaz gráfico 
 
