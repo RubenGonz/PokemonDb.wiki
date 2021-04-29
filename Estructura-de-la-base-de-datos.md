@@ -3,7 +3,7 @@
 ##  Modelo relacional
 
 
-![ModeloRelacional](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/ModeloRelacional.png)
+![ModeloRelacional](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/ModeloRelacional.p)
 
 ***
 
