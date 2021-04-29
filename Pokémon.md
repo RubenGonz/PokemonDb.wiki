@@ -13,10 +13,7 @@ El nombre : Es un int que actúa como la primary key de la entidad pokémon.
 
 El Acronimo : Es un varchar con el que nombramos de otra forma a un pokémon.
 
-* Descripcion 
-
-La Descripcion  : Es un varchar que comenta algo sobre el pokémon.
-
+* Sexo : 
 
 * Tipo1 
 
