@@ -1,1 +1,0 @@
-Intalaccion tiene que ir como hacer la instalación 
