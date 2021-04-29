@@ -12,6 +12,7 @@
 | [Objeto_comun]() | [Objeto](https://github.com/RubenGonz/PokemonDb/wiki/Objeto) |
 | [Maquina](https://github.com/RubenGonz/PokemonDb/wiki/Maquina)  |  [Pokeball](https://github.com/RubenGonz/PokemonDb/wiki/Pokeball) |
 | [Estadistcas_Bases]() ||
+|  ||
 
 
 
