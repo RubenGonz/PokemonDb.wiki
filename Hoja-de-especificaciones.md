@@ -11,6 +11,7 @@
 | [Alto_mando](https://github.com/RubenGonz/PokemonDb/wiki/Alto_mando)  | [Entrenador_casual](https://github.com/RubenGonz/PokemonDb/wiki/Entrenador_casual)|
 | [Objeto_comun]() | [Objeto](https://github.com/RubenGonz/PokemonDb/wiki/Objeto) |
 | [Maquina](https://github.com/RubenGonz/PokemonDb/wiki/Maquina)  |  [Pokeball](https://github.com/RubenGonz/PokemonDb/wiki/Pokeball) |
-|  ||
+| [Estadistcas_Bases]() ||
+
 
 
