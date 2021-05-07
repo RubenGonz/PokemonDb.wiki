@@ -4,4 +4,3 @@
 Para acceder a esta aplicación solo tendremos que dirigirnos a [PokemonDb]() desde
 nuestro navegador web.
 
-A continuación descargaremos la aplicaccion 
