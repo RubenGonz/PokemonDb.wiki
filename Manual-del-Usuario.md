@@ -7,8 +7,12 @@ nuestro navegador web.
 
 ***
 
-Modo usuario
+## Modo usuario
+
+En el modo Usuario lo que se puede es hacer buscar por el pokemon sus estadisticas que tipo es , entrenadores , objectos etc. 
 
 
 ***
-modo admin
+## Modo Admin
+
+En el modo Admin lo que puedes hacer es modificar los datos que tiene el pokemon , entrenadores y o objectos etc.
