@@ -15,4 +15,4 @@ En el modo Usuario lo que se puede es hacer buscar por el pokemon sus estadistic
 ***
 ## Modo Admin
 
-En el modo Admin lo que puedes hacer es modificar los datos que tiene el pokemon , entrenadores y o objectos etc.
+En el modo Admin lo que puedes hacer es insertar,  modificar y eliminar  los datos que tiene el pokemon , entrenadores y o objectos etc.
