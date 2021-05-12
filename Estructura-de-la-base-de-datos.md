@@ -1,15 +1,13 @@
 ### En la estructura de la base de datos va a contener Modelo relacional, Paso a tabla y normalizacion .
 
 ##  Modelo relacional
-
-
-![ModeloRelacional](https://github.com/RubenGonz/PokemonDb/blob/main/ModeloRelacional.png)
+[Modelo relacional](https://github.com/RubenGonz/PokemonDb/wiki/Modelo-relacional)
 
 ***
 
 ##  Paso a tabla 
-![Paso a tabla ](https://github.com/RubenGonz/PokemonDb/blob/main/PasoATabla.png)
+[Paso a tabla](https://github.com/RubenGonz/PokemonDb/wiki/Paso-a-tabla)
 
 ***
 ##  Nomalizacion
-![Nomalizacion ](https://github.com/RubenGonz/PokemonDb/blob/main/PasoATabla.png)
+[Normalizacion](https://github.com/RubenGonz/PokemonDb/wiki/Nomalizacion)
