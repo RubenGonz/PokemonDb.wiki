@@ -15,7 +15,7 @@ Los requisitos previos de software instalado para poder ejecutar el programa ser
 Los requisitos mínimos de hardware serían los siguientes:
 > Procesador, al menos, Pentium 166 MHz, PowerPC 160 MHz, o UltraSparc 166 MHz
 
-> Al menos 32 MB de memoria RAM
+> Al menos 1,5 GB de memoria RAM
 
 Maquina virtual java 
 
