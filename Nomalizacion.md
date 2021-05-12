@@ -1,0 +1,1 @@
+![Nomalizacion ](https://github.com/RubenGonz/PokemonDb/blob/main/PasoATabla.png)
