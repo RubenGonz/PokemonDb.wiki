@@ -5,15 +5,20 @@ Para acceder a esta aplicación solo tendremos que dirigirnos a [PokemonDb](http
 nuestro navegador web  para descargar pokemonDb y utilizarlo 
 > Si no lo tiene instalado  dirigete a [PokemonDb intalaccion](https://github.com/RubenGonz/PokemonDb/wiki/MANUAL-DE--INSTALACIÓN)
 
-Como usar la aplicación :
 
-Tiene dos modo : 
- 
-> #### **Modo usuario**  
-
-> #### **Modo Admin**
 
 Uso de la aplicacíon  
 
-![imagen del menu principal](ghgfhf)
+![imagen del menu principal](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/Menu%20principal.png)
+
+como se ve en la imagen hay tres opciones al elegir :
+* Usuario 
+* Admin
+* Salir 
+
+  * El modo usuario te permite buscar por diferente opciones
+
+  * El modo Admin te permite insertar , eliminar y modificar por diferentes opciones
+
+  * La opcion salir te permite salir del programa como su nombre lo indica
 
