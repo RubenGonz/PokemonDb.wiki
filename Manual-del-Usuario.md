@@ -9,16 +9,11 @@ Como usar la aplicación :
 
 Tiene dos modo : 
  
-> ### **Modo usuario**  
+> #### **Modo usuario**  
 
-> ### **Modo Admin**
+> #### **Modo Admin**
 
-#### Como utilizar cada uno : 
-### Modo usuario
+Uso de la aplicacíon  
 
-En el Modo Usuario lo que se puede es hacer buscar  
+![imagen del menu principal](ghgfhf)
 
-
-### Modo Admin
-Para entar en el modo Admin tienes que  tener una clave para entrar 
-En el modo Admin se  puedes hacer es insertar,  modificar , eliminar y buscar   los datos que tiene el pokemon , entrenadores , objectos  ,etc.
