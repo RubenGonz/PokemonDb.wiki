@@ -10,12 +10,12 @@ Para el correcto funcionamiento del programa es necesario tener cubiertos una se
 requisitos, tanto hardware como software.
 
 Los requisitos previos de software instalado para poder ejecutar el programa serían:
-> Máquina Virtual Java 1.4 o superior
+> Máquina Virtual Java  7.0  o superior
 
 Los requisitos mínimos de hardware serían los siguientes:
-> Procesador, al menos, Pentium 166 MHz, PowerPC 160 MHz, o UltraSparc 166 MHz
+> Procesador, al menos , Procesador Intel Core  i3-5005U
 
-> Al menos 1,5 GB de memoria RAM
+> Al menos 2 GB de memoria RAM
 
 Maquina virtual java 
 
