@@ -9,6 +9,6 @@ El objetivo de crear base de datos es poder extraer información con resultados 
 
 ## **Estructura de la base de datos**
 
-  La Esctructura va a contener [Modelo relacional](https://github.com/RubenGonz/PokemonDb/wiki/Modelo-relac), [Paso a tabla](https://github.com/RubenGonz/PokemonDb/wiki/Paso-a-tabla) y [normalizacion]()
+  La Esctructura va a contener [Modelo relacional](https://github.com/RubenGonz/PokemonDb/wiki/Modelo-relac), [Paso a tabla](https://github.com/RubenGonz/PokemonDb/wiki/Paso-a-tabla) y [Normalizacion](https://github.com/RubenGonz/PokemonDb/wiki/Nomalizacion)
  
 
