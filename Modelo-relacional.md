@@ -19,3 +19,13 @@
 #### Pokemon conoce moviniento
 
 ![Pokemon conoce moviniento](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/pokemon%20moviniento.png)
+
+#### Isa objecto
+
+![isa objecto](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/isa%20objecto.png)
+
+#### Isa objecto
+![isa entrenador](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/isa%20entrenador.png)
+
+#### Modelo relaciona completo
+![Modelo Relaciona](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/Modelo%20Relacional.png)
