@@ -24,5 +24,6 @@ http://www.java.com o http://www.java.com/es en español.
 Para lanzar el programa, basta ejecutar el archivo de proceso por lotes .exe, para
 sistemas tipo Windows, o .run para sistemas tipo Linux y para Mac .doc arrancando el interfaz gráfico 
 
-
+ ### [Descargar PokemonDb](Actualmente no disponible)
+ _Actualmente no disponible_
 
