@@ -34,23 +34,23 @@ como se ve en la imagen hay 19 opciones al elegir :
 | Modo Busqueda |tecla|
 | ------------- | ------------- |
 | Un pokemon por su numero en la pokedex | 1|
-| un pokemon por su nombre | 2|
-| pokemons por su tipo   |3|
-|  la evolucion de un pokemon | 4 |
-| los pokemon de un entrenador  | 5|
-|  pokemons que tienen un movimiento | 6 |
-|  los pokemon que tiene un entrenador | 7| 
-| un entrenador por nombre  |8 |
-| un entrenador por sus pokemons |9 |
-| un entrenador por la cantidad de medallas que tiene  |10 |
-| los objectos que tiene un entrenador |11 |
-| movimiento por su nombre |12|
-| los movimientos que tiene un pokemon  |13 |
-| los movimientos por el estado que procova |14|
-| los moviminetos por su categoria  |15 |
-| un objeto por su nombre  |16|
-| objetos por el modo de obtencion  |17 |
-| una maquina por el movimiento que tiene |18|
+| Un pokemon por su nombre | 2|
+| Pokemons por su tipo   |3|
+| La evolucion de un pokemon | 4 |
+| Los pokemon de un entrenador  | 5|
+| Pokemons que tienen un movimiento | 6 |
+| Los pokemon que tiene un entrenador | 7| 
+| Un entrenador por nombre  |8 |
+| Un entrenador por sus pokemons |9 |
+| Un entrenador por la cantidad de medallas que tiene  |10 |
+| Los objectos que tiene un entrenador |11 |
+| Movimiento por su nombre |12|
+| Los movimientos que tiene un pokemon  |13 |
+| Los movimientos por el estado que procova |14|
+| Los moviminetos por su categoria  |15 |
+| Un objeto por su nombre  |16|
+| Objetos por el modo de obtencion  |17 |
+| Una maquina por el movimiento que tiene |18|
 | Salir  |19|
 
 
@@ -69,8 +69,32 @@ como se ve en la imagen hay 19 opciones al elegir :
 | Modificar  | 3  |
 | Salir  | 4 |
 
-  //Todo: insertar imagen de opcion insertar
+
+_Si eliges la opcion 1 que es insertar te aparecera un menu con distintas opciones para hacer inserciones_
 
 * Opción Insertar
 
-![Opcion Insertar](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/opcionInsertar.png)
+![Opcion Insertar]()
+
+| Opcion |Tecla|
+| ------------- | ------------- |
+| Insertar  | 1 |
+| Eliminar | 2 |
+| Modificar  | 3  |
+| Salir  | 4 |
+
+_Si eliges la opcion 2 que es insertar te aparecera un menu con distintas opciones para hacer inserciones_
+
+* Opción Eliminar
+
+![Opcion Eliminar]()
+
+| Opcion |Tecla|
+| ------------- | ------------- |
+| Insertar  | 1 |
+| Eliminar | 2 |
+| Modificar  | 3  |
+| Salir  | 4 |
+
+
+
