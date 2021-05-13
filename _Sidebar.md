@@ -5,5 +5,8 @@
   * [Caso de uso  ](https://github.com/RubenGonz/PokemonDb/wiki/Caso-de-uso)
 * [Base de datos PokemonDb](https://github.com/RubenGonz/PokemonDb/wiki/PokemonDb-base-de-datos)
   * [Estructura de la base de datos](https://github.com/RubenGonz/PokemonDb/wiki/Estructura-de-la-base-de-datos)
+    * [Modelo relacional](https://github.com/RubenGonz/PokemonDb/wiki/Modelo-relacional)
+    * [Paso a tabla](https://github.com/RubenGonz/PokemonDb/wiki/Paso-a-tabla)
+    * [Normalizacion](https://github.com/RubenGonz/PokemonDb/wiki/Nomalizacion)
   * [Hoja de especificaciones](https://github.com/RubenGonz/PokemonDb/wiki/Hoja-de-especificaciones)
     
