@@ -22,3 +22,24 @@ como se ve en la imagen hay tres opciones al elegir :
 
   * La opcion salir te permite salir del programa como su nombre lo indica
 
+* Modo usuario 
+  
+  * Opción Buscar un pokemon por su numero en la pokedex
+  * Opción Buscar un pokemon por su nombre
+  * Opción Buscar pokemons por su tipo
+  * Opción Buscar la evolucion de un pokemon
+  * Opción Buscar los pokemon de un entrenador
+  * Opción Buscar pokemons que tienen un movimiento
+  * Opción Buscar los pokemon que tiene un entrenador
+  * Opción Buscar un entrenador por nombre
+  * Opción Buscar un entrenador por sus pokemons
+  * Opción Buscar un entrenador por la cantidad de medallas que tiene
+  * Opción Buscar los objectos que tiene un entrenador
+  * Opción Buscar movimiento por su nombre
+  * Opción Buscar los movimientos que tiene un pokemon
+  * Opción Buscar los movimientos por el estado que procova
+  * Opción Buscar los moviminetos por su categoria
+  * Opción Buscar un objeto por su nombre
+  * Opción Buscar objetos por el modo de obtencion
+  * Opción Buscar una maquina por el movimiento que tiene
+  * Opción  Salir se refiere a volver al menu principal
