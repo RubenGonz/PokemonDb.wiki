@@ -13,7 +13,7 @@ Uso de la aplicacíon
 
 como se ve en la imagen hay tres opciones al elegir :
 
-para poder elegir la opcion pulse la tecla 1 para usuario , tecla 2 para admin y tecla 3 para salir
+para poder elegir una  opcion pulse la tecla 1 para usuario , tecla 2 para admin y tecla 3 para salir
 
 | Modo |Descripcion|
 | ------------- | ------------- |
@@ -25,9 +25,11 @@ para poder elegir la opcion pulse la tecla 1 para usuario , tecla 2 para admin y
 
   ![menuUsuario](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/menuUsuario.png)
 
-  * Opción Buscar un pokemon por su numero en la pokedex
-  * Opción Buscar un pokemon por su nombre
-  * Opción Buscar pokemons por su tipo
+como se ve en la imagen hay 19 opciones al elegir :
+
+para poder elegir una  opcion  pulse la tecla 1 Buscar un pokemon por su numero en la pokedex, tecla 2 Buscar un pokemon por su numero en la pokedex , tecla 4 Buscar un pokemon por su nombre , tecla 5 Buscar un pokemon por su nombre , tecla 6 Buscar pokemons por su tipo, tecla 3 para salir, tecla 3 para salir, tecla 3 para salir, tecla 3 para salir
+
+
   * Opción Buscar la evolucion de un pokemon
   * Opción Buscar los pokemon de un entrenador
   * Opción Buscar pokemons que tienen un movimiento
