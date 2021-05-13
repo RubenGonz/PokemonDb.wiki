@@ -28,26 +28,26 @@ para poder elegir una  opcion pulse la tecla 1 para usuario , tecla 2 para admin
 como se ve en la imagen hay 19 opciones al elegir :
 
 
-| Modo Busqueda |Descripcion|tecla|
-| ------------- | ------------- |------------- |
-| Un pokemon por su numero en la pokedex | te permite buscar por diferente opciones ||
-| un pokemon por su nombre | te permite buscar por diferente opciones  ||
-| pokemons por su tipo  | te permite buscar por diferente opciones  | |
-|  la evolucion de un pokemon | te permite buscar por diferente opciones  | |
-| los pokemon de un entrenador  | te permite buscar por diferente opciones  | |
-|  pokemons que tienen un movimiento | te permite buscar por diferente opciones  | |
-|  los pokemon que tiene un entrenador | te permite buscar por diferente opciones  | |
-| un entrenador por nombre  | te permite buscar por diferente opciones  | |
-|  un entrenador por sus pokemons | te permite buscar por diferente opciones  | |
-|  un entrenador por la cantidad de medallas que tiene | te permite buscar por diferente opciones  | |
-|  los objectos que tiene un entrenador | te permite buscar por diferente opciones  | |
-|  movimiento por su nombre | te permite buscar por diferente opciones  | |
-|  los movimientos que tiene un pokemon | te permite buscar por diferente opciones  | |
-| los movimientos por el estado que procova  | te permite buscar por diferente opciones  | |
-|  los moviminetos por su categoria | te permite buscar por diferente opciones  | |
-|  un objeto por su nombre | te permite buscar por diferente opciones  | |
-| objetos por el modo de obtencion  | te permite buscar por diferente opciones  | |
-|  Buscar una maquina por el movimiento que tiene | te permite buscar por diferente opciones  | |
+| Modo Busqueda ||tecla|
+| ------------- | ------------- |
+| Un pokemon por su numero en la pokedex  ||
+| un pokemon por su nombre | |
+| pokemons por su tipo   ||
+|  la evolucion de un pokemon |  |
+| los pokemon de un entrenador  | |
+|  pokemons que tienen un movimiento |  |
+|  los pokemon que tiene un entrenador |  |
+| un entrenador por nombre  | |
+|  un entrenador por sus pokemons | |
+|  un entrenador por la cantidad de medallas que tiene | |
+|  los objectos que tiene un entrenador |  |
+|  movimiento por su nombre |  |
+|  los movimientos que tiene un pokemon |  |
+| los movimientos por el estado que procova  |  |
+|  los moviminetos por su categoria | |
+|  un objeto por su nombre |  |
+| objetos por el modo de obtencion  | |
+|  Buscar una maquina por el movimiento que tiene | |
 |   Salir| te permite buscar por diferente opciones  | |
 
 
