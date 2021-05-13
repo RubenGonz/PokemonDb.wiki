@@ -7,13 +7,37 @@ la aplicación tiene como modelo mvc
 
 la aplicación va estar distribuida por lo siguiente : 
  
-api
+Api : 
+|  ||
+| ------------- |  ------------- |
+| Pokemon| PokemonEquipa |
+| Pokeball |  Objeto |
+| ObjetoComun |Movimiento |
+|  Maquina|Evolucion|
+| Estado |Estadisticas Base|
+|  Entrenador |Conoce|
+|Carateristicas|
 
 controller
+|  |
+| ------------- | 
+|PokemonController|
+|  |
 
 exception
+|  |
+| ------------- | 
+|PokemonExeption|
+|  |
 
 modelo
+|  |
+| ------------- | 
+|PokemonModelo|
+|  |
 
 vista
-
+|  |
+| ------------- | 
+|App|
+|  |
