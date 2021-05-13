@@ -27,26 +27,35 @@ para poder elegir una  opcion pulse la tecla 1 para usuario , tecla 2 para admin
 
 como se ve en la imagen hay 19 opciones al elegir :
 
-para poder elegir una  opcion  pulse la tecla 1 Buscar un pokemon por su numero en la pokedex, tecla 2 Buscar un pokemon por su numero en la pokedex , tecla 4 Buscar un pokemon por su nombre , tecla 5 Buscar un pokemon por su nombre , tecla 6 Buscar pokemons por su tipo, tecla 3 para salir, tecla 3 para salir, tecla 3 para salir, tecla 3 para salir
+
+| Modo Busqueda |Descripcion|tecla|
+| ------------- | ------------- |------------- |
+| Un pokemon por su numero en la pokedex | te permite buscar por diferente opciones ||
+| un pokemon por su nombre | te permite buscar por diferente opciones  ||
+|   | te permite buscar por diferente opciones  | |
+|   | te permite buscar por diferente opciones  | |
+|   | te permite buscar por diferente opciones  | |
+|   | te permite buscar por diferente opciones  | |
 
 
-  * Opción Buscar la evolucion de un pokemon
-  * Opción Buscar los pokemon de un entrenador
-  * Opción Buscar pokemons que tienen un movimiento
-  * Opción Buscar los pokemon que tiene un entrenador
-  * Opción Buscar un entrenador por nombre
-  * Opción Buscar un entrenador por sus pokemons
-  * Opción Buscar un entrenador por la cantidad de medallas que tiene
-  * Opción Buscar los objectos que tiene un entrenador
-  * Opción Buscar movimiento por su nombre
-  * Opción Buscar los movimientos que tiene un pokemon
-  * Opción Buscar los movimientos por el estado que procova
-  * Opción Buscar los moviminetos por su categoria
-  * Opción Buscar un objeto por su nombre
-  * Opción Buscar objetos por el modo de obtencion
-  * Opción Buscar una maquina por el movimiento que tiene
-  * Opción  Salir se refiere a volver al menu principal
-
+            System.out.println("2. Buscar un pokemon por su nombre");
+            System.out.println("3. Buscar pokemons por su tipo");
+            System.out.println("4. Buscar la evolucion de un pokemon");
+            System.out.println("5. Buscar los pokemon de un entrenador");
+            System.out.println("6. Buscar pokemons que tienen un movimiento");
+            System.out.println("7. Buscar los pokemon que tiene un entrenador");
+            System.out.println("8. Buscar un entrenador por nombre");
+            System.out.println("9. Buscar un entrenador por sus pokemons");
+            System.out.println("10. Buscar un entrenador por la cantidad de medallas que tiene");
+            System.out.println("11. Buscar los objectos que tiene un entrenador");
+            System.out.println("12. Buscar movimiento por su nombre");
+            System.out.println("13. Buscar los movimientos que tiene un pokemon");
+            System.out.println("14. Buscar los movimientos por el estado que procova");
+            System.out.println("15. Buscar los moviminetos por su categoria");
+            System.out.println("16. Buscar un objeto por su nombre");
+            System.out.println("17. Buscar objetos por el modo de obtencion");
+            System.out.println("18. Buscar una maquina por el movimiento que tiene");
+            System.out.println("19. Salir");
 * Modo Admin
 
  _Nota: Para entrar en modo Admin tienes que introducir una contraseña para comprobar si eres administrador_
