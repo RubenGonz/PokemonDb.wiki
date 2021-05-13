@@ -28,28 +28,31 @@ para poder elegir una  opcion pulse la tecla 1 para usuario , tecla 2 para admin
 como se ve en la imagen hay 19 opciones al elegir :
 
 
-| Modo Busqueda ||tecla|
+| Modo Busqueda |tecla|
 | ------------- | ------------- |
-| Un pokemon por su numero en la pokedex  ||
-| un pokemon por su nombre | |
-| pokemons por su tipo   ||
-|  la evolucion de un pokemon |  |
-| los pokemon de un entrenador  | |
-|  pokemons que tienen un movimiento |  |
-|  los pokemon que tiene un entrenador |  |
-| un entrenador por nombre  | |
-|  un entrenador por sus pokemons | |
-|  un entrenador por la cantidad de medallas que tiene | |
-|  los objectos que tiene un entrenador |  |
-|  movimiento por su nombre |  |
-|  los movimientos que tiene un pokemon |  |
-| los movimientos por el estado que procova  |  |
-|  los moviminetos por su categoria | |
-|  un objeto por su nombre |  |
-| objetos por el modo de obtencion  | |
-|  Buscar una maquina por el movimiento que tiene | |
-|   Salir| te permite buscar por diferente opciones  | |
+| Un pokemon por su numero en la pokedex | 1|
+| un pokemon por su nombre | 2|
+| pokemons por su tipo   |3|
+|  la evolucion de un pokemon | 4 |
+| los pokemon de un entrenador  | 5|
+|  pokemons que tienen un movimiento | 6 |
+|  los pokemon que tiene un entrenador | 7| 
+| un entrenador por nombre  |8 |
+| un entrenador por nombre  |8 |
+| un entrenador por nombre  |8 |
+| un entrenador por nombre  |8 |
 
+System.out.println("9. Buscar un entrenador por sus pokemons");
+            System.out.println("10. Buscar un entrenador por la cantidad de medallas que tiene");
+            System.out.println("11. Buscar los objectos que tiene un entrenador");
+            System.out.println("12. Buscar movimiento por su nombre");
+            System.out.println("13. Buscar los movimientos que tiene un pokemon");
+            System.out.println("14. Buscar los movimientos por el estado que procova");
+            System.out.println("15. Buscar los moviminetos por su categoria");
+            System.out.println("16. Buscar un objeto por su nombre");
+            System.out.println("17. Buscar objetos por el modo de obtencion");
+            System.out.println("18. Buscar una maquina por el movimiento que tiene");
+            System.out.println("19. Salir");
 
 * Modo Admin
 
