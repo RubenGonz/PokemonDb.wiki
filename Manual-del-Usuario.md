@@ -47,3 +47,20 @@ como se ve en la imagen hay tres opciones al elegir :
   * Opción  Salir se refiere a volver al menu principal
 
 * Modo Admin
+
+ _Nota: Para entrar en modo Admin tienes que introducir una contraseña para comprobar si eres administrador_
+
+![menuAdmin](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/menuAdmin.png)
+
+  * 1.Insertar
+    * Opción Insertar 
+  * 2.Eliminar
+    * Opción Eliminar
+  * 3.Modificar
+    * Opción Modificar
+  * 4.Salir
+    * Opción  Salir se refiere a volver al menu principal
+
+* Opción Insertar
+
+![Opcion Insertar](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/opcionInsertar.png)
