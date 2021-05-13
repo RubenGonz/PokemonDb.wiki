@@ -21,8 +21,8 @@ Maquina virtual java
 
 http://www.java.com o http://www.java.com/es en español.
 
-Para lanzar el programa, basta ejecutar el archivo de proceso por lotes .bat, para
-sistemas tipo Windows, o .sh para sistemas tipo Linux y para Mac .doc arrancando el interfaz gráfico 
+Para lanzar el programa, basta ejecutar el archivo de proceso por lotes .exe, para
+sistemas tipo Windows, o .run para sistemas tipo Linux y para Mac .doc arrancando el interfaz gráfico 
 
 
 
