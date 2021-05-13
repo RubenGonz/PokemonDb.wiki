@@ -32,16 +32,18 @@ como se ve en la imagen hay 19 opciones al elegir :
 | ------------- | ------------- |------------- |
 | Un pokemon por su numero en la pokedex | te permite buscar por diferente opciones ||
 | un pokemon por su nombre | te permite buscar por diferente opciones  ||
+| pokemons por su tipo  | te permite buscar por diferente opciones  | |
+|  la evolucion de un pokemon | te permite buscar por diferente opciones  | |
+| los pokemon de un entrenador  | te permite buscar por diferente opciones  | |
 |   | te permite buscar por diferente opciones  | |
 |   | te permite buscar por diferente opciones  | |
 |   | te permite buscar por diferente opciones  | |
 |   | te permite buscar por diferente opciones  | |
+|   | te permite buscar por diferente opciones  | |
+v
 
 
-            System.out.println("2. Buscar un pokemon por su nombre");
-            System.out.println("3. Buscar pokemons por su tipo");
-            System.out.println("4. Buscar la evolucion de un pokemon");
-            System.out.println("5. Buscar los pokemon de un entrenador");
+
             System.out.println("6. Buscar pokemons que tienen un movimiento");
             System.out.println("7. Buscar los pokemon que tiene un entrenador");
             System.out.println("8. Buscar un entrenador por nombre");
