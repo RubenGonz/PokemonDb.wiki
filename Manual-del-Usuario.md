@@ -24,11 +24,11 @@ para poder elegir una  opcion pulse la tecla 1 para usuario , tecla 2 para admin
 ***
 
 
-### Modo Usuario 
+## Modo Usuario 
 
   ![menuUsuario](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/menu%20Usuario.png)
 
-como se ve en la imagen hay 19 opciones al elegir :
+como se ve en la imagen hay 5 opciones al elegir :
 
 
 | Modo Busqueda |tecla|
@@ -77,6 +77,7 @@ Buscar por objecto :
 | Buscar Una maquina por el movimiento que tiene | 3|
 | Salir  |0|
 
+Buscar por movimiento : 
 
 ![Buscar  por movimiento](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/buscra%20movimiento.png)
 
@@ -89,10 +90,9 @@ Buscar por objecto :
 | Salir  |0|
 
 
-
 ***
 
-### Modo Admin
+## Modo Admin
 
  _Nota: Para entrar en modo Admin tienes que introducir una contraseña para comprobar si eres administrador_
 
@@ -103,11 +103,11 @@ Buscar por objecto :
 | Insertar  | 1 |
 | Eliminar | 2 |
 | Modificar  | 3  |
-| Salir  | 4 |
+| Salir  | 0 |
 
 
 
-*  Insertar
+Insertar :
 
 ![ Insertar](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/insertar.png)
 
@@ -120,7 +120,7 @@ Buscar por objecto :
 | Salir  | 0 |
 
 
-*  Eliminar
+Eliminar :
 
 ![Opcion Eliminar](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/eliminar.png)
 
@@ -132,7 +132,7 @@ Buscar por objecto :
 |  Eliminar  por movimiento | 4 |
 | Salir  | 0 |
 
-* Modificar
+Modificar:
 
 ![modificar](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/modificar.png)
 
