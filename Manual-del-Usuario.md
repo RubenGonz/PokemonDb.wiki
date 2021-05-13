@@ -26,32 +26,68 @@ para poder elegir una  opcion pulse la tecla 1 para usuario , tecla 2 para admin
 
 ### Modo Usuario 
 
-  ![menuUsuario](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/menuUsuario.png)
+  ![menuUsuario](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/menu%20Usuario.png)
 
 como se ve en la imagen hay 19 opciones al elegir :
 
 
 | Modo Busqueda |tecla|
 | ------------- | ------------- |
-| Un pokemon por su numero en la pokedex | 1|
-| Un pokemon por su nombre | 2|
-| Pokemons por su tipo   |3|
-| La evolucion de un pokemon | 4 |
-| Los pokemon de un entrenador  | 5|
-| Pokemons que tienen un movimiento | 6 |
-| Los pokemon que tiene un entrenador | 7| 
-| Un entrenador por nombre  |8 |
-| Un entrenador por sus pokemons |9 |
-| Un entrenador por la cantidad de medallas que tiene  |10 |
-| Los objectos que tiene un entrenador |11 |
-| Movimiento por su nombre |12|
-| Los movimientos que tiene un pokemon  |13 |
-| Los movimientos por el estado que procova |14|
-| Los moviminetos por su categoria  |15 |
-| Un objeto por su nombre  |16|
-| Objetos por el modo de obtencion  |17 |
-| Una maquina por el movimiento que tiene |18|
-| Salir  |19|
+| Buscar por pokemon | 1|
+| Buscar por entrenador |2|
+| Buscar por objecto  | 3 |
+| Buscar  por movimiento | 4|
+| Salir  |0|
+
+
+Buscar por pokemon : 
+
+![buscar pokemon](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/buscarPokemon.png)
+
+| Buscar  pokemon |tecla|
+| ------------- | ------------- |
+| Buscar Un pokemon por su numero en la pokedex | 1|
+| Buscar Un pokemon por su nombre  |2|
+| Buscar Pokemons por su tipo  | 3 |
+| Buscar Los pokemon de un entrenador | 4|
+| Buscar Pokemons que tienen un movimiento | 5|
+| Buscar Los pokemon que tiene un entrenador | 6|
+| Salir  |0|
+
+Buscar por entrenador : 
+
+![buscar entrenador](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/buscarentrenador.png)
+
+| buscar entrenador |tecla|
+| ------------- | ------------- |
+| Buscar Un entrenador por nombre| 1|
+| Buscar Un entrenador por sus pokemons  |2|
+| Buscar Un entrenador por la cantidad de medallas que tiene | 3|
+| Buscar Los objectos que tiene un entrenador| 4|
+| Salir  |0|
+
+Buscar por objecto :
+
+![buscar objecto](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/buscar%20objecto.png)
+
+| buscar objeto |tecla|
+| ------------- | ------------- |
+| Buscar Un objeto por su nombre| 1|
+| Buscar Objetos por el modo de obtencion |2|
+| Buscar Una maquina por el movimiento que tiene | 3|
+| Salir  |0|
+
+
+![Buscar  por movimiento](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/buscra%20movimiento.png)
+
+| Buscar  por movimiento |tecla|
+| ------------- | ------------- |
+| Buscar Movimiento por su nombre| 1|
+| Buscar Los movimientos que tiene un pokemon |2|
+| Buscar Los movimientos por el estado que procova | 3|
+|Buscar Los moviminetos por su categoria|4|
+| Salir  |0|
+
 
 
 ***
@@ -70,31 +106,42 @@ como se ve en la imagen hay 19 opciones al elegir :
 | Salir  | 4 |
 
 
-_Si eliges la opcion 1 que es insertar te aparecera un menu con distintas opciones para hacer inserciones_
 
-* Opción Insertar
+*  Insertar
 
-![Opcion Insertar]()
+![ Insertar](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/insertar.png)
 
-| Opcion |Tecla|
+| Insertar |Tecla|
 | ------------- | ------------- |
-| Insertar  | 1 |
-| Eliminar | 2 |
-| Modificar  | 3  |
-| Salir  | 4 |
+| Insertar por pokemon  | 1 |
+| Insertar por entrenador| 2 |
+| Insertar por objecto | 3  |
+| Insertar  por movimiento | 4 |
+| Salir  | 0 |
 
-_Si eliges la opcion 2 que es insertar te aparecera un menu con distintas opciones para hacer inserciones_
 
-* Opción Eliminar
+*  Eliminar
 
-![Opcion Eliminar]()
+![Opcion Eliminar](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/eliminar.png)
 
-| Opcion |Tecla|
+|  Eliminar |Tecla|
 | ------------- | ------------- |
-| Insertar  | 1 |
-| Eliminar | 2 |
-| Modificar  | 3  |
-| Salir  | 4 |
+|  Eliminar por pokemon  | 1 |
+|  Eliminar por entrenador| 2 |
+|  Eliminar por objecto | 3  |
+|  Eliminar  por movimiento | 4 |
+| Salir  | 0 |
 
+* Modificar
+
+![modificar](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/modificar.png)
+
+| Modificar |Tecla|
+| ------------- | ------------- |
+| Modificar por pokemon  | 1 |
+| Modificar por entrenador| 2 |
+| Modificar por objecto | 3  |
+| Modificar  por movimiento | 4 |
+| Salir  | 0 |
 
 
