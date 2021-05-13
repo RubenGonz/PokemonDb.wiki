@@ -13,17 +13,19 @@ Uso de la aplicacíon
 
 como se ve en la imagen hay tres opciones al elegir :
 * Usuario 
+   * El modo usuario te permite buscar por diferente opciones
 * Admin
-* Salir 
-
-  * El modo usuario te permite buscar por diferente opciones
-
   * El modo Admin te permite insertar , eliminar y modificar por diferentes opciones
-
+* Salir 
   * La opcion salir te permite salir del programa como su nombre lo indica
 
+
+
+
 * Modo usuario 
-  
+
+  ![menuUsuario](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/menuUsuario.png)
+
   * Opción Buscar un pokemon por su numero en la pokedex
   * Opción Buscar un pokemon por su nombre
   * Opción Buscar pokemons por su tipo
