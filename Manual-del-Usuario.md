@@ -15,13 +15,11 @@ como se ve en la imagen hay tres opciones al elegir :
 
 para poder elegir la opcion pulse la tecla 1 para usuario , tecla 2 para admin y tecla 3 para salir
 
-* Usuario 
-   * El modo usuario te permite buscar por diferente opciones de la pokedex
-* Admin
-  * El modo Admin te permite insertar , eliminar y modificar por diferentes opciones de la pokedex 
-* Salir 
-  * La opcion salir te permite salir del programa como su nombre lo indica
-  
+| Modo |Descripcion|
+| ------------- | ------------- |
+|  Usuario  |El modo usuario te permite buscar por diferente opciones |
+| Admin | El modo Admin te permite insertar , eliminar y modificar por diferentes opciones   |
+| Salir  | La opcion salir te permite salir del programa como su nombre lo indica  |
 
 * Modo usuario 
 
