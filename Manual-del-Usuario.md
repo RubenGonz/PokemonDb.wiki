@@ -43,3 +43,5 @@ como se ve en la imagen hay tres opciones al elegir :
   * Opción Buscar objetos por el modo de obtencion
   * Opción Buscar una maquina por el movimiento que tiene
   * Opción  Salir se refiere a volver al menu principal
+
+* Modo Admin
