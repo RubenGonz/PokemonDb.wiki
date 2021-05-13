@@ -21,7 +21,10 @@ para poder elegir una  opcion pulse la tecla 1 para usuario , tecla 2 para admin
 | Admin | El modo Admin te permite insertar , eliminar y modificar por diferentes opciones   |
 | Salir  | La opcion salir te permite salir del programa como su nombre lo indica  |
 
-* Modo usuario 
+***
+
+
+### Modo Usuario 
 
   ![menuUsuario](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/menuUsuario.png)
 
@@ -38,36 +41,35 @@ como se ve en la imagen hay 19 opciones al elegir :
 |  pokemons que tienen un movimiento | 6 |
 |  los pokemon que tiene un entrenador | 7| 
 | un entrenador por nombre  |8 |
-| un entrenador por nombre  |8 |
-| un entrenador por nombre  |8 |
-| un entrenador por nombre  |8 |
+| un entrenador por sus pokemons |9 |
+| un entrenador por la cantidad de medallas que tiene  |10 |
+| los objectos que tiene un entrenador |11 |
+| movimiento por su nombre |12|
+| los movimientos que tiene un pokemon  |13 |
+| los movimientos por el estado que procova |14|
+| los moviminetos por su categoria  |15 |
+| un objeto por su nombre  |16|
+| objetos por el modo de obtencion  |17 |
+| una maquina por el movimiento que tiene |18|
+| Salir  |19|
 
-System.out.println("9. Buscar un entrenador por sus pokemons");
-            System.out.println("10. Buscar un entrenador por la cantidad de medallas que tiene");
-            System.out.println("11. Buscar los objectos que tiene un entrenador");
-            System.out.println("12. Buscar movimiento por su nombre");
-            System.out.println("13. Buscar los movimientos que tiene un pokemon");
-            System.out.println("14. Buscar los movimientos por el estado que procova");
-            System.out.println("15. Buscar los moviminetos por su categoria");
-            System.out.println("16. Buscar un objeto por su nombre");
-            System.out.println("17. Buscar objetos por el modo de obtencion");
-            System.out.println("18. Buscar una maquina por el movimiento que tiene");
-            System.out.println("19. Salir");
 
-* Modo Admin
+***
+
+### Modo Admin
 
  _Nota: Para entrar en modo Admin tienes que introducir una contraseña para comprobar si eres administrador_
 
 ![menuAdmin](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/menuAdmin.png)
 
-  * 1.Insertar
-    * Opción Insertar 
-  * 2.Eliminar
-    * Opción Eliminar
-  * 3.Modificar
-    * Opción Modificar
-  * 4.Salir
-    * Opción  Salir se refiere a volver al menu principal
+| Opcion |Tecla|
+| ------------- | ------------- |
+| Insertar  | 1 |
+| Eliminar | 2 |
+| Modificar  | 3  |
+| Salir  | 4 |
+
+  //Todo: insertar imagen de opcion insertar
 
 * Opción Insertar
 
