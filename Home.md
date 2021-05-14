@@ -14,22 +14,22 @@ El objetivo de crear esta app es poder hacer consultas de la base de datos Pokem
 
 ## Aplicación PokemonDb 
 
- #### [Modo de intalacion](https://github.com/RubenGonz/PokemonDb/wiki/MANUAL-DE--INSTALACI%C3%93N) 
+ #### [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/configuraciones.png" width="12%"  > Modo de intalacion <img/>](https://github.com/RubenGonz/PokemonDb/wiki/Manual-de-intalacion) 
 
- #### [Manual del Usuario](https://github.com/RubenGonz/PokemonDb/wiki/Manual-del-Usuario)
+ #### [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/manual.png" width="12%"  > Manual del Usuario <img/>](https://github.com/RubenGonz/PokemonDb/wiki/Manual-del-Usuario)
  
- #### [Estructura de la App](https://github.com/RubenGonz/PokemonDb/wiki/Caso-de-uso)
+ #### [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/diagrama.png" width="12%"  > Estructura de la App <img/>](https://github.com/RubenGonz/PokemonDb/wiki/Caso-de-uso)
  En lo que nos vamos  a apoyar al usar  la aplicacion PokemonDb
 
 ****
 
 ## Base de datos PokemonDb
 
-   ####  [Hoja de especificaciones](https://github.com/RubenGonz/PokemonDb/wiki/Hoja-de-especificaciones) 
+   ####  [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/especificacion.png" width="12%"  > Hoja de especificaciones <img/>](https://github.com/RubenGonz/PokemonDb/wiki/Hoja-de-especificaciones) 
 
    La hoja de especificaciones contienen las entidades que van a estar en la base de datos 
   
-   #### [Estructura de la base de datos](https://github.com/RubenGonz/PokemonDb/wiki/Estructura-de-la-base-de-datos)
+   #### [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/estructura-de-la-jerarquia.png" width="12%"  > Estructura de la base de datos <img/>](https://github.com/RubenGonz/PokemonDb/wiki/Estructura-de-la-base-de-datos)
  
    La Esctructura contienen el modelo relacional , paso a tabla y normalizacion . 
 
