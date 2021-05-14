@@ -7,10 +7,10 @@ El objetivo de crear esta app es poder hacer consultas de la base de datos Pokem
 ***
  ### Esta app tiene dos partes :
 
-* [App PokemonDb](https://github.com/RubenGonz/PokemonDb/wiki/La-App-de-PokémonDb)
+[<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/app.png" width="12%"  > App PokemonDb <img/>](https://github.com/RubenGonz/PokemonDb/wiki/La-App-de-PokémonDb)
 
 
-* [Base de datos PokemonDb ](https://github.com/RubenGonz/PokemonDb/wiki/PokemonDb-base-de-datos)
+[<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/dato.png" width="12%"  > Base de datos PokemonDb <img/> ](https://github.com/RubenGonz/PokemonDb/wiki/PokemonDb-base-de-datos)
 
 ## Aplicación PokemonDb 
 
