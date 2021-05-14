@@ -2,11 +2,11 @@
 
 #### Entenador equipa objecto
 
-![entrenador objecto](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/entrenador%20objecto.png)
+![entrenador objecto](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/entrenador%20objeto.png)
 
 #### Movimientos provoca estado 
 
-![Movimientos provoca estado ](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/movimientos%20estados.png)
+![Movimientos provoca estado ](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/moviminento%20estado.png)
 
 #### Objecto  equipa  pokemon
 
