@@ -2,7 +2,7 @@
 
 Las consultas pueden ser de buscar a eliminar , insertar  y modificar .
 
-la aplicación tiene como modelo mvc 
+la aplicación tiene com el patron  mvc 
 
 
 la aplicación va estar distribuida por lo siguiente : 
@@ -19,6 +19,7 @@ Api :
 > |Carateristicas|
 
 controller
+Este componente es el que responde a la interacción (eventos) que hace el usuario en la interfaz y realiza las peticiones al modelo para pasar estos a la vista. 
 > PokemonController
 
 
@@ -26,11 +27,11 @@ exception
 > PokemonException
 
 modelo
-
+Es donde esta toda la lógica del negocio, la representación de todo el sistema incluido la interacción con una base de datos, si es que el programa asi lo requiere.
 > PokemonModelo
 
 
 vista
-
+Representa la interfaz de usuario y todas las herramientas con las cuales el usario hace uso del programa.
 > App
 
