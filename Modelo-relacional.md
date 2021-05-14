@@ -10,15 +10,15 @@
 
 #### Objecto  equipa  pokemon
 
-![Objecto  equipa  pokemon](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/objecto%20pokemon.png)
+![Objecto  equipa  pokemon](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/objecto%20pokemon.png)
 
 #### Pokemon tiene caracteristicas
 
-![Pokemon tiene caracteristicas](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/pokemon%20caracteristicas.png)
+![Pokemon tiene caracteristicas](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/pokemon%20carateristicas.png)
 
 #### Pokemon conoce moviniento
 
-![Pokemon conoce moviniento](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/pokemon%20moviniento.png)
+![Pokemon conoce moviniento](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/pokemon%20movimiento.png)
 
 #### Isa objecto
 
