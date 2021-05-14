@@ -3,7 +3,7 @@
 **_NOTA: Siga con atención estas instrucciones para asegurarse una instalación sin problemas de estos componentes_**
 
 
-**Requisitos del programa**
+**Pre-requisitos :**
 
 
 Para el correcto funcionamiento del programa es necesario tener cubiertos una serie de
@@ -20,6 +20,9 @@ Los requisitos mínimos de hardware serían los siguientes:
 Maquina virtual java 
 
 http://www.java.com o http://www.java.com/es en español.
+
+Instalación de maquina virtual java 
+
 
 Para lanzar el programa, basta ejecutar el archivo de proceso por lotes .exe, para
 sistemas tipo Windows, o .run para sistemas tipo Linux y para Mac .doc arrancando el interfaz gráfico 
