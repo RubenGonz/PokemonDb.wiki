@@ -22,7 +22,7 @@
 
 #### Isa objecto
 
-![isa objecto](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/isa%20objecto.png)
+![isa objecto](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/isa%20Objecto.png)
 
 #### Isa objecto
 ![isa entrenador](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/isa%20entrenador.png)
