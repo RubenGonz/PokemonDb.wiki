@@ -8,5 +8,5 @@
     * [Modelo relacional](https://github.com/RubenGonz/PokemonDb/wiki/Modelo-relacional)
     * [Paso a tabla](https://github.com/RubenGonz/PokemonDb/wiki/Paso-a-tabla)
     * [Normalizacion](https://github.com/RubenGonz/PokemonDb/wiki/Nomalizacion)
-  * [Hoja de especificaciones](https://github.com/RubenGonz/PokemonDb/wiki/Hoja-de-especificaciones)
+  * [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/especificacion.png" width="10%">Hoja de especificaciones<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Hoja-de-especificaciones)
     
