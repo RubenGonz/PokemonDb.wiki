@@ -1,4 +1,4 @@
-* [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/home%20.png" width="12%"  > Home <img/>](Home )
+* [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/home.png" width="12%"  > Home <img/>](Home )
 * [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/app.png" width="12%"> Aplicación PokemonDb <img/>](https://github.com/RubenGonz/PokemonDb/wiki/La-App-de-Pok%C3%A9monDb)
   * [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/configuraciones.png" width="10%"> Modo de Intalaccion<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Manual-de-intalacion)
   * [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/manual.png" width="10%">Manual del usuario<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Manual-del-Usuario)
