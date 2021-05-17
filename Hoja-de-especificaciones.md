@@ -71,7 +71,7 @@ Maquina: Es una máquina que hace aprender a un pokémon un movimiento en espec�
 
 | atributos |Descripcion|
 | ------------- | ------------- |
-| Id_ |Es un int que actúa como la primary key de la entidad característica|
+| Id |Es un int que actúa como la primary key de la entidad característica|
 | Peso|Es un float con el peso del pokémon|
 |Altura|Es un float con la altura del pokémon|
 |Especie| Es un varchar con el nombre de la especie del pokémon|
@@ -86,12 +86,12 @@ Es una entidad débil que depende de “Pokemon” y que tiene estos atributos:
 | atributos |Descripcion|
 | ------------- | ------------- |
 | Id_estadisticas_base |Es un int que actúa como la primary key de la entidad estadisticas_base|
-| Ps_base||
-|Ataque_base||
-|defensa_base| |
-|Ataque_especial_base||
-|Defensa_especial_base| |
-|Velocidad_base||
+| Ps_base| Es un int son los puntos de salud del pokemon |
+|Ataque_base|Es un int el ataque que tiene un pokemon  |
+|defensa_base|Es un int la defensa que tiene un pokemon  |
+|Ataque_especial_base|Es un int el ataque especial que tiene un pokemon|
+|Defensa_especial_base|Es un int la defensa especial que tiene un pokemon |
+|Velocidad_base|Es un int la velocidad que tiene un pokemon|
 
 ## Estado
 
@@ -100,9 +100,9 @@ Es una entidad  y que tiene estos atributos:
 | atributos |Descripcion|
 | ------------- | ------------- |
 | Id_estado |Es un int que actúa como la primary key de la entidad estadisticas_base|
-| Nombre||
-|Persistencia||
-|Efecto| |
+| Nombre|Es un varchar con el que nos referimos al nombre del movimiento|
+|Persistencia| Es boolean puede tener duración  o no el estado |
+|Efecto|Es un varchar describe lo que ocasiona  |
 
 ## Entrenador
 
@@ -129,7 +129,7 @@ dentro de la ISA entran :
 | atributos |Descripcion|
 | ------------- | ------------- |
 | Id_entrenador|Es un int que actúa como la primary key de la entidad entredaror|
-| Medalla ||
+| Medalla |El numero de medalla que tiene |
 
 #### Entrenador_casual
 
