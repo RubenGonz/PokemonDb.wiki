@@ -5,7 +5,7 @@ El objetivo de crear base de datos es poder extraer información con resultados 
 ## Esta base de datos va a tener 14 [entidades](https://github.com/RubenGonz/PokemonDb/wiki/Hoja-de-especificaciones) que van hacer : 
 
 
-**Pokémon , Características ,Estadisticas_base, Movimiento , Objeto , Entrenador , Estados ,Villano ,Campeon_liga ,Lider_gimnasio , Alto_mando , Entrenador_casual ,Objeto_comun y Maquina**.
+**Pokémon , Características ,Estadisticas_base, Movimiento , Objeto , Entrenador , Estados ,Villano ,Campeon_liga ,Lider_gimnasio , Alto_mando , Entrenador_casual ,Objeto_comun , Maquina , tipo**.
 
 ## **Estructura de la base de datos**
 
