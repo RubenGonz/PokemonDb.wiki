@@ -121,6 +121,33 @@ dentro de la ISA entran :
 
 | atributos |Descripcion|
 | ------------- | ------------- |
-| Id_entredador|Es un int que actúa como la primary key de la entidad entredaror|
-| Nombre|Es un varchar con el que nos referimos al nombre delentrenador|
+| Id_entrenador|Es un int que actúa como la primary key de la entidad entredaror|
+| Proposito |Es una descripcion del propósito que tiene el villano|
 
+#### Lider_gimnasio
+
+| atributos |Descripcion|
+| ------------- | ------------- |
+| Id_entrenador|Es un int que actúa como la primary key de la entidad entredaror|
+| Medalla ||
+
+#### Entrenador_casual
+
+| atributos |Descripcion|
+| ------------- | ------------- |
+| Id_entrenador|Es un int que actúa como la primary key de la entidad entredaror|
+| Cantidad_medallas ||
+
+#### Campeon_liga
+
+| atributos |Descripcion|
+| ------------- | ------------- |
+| Id_entrenador|Es un int que actúa como la primary key de la entidad entredaror|
+| Region ||
+
+#### Alto_mando
+
+| atributos |Descripcion|
+| ------------- | ------------- |
+| Id_entrenador|Es un int que actúa como la primary key de la entidad entredaror|
+| Tipo_principal ||
