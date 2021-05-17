@@ -9,7 +9,7 @@ la aplicación va estar distribuida por lo siguiente :
  
 Api : 
 
-> |Villano|EntrenadorCasual|AltoMando|
+> |Clases| de la | Api|
 > |------------|-----------|-----------|
 > |Villano|EntrenadorCasual|AltoMando|
 > |LiderGimnasio|CampeonLiga|Entrenador|
