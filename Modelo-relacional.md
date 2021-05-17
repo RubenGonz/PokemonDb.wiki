@@ -4,6 +4,9 @@
 
 ![entrenador objecto](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/entrenador%20objeto.png)
 
+Un entrenador puede que no lleve objetos o puede llevar varios.
+Un objeto puede que no lo lleve nadie o pueden llevarlo muchos entrenadores.
+
 #### Movimientos provoca estado 
 
 ![Movimientos provoca estado ](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/moviminento%20estado.png)
