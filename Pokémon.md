@@ -9,19 +9,4 @@ El Numero_pokedex : Es un int que actúa como la primary key de la entidad poké
 
 El nombre : Es un int que actúa como la primary key de la entidad pokémon.  
 
-* Acronimo
-
-El Acronimo : Es un varchar con el que nombramos de otra forma a un pokémon.
-
-* Sexo : 
-
-* Tipo1 
-
-El Tipo1 : Es un enum que tiene el tipo principal del pokémon que decidirá sus 
-ventajas y desventajas sobre otros pokémon
- 
-* Tipo2
-
-El Tipo2  : Es un enum que tiene el tipo principal del pokémon que decidirá sus 
-ventajas y desventajas sobre otros pokémon
 
