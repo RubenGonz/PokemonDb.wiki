@@ -10,6 +10,12 @@ Objeto_comun , Maquina , Pokeball**.
 
 ## **Estructura de la base de datos**
 
-  La Esctructura va a contener [Modelo relacional](https://github.com/RubenGonz/PokemonDb/wiki/Modelo-relacional), [Paso a tabla](https://github.com/RubenGonz/PokemonDb/wiki/Paso-a-tabla) y [Normalizacion](https://github.com/RubenGonz/PokemonDb/wiki/Nomalizacion)
+  La esctructura va a contener : 
+
+ [Modelo relacional](https://github.com/RubenGonz/PokemonDb/wiki/Modelo-relacional)
+
+ [Paso a tabla](https://github.com/RubenGonz/PokemonDb/wiki/Paso-a-tabla) 
+
+ [Normalizacion](https://github.com/RubenGonz/PokemonDb/wiki/Nomalizacion)
  
 
