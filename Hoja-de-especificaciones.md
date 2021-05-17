@@ -151,3 +151,12 @@ dentro de la ISA entran :
 | ------------- | ------------- |
 | Id_entrenador|Es un int que actúa como la primary key de la entidad entredaror|
 | Tipo_principal ||
+
+### Tipo
+
+Es una entidad   y tiene estos atributos:
+
+| atributos |Descripcion|
+| ------------- | ------------- |
+| nombre||
+| Color||
