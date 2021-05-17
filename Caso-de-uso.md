@@ -1,1 +1,1 @@
-![Caso de uso ](https://github.com/RubenGonz/PokemonDb/blob/main/CasosDeUso.png)
+![Caso de uso ](https://github.com/RubenGonz/PokemonDb/blob/main/Diagramas/CasosDeUso.png)
