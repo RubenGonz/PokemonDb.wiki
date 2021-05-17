@@ -84,24 +84,24 @@ Es una entidad débil que depende de “Pokemon” y que tiene estos atributos:
 
 | Atributos |Descripcion|
 | ------------- | ------------- |
-| Id_estadisticas_base |Es un int que actúa como la primary key de la entidad estadisticas_base|
-| Ps_base| Es un int son los puntos de salud del pokemon |
-|Ataque_base|Es un int el ataque que tiene un pokemon  |
-|defensa_base|Es un int la defensa que tiene un pokemon  |
-|Ataque_especial_base|Es un int el ataque especial que tiene un pokemon|
-|Defensa_especial_base|Es un int la defensa especial que tiene un pokemon |
-|Velocidad_base|Es un int la velocidad que tiene un pokemon|
+| Id_estadisticas_base |Es un identificador que se le ha puesto a las estadisticas para identificarlas.|
+| Ps_base| Es el numero que indica la cantidad de vida que tiene un pokemon |
+|Ataque_base|Es el numero que indica la cantidad de ataque fisico que tiene un pokemon  |
+|defensa_base|Es el numero que indica la cantidad de defensa fisica que tiene un pokemon  |
+|Ataque_especial_base|Es el numero que indica la cantidad de ataque a distancia que tiene un pokemon |
+|Defensa_especial_base|Es el numero que indica la cantidad de defensa a distancia que tiene un pokemon |
+|Velocidad_base|Es un numero que indica la velocidad que tiene un pokemon|
 
 ## Estado
 
-Es una entidad  y que tiene estos atributos:
+Es una entidad debil ya que depende de los movimientos y que tiene estos atributos:
 
-| atributos |Descripcion|
+| Atributos |Descripcion|
 | ------------- | ------------- |
-| Id_estado |Es un int que actúa como la primary key de la entidad estadisticas_base|
-| Nombre|Es un varchar con el que nos referimos al nombre del movimiento|
-|Persistencia| Es boolean puede tener duración  o no el estado |
-|Efecto|Es un varchar describe lo que ocasiona  |
+| Id_estado |Es un identificador que se le ha puesto a las estadisticas para identificarlas.|
+| Nombre|Es el nombre por el que se le conoce al estado|
+|Persistencia| Es un numero, 1 o 2 donde se indica si el estado es duradero o pasajero |
+|Efecto|Es una descripcion que describe lo que ocasiona el estado |
 
 ## Entrenador
 
@@ -109,7 +109,7 @@ Dentro de entrenador tenemos varios tipos diferenciados que tratamos como otras 
 
 pero objecto tiene entrenador :
 
-| atributos |Descripcion|
+| Atributos |Descripcion|
 | ------------- | ------------- |
 | Id_entredador|Es un int que actúa como la primary key de la entidad entredaror|
 | Nombre|Es un varchar con el que nos referimos al nombre delentrenador|
