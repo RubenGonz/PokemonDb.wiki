@@ -30,3 +30,9 @@ sistemas tipo Windows, o .run para sistemas tipo Linux y para Mac .doc arrancand
  ### [Descargar PokemonDb](nodisponible)
  _Actualmente no disponible_
 
+como intalar por windows 
+
+como intalar por linux 
+
+como intalar por Mac
+
