@@ -25,13 +25,13 @@ El objetivo de crear esta app es poder hacer consultas de la base de datos Pokem
 
 ## Base de datos PokemonDb
 
-   ####  [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/especificacion.png" width="12%"  > Hoja de especificaciones <img/>](https://github.com/RubenGonz/PokemonDb/wiki/Hoja-de-especificaciones) 
-
-   La hoja de especificaciones contienen las entidades que van a estar en la base de datos 
-  
    #### [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/estructura-de-la-jerarquia.png" width="12%"  > Estructura de la base de datos <img/>](https://github.com/RubenGonz/PokemonDb/wiki/Estructura-de-la-base-de-datos)
  
    La Esctructura contienen el modelo relacional , paso a tabla y normalizacion . 
+
+   ####  [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/especificacion.png" width="12%"  > Hoja de especificaciones <img/>](https://github.com/RubenGonz/PokemonDb/wiki/Hoja-de-especificaciones) 
+
+   La hoja de especificaciones contienen las entidades que van a estar en la base de datos 
 
 
 
