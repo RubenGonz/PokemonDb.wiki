@@ -3,25 +3,24 @@
 
 Es una entidad fuerte  y tiene estos atributos:
 
-| atributos |Descripcion|
+| Atributos |Descripcion|
 | ------------- | ------------- |
-| Numero_pokedex |Es un int que actúa como la primary key de la entidad pokémon. |
-| Nombre | Es un int que actúa como la primary key de la entidad pokémon.    |
-
+| Numero_pokedex |Es un numero que es unico por pokemon. |
+| Nombre | Es el nombre con el que se le llama a un pokemon.   |
 
 
 ## Movimiento
 
- es una entidad ..  y  tiene estos atributos:
+ es una entidad debil ya que depende de que la haga un pokemon y tiene estos atributos:
 
-| atributos |Descripcion|
+| Atributos |Descripcion|
 | ------------- | ------------- |
-| Id |Es un int que actúa como la primary key de la entidad movimiento. |
-| Nombre |Es un varchar con el que nos referimos al nombre del movimiento.|
-| Categoría |Es un enum que tiene las dos posibles categorías de un movimiento, |
-| PP |Es un int con la cantidad de usos que puede hacer un pokémon de un movimiento.|
-| Potencia |Es un int con la potencia del movimiento. |
-| Precisión | Es un int con la precisión del movimiento.|
+| Id |Es un identificador que se le ha puesto a los movimientos para identificarlos. |
+| Nombre |Es el nombre por el que un entrenador indica al pokemon lo que quiere que haga.|
+| Categoría |Es una de los tres posibles tipos de movimiento que puede haber que son los de contacto, los de distancia y los de estado |
+| PP |Es el numero de usos que puede hacer un pokémon de un movimiento.|
+| Potencia |Es el numero que indica el porcentaje de la fuerza del movimiento con respecto a la fuerza del pokemon. |
+| Precisión | Es el numero que indica el porcentaje de acierto del movimiento.|
 
 ## Objeto
 
@@ -29,24 +28,26 @@ Dentro de objetos tenemos varios tipos diferenciados que tratamos como otras ent
 
 pero objecto tiene atributos :
 
-| atributos |Descripcion|
+| Atributos |Descripcion|
 | ------------- | ------------- |
-| Id_objeto |Es un int que actúa como la primary key de la entidad objeto. |
-| Nombre |Es un varchar con el que nos referimos al nombre del movimiento.|
+| Id_objeto |Es un identificador que se le ha puesto a los objeto para identificarlos.|
+| Nombre |Es el nombre del objeto.|
 |Modo_obtención|Es el modo que consigues el objeto|
 
-dentro de la ISA entran :
+Objeto es padre de una Isa.
 
- #### Objetos_comunes
+Dentro de la ISA entran :
+
+## Objetos_comunes
 
 Objetos_comunes: Es el tipo de objeto más habitual.
 
-| atributos |Descripcion|
+| Atributos |Descripcion|
 | ------------- | ------------- |
-| Id_objeto_comun |Es un int que actúa como la primary key de la entidad objeto_comun. |
-| Efecto|Es un varchar con el que nos referimos al efecto que tiene .|
+| Id_objeto_comun |Es un identificador que se le ha puesto a los objetos comunes para identificarlos que corresponde con el identificador del objeto padre. |
+| Efecto|Es una descripcion de la utilidad del objeto.|
 
-####  Maquina
+##  Maquina
 
 Maquina: Es una máquina que hace aprender a un pokémon un movimiento en específico pero se gasta.
 
