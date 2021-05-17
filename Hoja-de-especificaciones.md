@@ -51,40 +51,38 @@ Objetos_comunes: Es el tipo de objeto más habitual.
 
 Maquina: Es una máquina que hace aprender a un pokémon un movimiento en específico pero se gasta.
 
-| atributos |Descripcion|
+| Atributos |Descripcion|
 | ------------- | ------------- |
-| Id_maquina_tecnica |Es un int que actúa como la primary key de la entidad maquina_tecnica . |
-| Id_movimiento|Es un int que actúa como la foreing key de la entidad movimiento .|
+| Id_maquina_tecnica |Es un identificador que se le ha puesto a las maquinas para identificarlas que corresponde con el identificador del objeto padre. |
+| Id_movimiento|Es el identificador del movimiento que contiene.|
 
-#### Pokeball
+## Pokeball
 
+Pokeball: Es una esfera que sirve para capturar a los pokemon.
 
-| atributos |Descripcion|
+| Atributos |Descripcion|
 | ------------- | ------------- |
-| Id_pokeball |Es un int que actúa como la primary key de la entidad objeto |
-| Ratio|Es un float que es el porcentaje que tiene la pokeball en aciertos|
-
-
+| Id_pokeball |Es un identificador que se le ha puesto a las pokeballs para identificarlas que corresponde con el identificador del objeto padre. |
+| Ratio|Es un numero decimal que indica la posibilidad de que el pokemon sea capturado.|
 
 ## Característica
 
- Es una entidad débil que depende de “Pokemon” y que tiene estos atributos:
+Es una entidad débil que depende de “Pokemon” y que tiene estos atributos:
 
-| atributos |Descripcion|
+| Atributos |Descripcion|
 | ------------- | ------------- |
-| Id |Es un int que actúa como la primary key de la entidad característica|
-| Peso|Es un float con el peso del pokémon|
-|Altura|Es un float con la altura del pokémon|
-|Especie| Es un varchar con el nombre de la especie del pokémon|
-|Habilidad|Es un varchar con el nombre de la habilidad del pokémon|
-|Categoría| Es un enum que divide los pokémon en legendarios, comunes, iniciales|
-
+| Id |Es un identificador que se le ha puesto a las caractersiticas para identificarlas.|
+| Peso|Es un numero que indica cuanto pesa un pokémon|
+|Altura|Es un numero que indica cuanto mide un pokémon|
+|Especie|Es el nombre de la especie de pokemon a la que pertenece|
+|Habilidad|Es el nombre de la habilidad del pokémon|
+|Categoría| Es un atributo que divide los pokémon en legendarios, semi-legendarios,comunes o iniciales|
 
 ## Estadisticas_base
 
 Es una entidad débil que depende de “Pokemon” y que tiene estos atributos:
 
-| atributos |Descripcion|
+| Atributos |Descripcion|
 | ------------- | ------------- |
 | Id_estadisticas_base |Es un int que actúa como la primary key de la entidad estadisticas_base|
 | Ps_base| Es un int son los puntos de salud del pokemon |
