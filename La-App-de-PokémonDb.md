@@ -8,15 +8,17 @@ la aplicación tiene com el patron  mvc
 la aplicación va estar distribuida por lo siguiente : 
  
 Api : 
-> |  ||
-> | ------------- |  ------------- |
-> | Pokemon| PokemonEquipa |
-> | Pokeball |  Objeto |
-> | ObjetoComun |Movimiento |
-> |  Maquina|Evolucion|
-> | Estado |Estadisticas Base|
-> |  Entrenador |Conoce|
-> |Carateristicas|
+
+> ||||
+> |------------|-----------|-----------|
+> |Villano|EntrenadorCasual|AltoMando|
+> |LiderGimnasio|CampeonLiga|Entrenador|
+> |EntrenadorEquipa|Objeto|Pokeball|
+> |ObjetoComun|Maquina|PokemonEquipa|
+> |Pokemon|Tiene|Evoluciona|
+> |Caracteristicas|EstadisticasBase|Pertenece|
+> |Conoce|Estado|Tipo|
+> |Movimiento|Provoca|
 
 controller : 
 
