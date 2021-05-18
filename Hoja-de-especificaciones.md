@@ -3,11 +3,26 @@
 
 Es una entidad fuerte  y tiene estos atributos:
 
-| Atributos |Descripcion|
-| ------------- | ------------- |
-| Numero_pokedex |Es un numero que es unico por pokemon. |
-| Nombre | Es el nombre con el que se le llama a un pokemon.   |
-
+<table>
+<thead>
+  <tr>
+    <th>Imagen</th>
+    <th>Atributos</th>
+    <th>Descripcion</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Pokemon.png"/></td>
+    <td>Numero_pokedex</td>
+    <td>Es un numero que es unico por pokemon</td>
+  </tr>
+  <tr>
+    <td>Nombre</td>
+    <td>Es el nombre con el que se le llama a un pokemon</td>
+  </tr>
+</tbody>
+</table>
 
 ## Movimiento
 
