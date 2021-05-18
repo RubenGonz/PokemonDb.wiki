@@ -48,6 +48,15 @@ Un pokemon conoce como minimo un movimiento.
 Un movimiento puede ser conocido por muchos pokemon.
 
 
+### Movimiento pertenece a tipo
+
+![Movimiento pertenece a tipo](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/MovimietnoPerteneceTipo.png)
+
+Un movimiento tiene unicamente un tipo y es obligatorio.
+
+Un tipo puede ser tenido por ningun movimiento o por muchos movimientos.
+
+
 ### Movimientos provoca estado 
 
 ![Movimiento provoca estado ](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/MovimientoProvocaEstado.png)
