@@ -263,21 +263,59 @@ Es una entidad débil que depende de “Pokemon” y que tiene estos atributos:
 
 Es una entidad debil ya que depende de los movimientos y que tiene estos atributos:
 
-| Atributos |Descripcion|
-| ------------- | ------------- |
-| Id_estado |Es un identificador que se le ha puesto a las estadisticas para identificarlas.|
-| Nombre|Es el nombre por el que se le conoce al estado|
-|Persistencia| Es un numero, 1 o 2 donde se indica si el estado es duradero o pasajero |
-|Efecto|Es una descripcion que describe lo que ocasiona el estado |
+<table>
+<thead>
+  <tr>
+    <th>Imagen</th>
+    <th>Atributos</th>
+    <th>Descripcion</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="4"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Estado.png"/></td>
+    <td>Id_estado</td>
+    <td>Es un identificador que se le ha puesto a los estados para identificarlos</td>
+  </tr>
+  <tr>
+    <td>Nombre</td>
+    <td>Es el nombre por el que se le conoce al estado</td>
+  </tr>
+  <tr>
+    <td>Persistencia</td>
+    <td>Es un numero, 1 o 2 donde se indica si el estado es duradero o pasajero</td>
+  </tr>
+  <tr>
+    <td>Efecto</td>
+    <td>Es una descripcion que describe lo que ocasiona el estado</td>
+  </tr>
+</tbody>
+</table>
 
 ## Entrenador
 
 Dentro de entrenador tenemos varios tipos diferenciados que tratamos como otras entidades ( ISA):
 
-| Atributos |Descripcion|
-| ------------- | ------------- |
-| Id_entredador|Es un int que actúa como la primary key de la entidad entredaror|
-| Nombre|Es un varchar con el que nos referimos al nombre delentrenador|
+<table>
+<thead>
+  <tr>
+    <th>Imagen</th>
+    <th>Atributos</th>
+    <th>Descripcion</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Entrenador.png"/></td>
+    <td>Id_entredador</td>
+    <td>Es un identificador que se le ha puesto a los entrenadores para identificarlos</td>
+  </tr>
+  <tr>
+    <td>Nombre</td>
+    <td>Es el nombre por el que se le conoce al entrenador</td>
+  </tr>
+</tbody>
+</table>
 
 Entrenador es padre de una Isa.
 
@@ -287,10 +325,26 @@ Dentro de la ISA entran :
 
 Villano: Es un entrenador que tiene fines malvados.
 
-| Atributos |Descripcion|
-| ------------- | ------------- |
-| Id_entrenador|Es un identificador que se le ha puesto a los villanos para identificarlos que corresponde con el identificador del entrenador padre.|
-| Proposito |Es una descripcion del propósito que tiene el villano|
+<table>
+<thead>
+  <tr>
+    <th>Imagen</th>
+    <th>Atributos</th>
+    <th>Descripcion</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Entrenador.png"/></td>
+    <td>Id_entrenador</td>
+    <td>Es un identificador que se le ha puesto a los villanos para identificarlos que corresponde con el identificador del entrenador padre</td>
+  </tr>
+  <tr>
+    <td>Proposito</td>
+    <td>Es una descripcion del propósito que tiene el villano</td>
+  </tr>
+</tbody>
+</table>
 
 ## Lider_gimnasio
 
