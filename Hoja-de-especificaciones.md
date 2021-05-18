@@ -335,7 +335,7 @@ Villano: Es un entrenador que tiene fines malvados.
 </thead>
 <tbody>
   <tr>
-    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Entrenador.png"/></td>
+    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Villano.png"/></td>
     <td>Id_entrenador</td>
     <td>Es un identificador que se le ha puesto a los villanos para identificarlos que corresponde con el identificador del entrenador padre</td>
   </tr>
