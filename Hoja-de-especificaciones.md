@@ -26,8 +26,6 @@ Es una entidad fuerte  y tiene estos atributos:
 
 Dentro de objetos tenemos varios tipos diferenciados que tratamos como otras entidades ( ISA):
 
-pero objecto tiene atributos :
-
 | Atributos |Descripcion|
 | ------------- | ------------- |
 | Id_objeto |Es un identificador que se le ha puesto a los objeto para identificarlos.|
@@ -107,55 +105,65 @@ Es una entidad debil ya que depende de los movimientos y que tiene estos atribut
 
 Dentro de entrenador tenemos varios tipos diferenciados que tratamos como otras entidades ( ISA):
 
-pero objecto tiene entrenador :
-
 | Atributos |Descripcion|
 | ------------- | ------------- |
 | Id_entredador|Es un int que actúa como la primary key de la entidad entredaror|
 | Nombre|Es un varchar con el que nos referimos al nombre delentrenador|
 
-dentro de la ISA entran :
+Entrenador es padre de una Isa.
 
-#### Villano 
+Dentro de la ISA entran :
 
-| atributos |Descripcion|
+## Villano 
+
+Villano: Es un entrenador que tiene fines malvados.
+
+| Atributos |Descripcion|
 | ------------- | ------------- |
-| Id_entrenador|Es un int que actúa como la primary key de la entidad entredaror|
+| Id_entrenador|Es un identificador que se le ha puesto a los villanos para identificarlos que corresponde con el identificador del entrenador padre.|
 | Proposito |Es una descripcion del propósito que tiene el villano|
 
-#### Lider_gimnasio
+## Lider_gimnasio
 
-| atributos |Descripcion|
+Lider_gimnasio: Es un entrenador que lidera un gimnasio y combate contra otros entrenadores para ver si es digno de su medalla.
+
+| Atributos |Descripcion|
 | ------------- | ------------- |
-| Id_entrenador|Es un int que actúa como la primary key de la entidad entredaror|
-| Medalla |El numero de medalla que tiene |
+| Id_entrenador|Es un identificador que se le ha puesto a los lideres ed gimnasio para identificarlos que corresponde con el identificador del entrenador padre.|
+| Medalla |El numero de medalla que le da a los entrenadores casuales|
 
-#### Entrenador_casual
+## Entrenador_casual
 
-| atributos |Descripcion|
+Entrenador_casual: Es el entrenador mas comun que se mueve por el mapa con el fin de vencer al campeon.
+
+| Atributos |Descripcion|
 | ------------- | ------------- |
-| Id_entrenador|Es un int que actúa como la primary key de la entidad entredaror|
-| Cantidad_medallas ||
+| Id_entrenador|Es un identificador que se le ha puesto a los entrenadores casuales para identificarlos que corresponde con el identificador del entrenador padre.|
+| Cantidad_medallas | Es la cantidad de medallas que el entrenador ha conseguido|
 
-#### Campeon_liga
+## Campeon_liga
 
-| atributos |Descripcion|
+Campeon_liga: Es el entrenador mas fuerte de la region.
+
+| Atributos |Descripcion|
 | ------------- | ------------- |
-| Id_entrenador|Es un int que actúa como la primary key de la entidad entredaror|
-| Region ||
+| Id_entrenador|Es un identificador que se le ha puesto a los campeones de liga para identificarlos que corresponde con el identificador del entrenador padre.|
+| Region | Region de donde son campeones|
 
-#### Alto_mando
+## Alto_mando
 
-| atributos |Descripcion|
+Alto_mando: Son  los entrenadores que protegen al campeon de liga.
+
+| Atributos |Descripcion|
 | ------------- | ------------- |
-| Id_entrenador|Es un int que actúa como la primary key de la entidad entredaror|
-| Tipo_principal ||
+| Id_entrenador|Es un identificador que se le ha puesto a los alto mando para identificarlos que corresponde con el identificador del entrenador padre.|
+| Tipo_principal |El tipo principal de los pokemon que usan|
 
-### Tipo
+## Tipo
 
-Es una entidad   y tiene estos atributos:
+Es una entidad fuerte y tiene estos atributos:
 
-| atributos |Descripcion|
+| Atributos |Descripcion|
 | ------------- | ------------- |
-| nombre||
-| Color||
+| Nombre| Nombre identificatorio del tipo|
+| Color| Color principal con el que se le representa|
