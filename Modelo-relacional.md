@@ -84,19 +84,28 @@ Un entrenador tiene que tener un pokemon como minimo o varios.
 Un pokemon puede ser tenido por ningun o un unico entrenador.
 
 
+### Pokemon pertenece a tipo
 
+![Pokemon pertenece a tipo](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonPerteneceTipo.png)
 
+Un pokemon tiene uno o varios tipos.
 
-
-
+Un tipo puede ser tenido por ningun pokemon o por muchos pokemons.
 
 
 ### Isa objecto
 
-![isa objecto](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/isa%20Objecto.png)
+![Isa objecto](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/IsaObjeto.png)
 
-### Isa objecto
-![isa entrenador](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/isa%20entrenador.png)
+Es una Isa donde todos los hijos contienen los atributos de esta y donde cuando se pertenezca a esta solo se podrá pertenecer a uno de los hijos.
 
-### Modelo relaciona completo
-![Modelo Relaciona](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/Modelo%20Relacional.png)
+
+### Isa entrenador
+
+![Isa entrenador](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/IsaEntrenador.png)
+
+Es una Isa donde todos los hijos contienen los atributos de esta y donde cuando se pertenezca a esta solo se podrá pertenecer a uno de los hijos.
+
+
+### El resultado final seria: 
+![Modelo Relacional](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Diagramas/ModeloRelacional.png)
