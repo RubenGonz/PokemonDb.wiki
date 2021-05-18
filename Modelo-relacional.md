@@ -14,20 +14,11 @@ Las caracteristicas son unicas y siempre estan presentes.
 
 ### Pokemon tiene estadisticas
 
-![Pokemon tiene estadisticas](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonTieneEstadisticas.png)
+![Pokemon tiene estadisticas](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonTieneEstadisticasBase.png)
 
 Un pokemon puede tener unas unicas estadisticas distintivas.
 
 Las estadisticas son unicas y siempre estan presentes.
-
-
-### Pokemon conoce moviniento
-
-![Pokemon conoce movimiento](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonConoceMovimiento.png)
-
-Un pokemon conoce como minimo un movimiento.
-
-Un movimiento puede ser conocido por muchos pokemon.
 
 
 ### Pokemon equipa objeto
@@ -39,13 +30,14 @@ Un pokemon puede tener 1 objeto o ninguno.
 Un objeto puede ser tenido por ningun pokemon o por muchos.
 
 
-### Entrenador equipa objecto
+### Pokemon conoce moviniento
 
-![entrenador equipa objecto](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/EntrenadorEquipaObjeto.png)
+![Pokemon conoce movimiento](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonConoceMovimiento.png)
 
-Un entrenador puede que no lleve objetos o puede llevar varios.
+Un pokemon conoce como minimo un movimiento.
 
-Un objeto puede que no lo lleve nadie o pueden llevarlo muchos entrenadores.
+Un movimiento puede ser conocido por muchos pokemon.
+
 
 ### Movimientos provoca estado 
 
@@ -54,6 +46,17 @@ Un objeto puede que no lo lleve nadie o pueden llevarlo muchos entrenadores.
 Un movimiento puede ocasionar un unico estado o no provocarlo.
 
 Un estado puede ser provocado por un movimiento como minimo para que este estado exista o puede ser provocado por varios movimientos.
+
+
+### Entrenador equipa objecto
+
+![entrenador equipa objecto](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/EntrenadorEquipaObjeto.png)
+
+Un entrenador puede que no lleve objetos o puede llevar varios.
+
+Un objeto puede que no lo lleve nadie o pueden llevarlo muchos entrenadores.
+
+
 
 
 
