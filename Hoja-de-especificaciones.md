@@ -218,15 +218,46 @@ Es una entidad débil que depende de “Pokemon” y que tiene estos atributos:
 
 Es una entidad débil que depende de “Pokemon” y que tiene estos atributos:
 
-| Atributos |Descripcion|
-| ------------- | ------------- |
-| Id_estadisticas_base |Es un identificador que se le ha puesto a las estadisticas para identificarlas.|
-| Ps_base| Es el numero que indica la cantidad de vida que tiene un pokemon |
-|Ataque_base|Es el numero que indica la cantidad de ataque fisico que tiene un pokemon  |
-|defensa_base|Es el numero que indica la cantidad de defensa fisica que tiene un pokemon  |
-|Ataque_especial_base|Es el numero que indica la cantidad de ataque a distancia que tiene un pokemon |
-|Defensa_especial_base|Es el numero que indica la cantidad de defensa a distancia que tiene un pokemon |
-|Velocidad_base|Es un numero que indica la velocidad que tiene un pokemon|
+<table>
+<thead>
+  <tr>
+    <th>Imagen</th>
+    <th>Atributos</th>
+    <th>Descripcion</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="7"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/EstadisticasBase.png"/></td>
+    <td>Id_estadisticas_base</td>
+    <td>Es un identificador que se le ha puesto a las estadisticas para identificarlas</td>
+  </tr>
+  <tr>
+    <td>Ps_base</td>
+    <td>Es el numero que indica la cantidad de vida que tiene un pokemon</td>
+  </tr>
+  <tr>
+    <td>Ataque_base</td>
+    <td>Es el numero que indica la cantidad de ataque fisico que tiene un pokemon</td>
+  </tr>
+  <tr>
+    <td>Defensa_base</td>
+    <td>Es el numero que indica la cantidad de defensa fisica que tiene un pokemon</td>
+  </tr>
+  <tr>
+    <td>Ataque_especial_base</td>
+    <td>Es el numero que indica la cantidad de ataque a distancia que tiene un pokemon</td>
+  </tr>
+  <tr>
+    <td>Defensa_especial_base</td>
+    <td>Es el numero que indica la cantidad de defensa a distancia que tiene un pokemon</td>
+  </tr>
+  <tr>
+    <td>Velocidad_base</td>
+    <td>Es un numero que indica la velocidad que tiene un pokemon</td>
+  </tr>
+</tbody>
+</table>
 
 ## Estado
 
