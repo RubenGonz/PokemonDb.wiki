@@ -21,6 +21,15 @@ Un pokemon puede tener unas unicas estadisticas distintivas.
 Las estadisticas son unicas y siempre estan presentes.
 
 
+### Pokemon evoluciona a pokemon
+
+![Pokemon evoluciona a pokemon](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonEvolucionaPokemon.png)
+
+Un pokemon puede evolucionar a otro pokemon o puede no evolucionar.
+
+Las pokemon puede no haber evolucionado o haber evolucionado.
+
+
 ### Pokemon equipa objeto
 
 ![Pokemon equipa objeto](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonEquipaObjeto.png)
@@ -50,11 +59,20 @@ Un estado puede ser provocado por un movimiento como minimo para que este estado
 
 ### Entrenador equipa objecto
 
-![entrenador equipa objecto](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/EntrenadorEquipaObjeto.png)
+![Entrenador equipa objecto](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/EntrenadorEquipaObjeto.png)
 
 Un entrenador puede que no lleve objetos o puede llevar varios.
 
 Un objeto puede que no lo lleve nadie o pueden llevarlo muchos entrenadores.
+
+
+### Entrenador tiene pokemon
+
+![Entrenador tiene pokemon](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/EntrenadorTienePokemon.png)
+
+Un entrenador tiene que tener un pokemon como minimo o varios.
+
+Un pokemon puede ser tenido por ningun o un unico entrenador.
 
 
 
