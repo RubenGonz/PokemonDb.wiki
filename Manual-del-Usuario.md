@@ -25,33 +25,76 @@ para poder elegir una  opcion pulse la tecla 1 para usuario , tecla 2 para admin
 
 ## Modo Usuario 
 
-  ![menuUsuario](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/menu%20Usuario.png)
-
 como se ve en la imagen hay 5 opciones al elegir :
 
+<table>
+<tbody>
+  <tr>
+    <td rowspan="5"><img  src="https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/menu%20Usuario.png"/></td>
+    <td>Tecla</td>
+    <td>Modo Busqueda</td>
+  </tr>
+  <tr>
+    <td>1 </td>
+    <td>Buscar Un pokemon por su numero en la pokedex</td>
+  </tr>
+<tr>
+    <td>2 </td>
+    <td>Buscar por objecto</td>
+  </tr>
+<tr>
+    <td>3 </td>
+    <td>Buscar  por movimiento</td>
+  </tr>
+<tr>
+    <td>0 </td>
+    <td>Salir</td>
+  </tr>
+</tbody>
+</table>
 
-| Modo Busqueda |tecla|
-| ------------- | ------------- |
-| Buscar por pokemon | 1|
-| Buscar por entrenador |2|
-| Buscar por objecto  | 3 |
-| Buscar  por movimiento | 4|
-| Salir  |0|
 
 
 Buscar por pokemon : 
 
-![buscar pokemon](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/buscarPokemon.png)
 
-| Buscar  pokemon |tecla|
-| ------------- | ------------- |
-| Buscar Un pokemon por su numero en la pokedex | 1|
-| Buscar Un pokemon por su nombre  |2|
-| Buscar Pokemons por su tipo  | 3 |
-| Buscar Los pokemon de un entrenador | 4|
-| Buscar Pokemons que tienen un movimiento | 5|
-| Buscar Los pokemon que tiene un entrenador | 6|
-| Salir  |0|
+<table>
+<tbody>
+  <tr>
+    <td rowspan="8"><img  src="https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/buscarPokemon.png"/></td>
+    <td>Tecla</td>
+    <td>Buscar  pokemon</td>
+  </tr>
+<tr>
+    <td>1 </td>
+    <td>Buscar Un pokemon por su numero en la pokedex</td>
+  </tr>
+  <tr>
+    <td>2 </td>
+    <td>Buscar Un pokemon por su nombre</td>
+  </tr>
+<tr>
+    <td>3 </td>
+    <td>Buscar Pokemons por su tipo</td>
+  </tr>
+<tr>
+    <td>4 </td>
+    <td>Buscar Los pokemon de un entrenador </td>
+  </tr>
+<td>5 </td>
+    <td>Buscar Pokemons que tienen un movimiento</td>
+  </tr>
+<tr>
+<td>6 </td>
+    <td>Buscar Los pokemon que tiene un entrenador </td>
+  </tr>
+    <td>0 </td>
+    <td>Salir</td>
+  </tr>
+</tbody>
+</table>
+
+
 
 Buscar por entrenador : 
 
