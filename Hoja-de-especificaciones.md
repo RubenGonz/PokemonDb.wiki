@@ -26,26 +26,73 @@ Es una entidad fuerte  y tiene estos atributos:
 
 ## Movimiento
 
- es una entidad debil ya que depende de que la haga un pokemon y tiene estos atributos:
+Es una entidad debil ya que depende de que la haga un pokemon y tiene estos atributos:
 
-| Atributos |Descripcion|
-| ------------- | ------------- |
-| Id |Es un identificador que se le ha puesto a los movimientos para identificarlos. |
-| Nombre |Es el nombre por el que un entrenador indica al pokemon lo que quiere que haga.|
-| Categoría |Es una de los tres posibles tipos de movimiento que puede haber que son los de contacto, los de distancia y los de estado |
-| PP |Es el numero de usos que puede hacer un pokémon de un movimiento.|
-| Potencia |Es el numero que indica el porcentaje de la fuerza del movimiento con respecto a la fuerza del pokemon. |
-| Precisión | Es el numero que indica el porcentaje de acierto del movimiento.|
+<table>
+<thead>
+  <tr>
+    <th>Imagen</th>
+    <th>Atributos</th>
+    <th>Descripcion</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="6"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Movimiento.png"/></td>
+    <td>Id</td>
+    <td>Es un identificador que se le ha puesto a los movimientos para identificarlos</td>
+  </tr>
+  <tr>
+    <td>Nombre</td>
+    <td>Es el nombre por el que un entrenador indica al pokemon lo que quiere que haga</td>
+  </tr>
+  <tr>
+    <td>Categoría</td>
+    <td>Es una de los tres posibles tipos de movimiento que puede haber que son los de contacto, los de distancia y los de estado</td>
+  </tr>
+  <tr>
+    <td>PP</td>
+    <td>Es el numero de usos que puede hacer un pokémon de un movimiento</td>
+  </tr>
+  <tr>
+    <td>Potencia</td>
+    <td>Es el numero que indica el porcentaje de la fuerza del movimiento con respecto a la fuerza del pokemon</td>
+  </tr>
+  <tr>
+    <td>Precisión</td>
+    <td>Es el numero que indica el porcentaje de acierto del movimiento</td>
+  </tr>
+</tbody>
+</table>
 
 ## Objeto
 
 Dentro de objetos tenemos varios tipos diferenciados que tratamos como otras entidades ( ISA):
 
-| Atributos |Descripcion|
-| ------------- | ------------- |
-| Id_objeto |Es un identificador que se le ha puesto a los objeto para identificarlos.|
-| Nombre |Es el nombre del objeto.|
-|Modo_obtención|Es el modo que consigues el objeto|
+<table>
+<thead>
+  <tr>
+    <th>Imagen</th>
+    <th>Atributos</th>
+    <th>Descripcion</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="3"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Objeto.png"/></td>
+    <td>Id_objeto</td>
+    <td>Es un identificador que se le ha puesto a los objeto para identificarlos</td>
+  </tr>
+  <tr>
+    <td>Nombre</td>
+    <td>Es el nombre del objeto</td>
+  </tr>
+  <tr>
+    <td>Modo_obtención</td>
+    <td>Es el modo que consigues el objeto</td>
+  </tr>
+</tbody>
+</table>
 
 Objeto es padre de una Isa.
 
@@ -55,10 +102,26 @@ Dentro de la ISA entran :
 
 Objetos_comunes: Es el tipo de objeto más habitual.
 
-| Atributos |Descripcion|
-| ------------- | ------------- |
-| Id_objeto_comun |Es un identificador que se le ha puesto a los objetos comunes para identificarlos que corresponde con el identificador del objeto padre. |
-| Efecto|Es una descripcion de la utilidad del objeto.|
+<table>
+<thead>
+  <tr>
+    <th>Imagen</th>
+    <th>Atributos</th>
+    <th>Descripcion</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/ObjetoComun.png"/></td>
+    <td>Id_objeto_comun</td>
+    <td>Es un identificador que se le ha puesto a los objetos comunes para identificarlos que corresponde con el identificador del objeto padre</td>
+  </tr>
+  <tr>
+    <td>Efecto</td>
+    <td>Es una descripcion de la utilidad del objeto</td>
+  </tr>
+</tbody>
+</table>
 
 ##  Maquina
 
