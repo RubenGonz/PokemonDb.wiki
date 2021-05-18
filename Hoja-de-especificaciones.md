@@ -127,32 +127,92 @@ Objetos_comunes: Es el tipo de objeto más habitual.
 
 Maquina: Es una máquina que hace aprender a un pokémon un movimiento en específico pero se gasta.
 
-| Atributos |Descripcion|
-| ------------- | ------------- |
-| Id_maquina_tecnica |Es un identificador que se le ha puesto a las maquinas para identificarlas que corresponde con el identificador del objeto padre. |
-| Id_movimiento|Es el identificador del movimiento que contiene.|
+<table>
+<thead>
+  <tr>
+    <th>Imagen</th>
+    <th>Atributos</th>
+    <th>Descripcion</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Maquina.png"/></td>
+    <td>Id_maquina</td>
+    <td>Es un identificador que se le ha puesto a las maquinas para identificarlas que corresponde con el identificador del objeto padre</td>
+  </tr>
+  <tr>
+    <td>Id_movimiento</td>
+    <td>Es el identificador del movimiento que contiene</td>
+  </tr>
+</tbody>
+</table>
 
 ## Pokeball
 
 Pokeball: Es una esfera que sirve para capturar a los pokemon.
 
-| Atributos |Descripcion|
-| ------------- | ------------- |
-| Id_pokeball |Es un identificador que se le ha puesto a las pokeballs para identificarlas que corresponde con el identificador del objeto padre. |
-| Ratio|Es un numero decimal que indica la posibilidad de que el pokemon sea capturado.|
+<table>
+<thead>
+  <tr>
+    <th>Imagen</th>
+    <th>Atributos</th>
+    <th>Descripcion</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Pokeball.png"/></td>
+    <td>Id_pokeball</td>
+    <td>Es un identificador que se le ha puesto a las pokeballs para identificarlas que corresponde con el identificador del objeto padre</td>
+  </tr>
+  <tr>
+    <td>Ratio</td>
+    <td>Es un numero decimal que indica la posibilidad de que el pokemon sea capturado</td>
+  </tr>
+</tbody>
+</table>
 
 ## Característica
 
 Es una entidad débil que depende de “Pokemon” y que tiene estos atributos:
 
-| Atributos |Descripcion|
-| ------------- | ------------- |
-| Id |Es un identificador que se le ha puesto a las caractersiticas para identificarlas.|
-| Peso|Es un numero que indica cuanto pesa un pokémon|
-|Altura|Es un numero que indica cuanto mide un pokémon|
-|Especie|Es el nombre de la especie de pokemon a la que pertenece|
-|Habilidad|Es el nombre de la habilidad del pokémon|
-|Categoría| Es un atributo que divide los pokémon en legendarios, semi-legendarios,comunes o iniciales|
+<table>
+<thead>
+  <tr>
+    <th>Imagen</th>
+    <th>Atributos</th>
+    <th>Descripcion</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="6"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Caracteristicas.png"/></td>
+    <td>Id</td>
+    <td>Es un identificador que se le ha puesto a las caractersiticas para identificarlas</td>
+  </tr>
+  <tr>
+    <td>Peso</td>
+    <td>Es un numero que indica cuanto pesa un pokémon</td>
+  </tr>
+  <tr>
+    <td>Altura</td>
+    <td>Es un numero que indica cuanto mide un pokémon</td>
+  </tr>
+  <tr>
+    <td>Especie</td>
+    <td>Es el nombre de la especie de pokemon a la que pertenece</td>
+  </tr>
+  <tr>
+    <td>Habilidad</td>
+    <td>Es el nombre de la habilidad del pokémon</td>
+  </tr>
+  <tr>
+    <td>Categoría</td>
+    <td>Es un atributo que divide los pokémon en legendarios, semi-legendarios,comunes o iniciales</td>
+  </tr>
+</tbody>
+</table>
 
 ## Estadisticas_base
 
