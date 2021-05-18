@@ -200,52 +200,131 @@ como se ve en la imagen hay 5 opciones al elegir :
 
  _Nota: Para entrar en modo Admin tienes que introducir una contraseña para comprobar si eres administrador_
 
-![menuAdmin](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/menuAdmin.png)
+<table>
+<tbody>
+  <tr>
+    <td rowspan="6"><img  src="https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/menuAdmin.png"/></td>
+    <td>Tecla</td>
+    <td>Modo Busqueda</td>
+  </tr>
+  <tr>
+    <td>1 </td>
+    <td>Insertar</td>
+  </tr>
+<tr>
+    <td>2 </td>
+    <td>Eliminar</td>
+  </tr>
+<tr>
+    <td>3 </td>
+    <td>Modificar</td>
+  </tr>
+<tr>
+    <td>0 </td>
+    <td>Salir</td>
+  </tr>
+</tbody>
+</table>
 
-| Opcion |Tecla|
-| ------------- | ------------- |
-| Insertar  | 1 |
-| Eliminar | 2 |
-| Modificar  | 3  |
-| Salir  | 0 |
+
+#### Insertar :
+
+<table>
+<tbody>
+  <tr>
+    <td rowspan="6"><img  src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/insertar.png"/></td>
+    <td>Tecla</td>
+    <td>Insertar</td>
+  </tr>
+  <tr>
+    <td>1 </td>
+    <td>Insertar por pokemon</td>
+  </tr>
+<tr>
+    <td>2 </td>
+    <td>Insertar por entrenador</td>
+  </tr>
+<tr>
+    <td>3 </td>
+    <td>Insertar por objecto</td>
+  </tr>
+<tr>
+<tr>
+    <td>4 </td>
+    <td>Insertar por movimiento</td>
+  </tr>
+<tr>
+    <td>0 </td>
+    <td>Salir</td>
+  </tr>
+</tbody>
+</table>
 
 
+#### Eliminar :
+<table>
+<tbody>
+  <tr>
+    <td rowspan="6"><img  src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/eliminar.png"/></td>
+    <td>Tecla</td>
+    <td>Eliminar</td>
+  </tr>
+  <tr>
+    <td>1 </td>
+    <td>Eliminar por pokemon</td>
+  </tr>
+<tr>
+    <td>2 </td>
+    <td>Eliminar por entrenador</td>
+  </tr>
+<tr>
+    <td>3 </td>
+    <td>Eliminar por objecto</td>
+  </tr>
+<tr>
+<tr>
+    <td>4 </td>
+    <td>Eliminar por movimiento</td>
+  </tr>
+<tr>
+    <td>0 </td>
+    <td>Salir</td>
+  </tr>
+</tbody>
+</table>
 
-Insertar :
 
-![ Insertar](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/insertar.png)
+#### Modificar:
+<table>
+<tbody>
+  <tr>
+    <td rowspan="6"><img  src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/modificar.png"/></td>
+    <td>Tecla</td>
+    <td>Modificar</td>
+  </tr>
+  <tr>
+    <td>1 </td>
+    <td>Modificar por pokemon</td>
+  </tr>
+<tr>
+    <td>2 </td>
+    <td>Modificar por entrenador</td>
+  </tr>
+<tr>
+    <td>3 </td>
+    <td>Modificar por objecto</td>
+  </tr>
+<tr>
+<tr>
+    <td>4 </td>
+    <td>Modificar por movimiento</td>
+  </tr>
+<tr>
+    <td>0 </td>
+    <td>Salir</td>
+  </tr>
+</tbody>
+</table>
 
-| Insertar |Tecla|
-| ------------- | ------------- |
-| Insertar por pokemon  | 1 |
-| Insertar por entrenador| 2 |
-| Insertar por objecto | 3  |
-| Insertar  por movimiento | 4 |
-| Salir  | 0 |
-
-
-Eliminar :
-
-![Opcion Eliminar](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/eliminar.png)
-
-|  Eliminar |Tecla|
-| ------------- | ------------- |
-|  Eliminar por pokemon  | 1 |
-|  Eliminar por entrenador| 2 |
-|  Eliminar por objecto | 3  |
-|  Eliminar  por movimiento | 4 |
-| Salir  | 0 |
-
-Modificar:
-
-![modificar](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/modificar.png)
-
-| Modificar |Tecla|
-| ------------- | ------------- |
-| Modificar por pokemon  | 1 |
-| Modificar por entrenador| 2 |
-| Modificar por objecto | 3  |
-| Modificar  por movimiento | 4 |
-| Salir  | 0 |
 
 
