@@ -2,7 +2,44 @@
 
 Aqui veremos las relaciones que hay en el modelo relacional
 
-### Entenador equipa objecto
+
+### Pokemon tiene caracteristicas
+
+![Pokemon tiene caracteristicas](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonTieneCaracteristicas.png)
+
+Un pokemon puede tener unas unicas caracteristicas distintivas.
+
+Las caracteristicas son unicas y siempre estan presentes.
+
+
+### Pokemon tiene estadisticas
+
+![Pokemon tiene estadisticas](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonTieneEstadisticas.png)
+
+Un pokemon puede tener unas unicas estadisticas distintivas.
+
+Las estadisticas son unicas y siempre estan presentes.
+
+
+### Pokemon conoce moviniento
+
+![Pokemon conoce movimiento](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonConoceMovimiento.png)
+
+Un pokemon conoce como minimo un movimiento.
+
+Un movimiento puede ser conocido por muchos pokemon.
+
+
+### Pokemon equipa objeto
+
+![Pokemon equipa objeto](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonEquipaObjeto.png)
+
+Un pokemon puede tener 1 objeto o ninguno.
+
+Un objeto puede ser tenido por ningun pokemon o por muchos.
+
+
+### Entrenador equipa objecto
 
 ![entrenador equipa objecto](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/EntrenadorEquipaObjeto.png)
 
@@ -18,29 +55,11 @@ Un movimiento puede ocasionar un unico estado o no provocarlo.
 
 Un estado puede ser provocado por un movimiento como minimo para que este estado exista o puede ser provocado por varios movimientos.
 
-### Objecto equipa pokemon
 
-![Pokemon equipa objeto](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonEquipaObjeto.png)
 
-Un pokemon puede tener 1 objeto o ninguno.
 
-Un objeto puede ser tenido por ningun pokemon o por muchos.
 
-### Pokemon tiene caracteristicas
 
-![Pokemon tiene caracteristicas](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonTieneCaracteristicas.png)
-
-Un pokemon puede tener unas unicas caracteristicas distintivas.
-
-Las caracteristicas son unicas y siempre estan presentes.
-
-### Pokemon conoce moviniento
-
-![Pokemon conoce moviniento](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonConoceMovimiento.png)
-
-Un pokemon conoce como minimo un movimiento.
-
-Un movimiento puede ser conocido por muchos pokemon.
 
 ### Isa objecto
 
