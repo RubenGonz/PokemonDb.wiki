@@ -107,5 +107,23 @@ Es una Isa donde todos los hijos contienen los atributos de esta y donde cuando 
 Es una Isa donde todos los hijos contienen los atributos de esta y donde cuando se pertenezca a esta solo se podrá pertenecer a uno de los hijos.
 
 
+### Alto mando pertenece a tipo
+
+![Alto mando pertenece a tipo](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/AltoMandoPerteneceTipo.png)
+
+Un entrenador de alto mando tiene un unico tipo.
+
+Un tipo puede ser tenido un unico entrenador de alto mando.
+
+
+### Maquina contiene movimiento
+
+![Maquina contiene movimiento](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/MaquinaContieneMovimiento.png)
+
+Una maquina contiene un unico movimietno siempre.
+
+Un movimiento puede ser contenido o no por una maquina.
+
+
 ### El resultado final seria: 
 ![Modelo Relacional](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Diagramas/ModeloRelacional.png)
