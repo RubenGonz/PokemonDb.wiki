@@ -13,7 +13,7 @@ Es una entidad fuerte  y tiene estos atributos:
 </thead>
 <tbody>
   <tr>
-    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Pokemon.png"/></td>
+    <td rowspan="2"><img width="200px" src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Pokemon.png"/></td>
     <td>Numero_pokedex</td>
     <td>Es un numero que es unico por pokemon</td>
   </tr>
@@ -38,7 +38,7 @@ Es una entidad debil ya que depende de que la haga un pokemon y tiene estos atri
 </thead>
 <tbody>
   <tr>
-    <td rowspan="6"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Movimiento.png"/></td>
+    <td rowspan="6"><img width="200px" src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Movimiento.png"/></td>
     <td>Id</td>
     <td>Es un identificador que se le ha puesto a los movimientos para identificarlos</td>
   </tr>
@@ -79,7 +79,7 @@ Dentro de objetos tenemos varios tipos diferenciados que tratamos como otras ent
 </thead>
 <tbody>
   <tr>
-    <td rowspan="3"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Objeto.png"/></td>
+    <td rowspan="3"><img width="200px" src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Objeto.png"/></td>
     <td>Id_objeto</td>
     <td>Es un identificador que se le ha puesto a los objeto para identificarlos</td>
   </tr>
@@ -112,7 +112,7 @@ Objetos_comunes: Es el tipo de objeto más habitual.
 </thead>
 <tbody>
   <tr>
-    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/ObjetoComun.png"/></td>
+    <td rowspan="2"><img width="200px" src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/ObjetoComun.png"/></td>
     <td>Id_objeto_comun</td>
     <td>Es un identificador que se le ha puesto a los objetos comunes para identificarlos que corresponde con el identificador del objeto padre</td>
   </tr>
@@ -137,7 +137,7 @@ Maquina: Es una máquina que hace aprender a un pokémon un movimiento en espec�
 </thead>
 <tbody>
   <tr>
-    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Maquina.png"/></td>
+    <td rowspan="2"><img width="200px" src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Maquina.png"/></td>
     <td>Id_maquina</td>
     <td>Es un identificador que se le ha puesto a las maquinas para identificarlas que corresponde con el identificador del objeto padre</td>
   </tr>
@@ -162,7 +162,7 @@ Pokeball: Es una esfera que sirve para capturar a los pokemon.
 </thead>
 <tbody>
   <tr>
-    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Pokeball.png"/></td>
+    <td rowspan="2"><img width="200px" src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Pokeball.png"/></td>
     <td>Id_pokeball</td>
     <td>Es un identificador que se le ha puesto a las pokeballs para identificarlas que corresponde con el identificador del objeto padre</td>
   </tr>
@@ -187,7 +187,7 @@ Es una entidad débil que depende de “Pokemon” y que tiene estos atributos:
 </thead>
 <tbody>
   <tr>
-    <td rowspan="6"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Caracteristicas.png"/></td>
+    <td rowspan="6"><img width="200px" src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Caracteristicas.png"/></td>
     <td>Id</td>
     <td>Es un identificador que se le ha puesto a las caractersiticas para identificarlas</td>
   </tr>
@@ -228,7 +228,7 @@ Es una entidad débil que depende de “Pokemon” y que tiene estos atributos:
 </thead>
 <tbody>
   <tr>
-    <td rowspan="7"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/EstadisticasBase.png"/></td>
+    <td rowspan="7"><img width="200px" src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/EstadisticasBase.png"/></td>
     <td>Id_estadisticas_base</td>
     <td>Es un identificador que se le ha puesto a las estadisticas para identificarlas</td>
   </tr>
@@ -273,7 +273,7 @@ Es una entidad debil ya que depende de los movimientos y que tiene estos atribut
 </thead>
 <tbody>
   <tr>
-    <td rowspan="4"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Estado.png"/></td>
+    <td rowspan="4"><img width="200px" src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Estado.png"/></td>
     <td>Id_estado</td>
     <td>Es un identificador que se le ha puesto a los estados para identificarlos</td>
   </tr>
@@ -306,7 +306,7 @@ Dentro de entrenador tenemos varios tipos diferenciados que tratamos como otras 
 </thead>
 <tbody>
   <tr>
-    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Entrenador.png"/></td>
+    <td rowspan="2"><img width="200px" src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Entrenador.png"/></td>
     <td>Id_entredador</td>
     <td>Es un identificador que se le ha puesto a los entrenadores para identificarlos</td>
   </tr>
@@ -335,7 +335,7 @@ Villano: Es un entrenador que tiene fines malvados.
 </thead>
 <tbody>
   <tr>
-    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Villano.png"/></td>
+    <td rowspan="2"><img width="200px" src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Villano.png"/></td>
     <td>Id_entrenador</td>
     <td>Es un identificador que se le ha puesto a los villanos para identificarlos que corresponde con el identificador del entrenador padre</td>
   </tr>
@@ -360,7 +360,7 @@ Lider_gimnasio: Es un entrenador que lidera un gimnasio y combate contra otros e
 </thead>
 <tbody>
   <tr>
-    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/LiderGimnasio.png"/></td>
+    <td rowspan="2"><img width="200px" src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/LiderGimnasio.png"/></td>
     <td>Id_entrenador</td>
     <td>Es un identificador que se le ha puesto a los lideres de gimnasio para identificarlos que corresponde con el identificador del entrenador padre</td>
   </tr>
@@ -385,7 +385,7 @@ Entrenador_casual: Es el entrenador mas comun que se mueve por el mapa con el fi
 </thead>
 <tbody>
   <tr>
-    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/EntrenadorCasual.png"/></td>
+    <td rowspan="2"><img width="200px" src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/EntrenadorCasual.png"/></td>
     <td>Id_entrenador</td>
     <td>Es un identificador que se le ha puesto a los entrenadores casuales para identificarlos que corresponde con el identificador del entrenador padre</td>
   </tr>
@@ -410,7 +410,7 @@ Campeon_liga: Es el entrenador mas fuerte de la region.
 </thead>
 <tbody>
   <tr>
-    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/CampeonLiga.png"/></td>
+    <td rowspan="2"><img width="200px" src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/CampeonLiga.png"/></td>
     <td>Id_entrenador</td>
     <td>Es un identificador que se le ha puesto a los campeones de liga para identificarlos que corresponde con el identificador del entrenador padre</td>
   </tr>
@@ -435,7 +435,7 @@ Alto_mando: Son los entrenadores que protegen al campeon de liga.
 </thead>
 <tbody>
   <tr>
-    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/AltoMando.png"/></td>
+    <td rowspan="2"><img width="200px" src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/AltoMando.png"/></td>
     <td>Id_entrenador</td>
     <td>Es un identificador que se le ha puesto a los alto mando para identificarlos que corresponde con el identificador del entrenador padre</td>
   </tr>
@@ -460,7 +460,7 @@ Es una entidad fuerte y tiene estos atributos:
 </thead>
 <tbody>
   <tr>
-    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Tipo.png"/></td>
+    <td rowspan="2"><img width="200px" src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Tipo.png"/></td>
     <td>Nombre</td>
     <td>Nombre identificatorio del tipo</td>
   </tr>
