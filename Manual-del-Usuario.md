@@ -232,7 +232,7 @@ como se ve en la imagen hay 5 opciones al elegir :
 <table>
 <tbody>
   <tr>
-    <td rowspan="6"><img  src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/insertar.png"/></td>
+    <td rowspan="7"><img  src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/insertar.png"/></td>
     <td>Tecla</td>
     <td>Insertar</td>
   </tr>
@@ -252,7 +252,6 @@ como se ve en la imagen hay 5 opciones al elegir :
 <tr>
     <td>4 </td>
     <td>Insertar por movimiento</td>
-  </tr>
 <tr>
     <td>0 </td>
     <td>Salir</td>
@@ -265,7 +264,7 @@ como se ve en la imagen hay 5 opciones al elegir :
 <table>
 <tbody>
   <tr>
-    <td rowspan="6"><img  src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/eliminar.png"/></td>
+    <td rowspan="7"><img  src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/eliminar.png"/></td>
     <td>Tecla</td>
     <td>Eliminar</td>
   </tr>
@@ -282,10 +281,9 @@ como se ve en la imagen hay 5 opciones al elegir :
     <td>Eliminar por objecto</td>
   </tr>
 <tr>
-<tr>
     <td>4 </td>
     <td>Eliminar por movimiento</td>
-  </tr>
+  
 <tr>
     <td>0 </td>
     <td>Salir</td>
@@ -298,7 +296,7 @@ como se ve en la imagen hay 5 opciones al elegir :
 <table>
 <tbody>
   <tr>
-    <td rowspan="6"><img  src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/modificar.png"/></td>
+    <td rowspan="7"><img  src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/modificar.png"/></td>
     <td>Tecla</td>
     <td>Modificar</td>
   </tr>
@@ -318,7 +316,6 @@ como se ve en la imagen hay 5 opciones al elegir :
 <tr>
     <td>4 </td>
     <td>Modificar por movimiento</td>
-  </tr>
 <tr>
     <td>0 </td>
     <td>Salir</td>
