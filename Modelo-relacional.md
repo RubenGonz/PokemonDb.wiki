@@ -12,7 +12,7 @@ Un objeto puede que no lo lleve nadie o pueden llevarlo muchos entrenadores.
 
 ### Movimientos provoca estado 
 
-![Movimientos provoca estado ](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/moviminento%20estado.png)
+![Movimiento provoca estado ](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/MovimientoProvocaEstado.png)
 
 Un movimiento puede ocasionar un unico estado o no provocarlo.
 
@@ -20,15 +20,27 @@ Un estado puede ser provocado por un movimiento como minimo para que este estado
 
 ### Objecto equipa pokemon
 
-![Objecto  equipa  pokemon](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/objecto%20pokemon.png)
+![Pokemon equipa objeto](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonEquipaObjeto.png)
+
+Un pokemon puede tener 1 objeto o ninguno.
+
+Un objeto puede ser tenido por ningun pokemon o por muchos.
 
 ### Pokemon tiene caracteristicas
 
-![Pokemon tiene caracteristicas](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/pokemon%20carateristicas.png)
+![Pokemon tiene caracteristicas](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonTieneCaracteristicas.png)
+
+Un pokemon puede tener unas unicas caracteristicas distintivas.
+
+Las caracteristicas son unicas y siempre estan presentes.
 
 ### Pokemon conoce moviniento
 
-![Pokemon conoce moviniento](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/pokemon%20movimiento.png)
+![Pokemon conoce moviniento](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonConoceMovimiento.png)
+
+Un pokemon conoce como minimo un movimiento.
+
+Un movimiento puede ser conocido por muchos pokemon.
 
 ### Isa objecto
 
