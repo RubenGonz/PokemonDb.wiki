@@ -124,6 +124,7 @@ como se ve en la imagen hay 5 opciones al elegir :
     <td>4 </td>
     <td>Buscar Los objectos que tiene un entrenador </td>
   </tr>
+<tr>
     <td>0 </td>
     <td>Salir</td>
   </tr>
@@ -180,9 +181,12 @@ como se ve en la imagen hay 5 opciones al elegir :
 <tr>
     <td>3 </td>
     <td>Buscar Los movimientos por el estado que procova</td>
-  </tr>
+ </tr>
+<tr>
     <td>4 </td>
     <td>Buscar Los moviminetos por su categoria</td>
+</tr>
+<tr>
     <td>0 </td>
     <td>Salir</td>
   </tr>
