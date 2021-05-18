@@ -4,7 +4,7 @@ Aqui veremos las relaciones que hay en el modelo relacional
 
 ### Entenador equipa objecto
 
-![entrenador objecto](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/entrenador%20objeto.png)
+![entrenador equipa objecto](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/EntrenadorEquipaObjeto.png)
 
 Un entrenador puede que no lleve objetos o puede llevar varios.
 
