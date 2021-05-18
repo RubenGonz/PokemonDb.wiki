@@ -350,43 +350,123 @@ Villano: Es un entrenador que tiene fines malvados.
 
 Lider_gimnasio: Es un entrenador que lidera un gimnasio y combate contra otros entrenadores para ver si es digno de su medalla.
 
-| Atributos |Descripcion|
-| ------------- | ------------- |
-| Id_entrenador|Es un identificador que se le ha puesto a los lideres ed gimnasio para identificarlos que corresponde con el identificador del entrenador padre.|
-| Medalla |El numero de medalla que le da a los entrenadores casuales|
+<table>
+<thead>
+  <tr>
+    <th>Imagen</th>
+    <th>Atributos</th>
+    <th>Descripcion</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/LiderGimnasio.png"/></td>
+    <td>Id_entrenador</td>
+    <td>Es un identificador que se le ha puesto a los lideres de gimnasio para identificarlos que corresponde con el identificador del entrenador padre</td>
+  </tr>
+  <tr>
+    <td>Medalla</td>
+    <td>El numero de medalla que le da a los entrenadores casuales</td>
+  </tr>
+</tbody>
+</table>
 
 ## Entrenador_casual
 
 Entrenador_casual: Es el entrenador mas comun que se mueve por el mapa con el fin de vencer al campeon.
 
-| Atributos |Descripcion|
-| ------------- | ------------- |
-| Id_entrenador|Es un identificador que se le ha puesto a los entrenadores casuales para identificarlos que corresponde con el identificador del entrenador padre.|
-| Cantidad_medallas | Es la cantidad de medallas que el entrenador ha conseguido|
+<table>
+<thead>
+  <tr>
+    <th>Imagen</th>
+    <th>Atributos</th>
+    <th>Descripcion</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/EntrenadorCasual.png"/></td>
+    <td>Id_entrenador</td>
+    <td>Es un identificador que se le ha puesto a los entrenadores casuales para identificarlos que corresponde con el identificador del entrenador padre</td>
+  </tr>
+  <tr>
+    <td>Cantidad_medallas</td>
+    <td>Es la cantidad de medallas que el entrenador ha conseguido</td>
+  </tr>
+</tbody>
+</table>
 
 ## Campeon_liga
 
 Campeon_liga: Es el entrenador mas fuerte de la region.
 
-| Atributos |Descripcion|
-| ------------- | ------------- |
-| Id_entrenador|Es un identificador que se le ha puesto a los campeones de liga para identificarlos que corresponde con el identificador del entrenador padre.|
-| Region | Region de donde son campeones|
+<table>
+<thead>
+  <tr>
+    <th>Imagen</th>
+    <th>Atributos</th>
+    <th>Descripcion</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/CampeonLiga.png"/></td>
+    <td>Id_entrenador</td>
+    <td>Es un identificador que se le ha puesto a los campeones de liga para identificarlos que corresponde con el identificador del entrenador padre</td>
+  </tr>
+  <tr>
+    <td>Region</td>
+    <td>Region de donde son campeones</td>
+  </tr>
+</tbody>
+</table>
 
 ## Alto_mando
 
-Alto_mando: Son  los entrenadores que protegen al campeon de liga.
+Alto_mando: Son los entrenadores que protegen al campeon de liga.
 
-| Atributos |Descripcion|
-| ------------- | ------------- |
-| Id_entrenador|Es un identificador que se le ha puesto a los alto mando para identificarlos que corresponde con el identificador del entrenador padre.|
-| Tipo_principal |El tipo principal de los pokemon que usan|
+<table>
+<thead>
+  <tr>
+    <th>Imagen</th>
+    <th>Atributos</th>
+    <th>Descripcion</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/AltoMando.png"/></td>
+    <td>Id_entrenador</td>
+    <td>Es un identificador que se le ha puesto a los alto mando para identificarlos que corresponde con el identificador del entrenador padre</td>
+  </tr>
+  <tr>
+    <td>Tipo_principal</td>
+    <td>El tipo principal de los pokemon que usan</td>
+  </tr>
+</tbody>
+</table>
 
 ## Tipo
 
 Es una entidad fuerte y tiene estos atributos:
 
-| Atributos |Descripcion|
-| ------------- | ------------- |
-| Nombre| Nombre identificatorio del tipo|
-| Color| Color principal con el que se le representa|
+<table>
+<thead>
+  <tr>
+    <th>Imagen</th>
+    <th>Atributos</th>
+    <th>Descripcion</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="2"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Entidades/Tipo.png"/></td>
+    <td>Nombre</td>
+    <td>Nombre identificatorio del tipo</td>
+  </tr>
+  <tr>
+    <td>Color</td>
+    <td>Color principal con el que se le representa</td>
+  </tr>
+</tbody>
+</table>
