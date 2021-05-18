@@ -8,14 +8,9 @@ El objetivo de crear base de datos es poder extraer información con resultados 
 **Pokémon , Características ,Estadisticas_base, Movimiento ,Tipo, Objeto ,  Estados  ,Entrenador ,Villano ,Campeon_liga ,Lider_gimnasio , Alto_mando , Entrenador_casual ,Objeto
 Objeto_comun , Maquina , Pokeball**.
 
-## **Estructura de la base de datos**
+## [ **Estructura de la base de datos**](https://github.com/RubenGonz/PokemonDb/wiki/Estructura-de-la-base-de-datos)
 
-  La esctructura va a contener : 
 
- [Modelo relacional](https://github.com/RubenGonz/PokemonDb/wiki/Modelo-relacional)
-
- [Paso a tabla](https://github.com/RubenGonz/PokemonDb/wiki/Paso-a-tabla) 
-
- [Normalizacion](https://github.com/RubenGonz/PokemonDb/wiki/Nomalizacion)
+ 
  
 
