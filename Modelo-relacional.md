@@ -27,7 +27,7 @@ Las estadisticas son unicas y siempre estan presentes.
 
 Un pokemon puede evolucionar a otro pokemon o puede no evolucionar.
 
-Las pokemon puede no haber evolucionado o haber evolucionado.
+Las pokemon puede no haber evolucionado o haber evolucionado de varios pokemon.
 
 
 ### Pokemon equipa objeto
