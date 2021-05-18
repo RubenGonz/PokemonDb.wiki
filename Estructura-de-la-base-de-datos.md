@@ -3,12 +3,12 @@
 
 ## Modelo relacional
 
-![Modelo Relacional](https://github.com/RubenGonz/PokemonDb/blob/main/Diagramas/ModeloRelacional.png)
+![Modelo Relacional](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Diagramas/ModeloRelacional.png)
 
 ## Paso a tabla
 
-![Paso a tabla](https://github.com/RubenGonz/PokemonDb/blob/main/Diagramas/PasoATabla.png)
+![Paso a tabla](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Diagramas/PasoATabla.png)
 
 ## Normalizacion
 
-![Normalizacion](https://github.com/RubenGonz/PokemonDb/blob/main/Diagramas/PasoATabla.png)
+![Normalizacion](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Diagramas/PasoATabla.png)
