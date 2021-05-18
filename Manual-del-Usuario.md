@@ -30,7 +30,7 @@ como se ve en la imagen hay 5 opciones al elegir :
 <table>
 <tbody>
   <tr>
-    <td rowspan="5"><img  src="https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/menu%20Usuario.png"/></td>
+    <td rowspan="6"><img  src="https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/menu%20Usuario.png"/></td>
     <td>Tecla</td>
     <td>Modo Busqueda</td>
   </tr>
@@ -40,11 +40,15 @@ como se ve en la imagen hay 5 opciones al elegir :
   </tr>
 <tr>
     <td>2 </td>
-    <td>Buscar por objecto</td>
+    <td>Buscar por entrenador</td>
   </tr>
 <tr>
     <td>3 </td>
-    <td>Buscar  por movimiento</td>
+    <td>Buscar  por objeto</td>
+  </tr>
+<tr>
+    <td>4 </td>
+    <td>Buscar por movimiento</td>
   </tr>
 <tr>
     <td>0 </td>
@@ -55,8 +59,7 @@ como se ve en la imagen hay 5 opciones al elegir :
 
 
 
-Buscar por pokemon : 
-
+#### Buscar por pokemon : 
 
 <table>
 <tbody>
@@ -96,40 +99,95 @@ Buscar por pokemon :
 
 
 
-Buscar por entrenador : 
+#### Buscar por entrenador : 
 
-![buscar entrenador](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/buscarentrenador.png)
+<table>
+<tbody>
+  <tr>
+    <td rowspan="8"><img  src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/buscarentrenador.png"/></td>
+    <td>Tecla</td>
+    <td>Buscar entrenador</td>
+  </tr>
+<tr>
+    <td>1 </td>
+    <td>Buscar Un entrenador por nombre</td>
+  </tr>
+  <tr>
+    <td>2 </td>
+    <td>Buscar Un entrenador por sus pokemons</td>
+  </tr>
+<tr>
+    <td>3 </td>
+    <td>Buscar Un entrenador por la cantidad de medallas que tiene</td>
+  </tr>
+<tr>
+    <td>4 </td>
+    <td>Buscar Los objectos que tiene un entrenador </td>
+  </tr>
+    <td>0 </td>
+    <td>Salir</td>
+  </tr>
+</tbody>
+</table>
 
-| buscar entrenador |tecla|
-| ------------- | ------------- |
-| Buscar Un entrenador por nombre| 1|
-| Buscar Un entrenador por sus pokemons  |2|
-| Buscar Un entrenador por la cantidad de medallas que tiene | 3|
-| Buscar Los objectos que tiene un entrenador| 4|
-| Salir  |0|
 
-Buscar por objecto :
 
-![buscar objecto](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/buscar%20objecto.png)
+#### Buscar por objecto :
 
-| buscar objeto |tecla|
-| ------------- | ------------- |
-| Buscar Un objeto por su nombre| 1|
-| Buscar Objetos por el modo de obtencion |2|
-| Buscar Una maquina por el movimiento que tiene | 3|
-| Salir  |0|
+<table>
+<tbody>
+  <tr>
+    <td rowspan="5"><img  src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/buscar%20objecto.png"/></td>
+    <td>Tecla</td>
+    <td>Buscar objeto</td>
+  </tr>
+<tr>
+    <td>1 </td>
+    <td>Buscar Un objeto por su nombre</td>
+  </tr>
+  <tr>
+    <td>2 </td>
+    <td>Buscar Objetos por el modo de obtencion</td>
+  </tr>
+<tr>
+    <td>3 </td>
+    <td>Buscar Una maquina por el movimiento que tiene</td>
+  </tr>
+    <td>0 </td>
+    <td>Salir</td>
+  </tr>
+</tbody>
+</table>
 
-Buscar por movimiento : 
 
-![Buscar  por movimiento](https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/buscra%20movimiento.png)
 
-| Buscar  por movimiento |tecla|
-| ------------- | ------------- |
-| Buscar Movimiento por su nombre| 1|
-| Buscar Los movimientos que tiene un pokemon |2|
-| Buscar Los movimientos por el estado que procova | 3|
-|Buscar Los moviminetos por su categoria|4|
-| Salir  |0|
+#### Buscar por movimiento : 
+<table>
+<tbody>
+  <tr>
+    <td rowspan="6"><img  src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/buscra%20movimiento.png"/></td>
+    <td>Tecla</td>
+    <td>Buscar movimiento</td>
+  </tr>
+<tr>
+    <td>1 </td>
+    <td>Buscar Movimiento por su nombre</td>
+  </tr>
+  <tr>
+    <td>2 </td>
+    <td>Buscar Los movimientos que tiene un pokemon</td>
+  </tr>
+<tr>
+    <td>3 </td>
+    <td>Buscar Los movimientos por el estado que procova</td>
+  </tr>
+    <td>4 </td>
+    <td>Buscar Los moviminetos por su categoria</td>
+    <td>0 </td>
+    <td>Salir</td>
+  </tr>
+</tbody>
+</table>
 
 
 ***
