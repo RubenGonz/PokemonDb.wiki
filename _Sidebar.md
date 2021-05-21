@@ -8,7 +8,7 @@
 * [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/dato.png" width="12%">Base de datos PokemonDb<img/>](https://github.com/RubenGonz/PokemonDb/wiki/PokemonDb-base-de-datos)
   * [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/especificacion.png" width="10%">Hoja de especificaciones<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Hoja-de-especificaciones)
   * [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/estructura-de-la-jerarquia.png" width="10%">Estructura de la base de datos<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Estructura-de-la-base-de-datos)
-    * [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/normalizacion.png" width="10%">Modelo relacional<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Modelo-relacional)
-    * [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/tabla.png" width="10%">Paso a tabla<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Paso-a-tabla)
-    * [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/relacional.png" width="10%">Normalizacion<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Nomalizacion)
+    * [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/normalizacion.png" width="10%">Explicación del modelo relacional<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Modelo-relacional)
+    * [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/tabla.png" width="10%">Explicación del paso a tabla<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Paso-a-tabla)
+    * [<img src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/relacional.png" width="10%">Explicación de la normalizacion<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Nomalizacion)
     
