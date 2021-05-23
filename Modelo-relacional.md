@@ -1,4 +1,4 @@
-## Modelo relacional
+## Aqui veremos las relaciones que hay en el modelo relacional
 
 Aqui veremos las relaciones que hay en el modelo relacional
 
