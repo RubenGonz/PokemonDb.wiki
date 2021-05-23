@@ -1,5 +1,40 @@
 ## Aqui veremos las relaciones que hay en el modelo relacional
 
+<table>
+<thead>
+  <tr>
+    <th colspan="4">Modelo relacional</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Pokemon tiene características</td>
+    <td>Pokemon tiene estadísticas</td>
+    <td>Pokemon evoluciona pokemon</td>
+    <td>Pokemon equipa objeto</td>
+  </tr>
+  <tr>
+    <td>Pokemon conoce movimiento</td>
+    <td>Movimiento pertenece tipo</td>
+    <td>Movimiento provoca estado</td>
+    <td>Entrenador equipa objeto</td>
+  </tr>
+  <tr>
+    <td>Entrenador tiene pokemon</td>
+    <td>Pokemon pertenece tipo</td>
+    <td>Alto mando pertenece tipo</td>
+    <td>Maquina contiene movimiento</td>
+  </tr>
+  <tr>
+    <td colspan="2">Isa Objeto</td>
+    <td colspan="2">Isa Entrenador</td>
+  </tr>
+  <tr>
+    <td colspan="4">Resultado final</td>
+  </tr>
+</tbody>
+</table>
+
 ### Pokemon tiene caracteristicas
 
 ![Pokemon tiene caracteristicas](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonTieneCaracteristicas.png)
