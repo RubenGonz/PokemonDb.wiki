@@ -2,13 +2,13 @@
  
 Para acceder a esta aplicación solo tendremos que dirigirnos a [PokemonDb](https://github.com/RubenGonz/PokemonDb) desde
 nuestro navegador web  para descargar pokemonDb y utilizarlo 
-> _Si no lo tiene instalado  dirigete a [PokemonDb intalaccion](https://github.com/RubenGonz/PokemonDb/wiki/MANUAL-DE--INSTALACIÓN)_
+> _Si no lo tiene instalado  dirigete a [PokemonDb intalaccion](https://github.com/RubenGonz/PokemonDb/wiki/Manual-de-instalacion)_
 
 
 
 Uso de la aplicacíon  
 
-![imagen del menu principal](https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/Menu%20principal.png)
+![imagen del menu principal](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/MenuPrincipal.png)
 
 como se ve en la imagen hay tres opciones al elegir :
 
@@ -25,12 +25,12 @@ para poder elegir una  opcion pulse la tecla 1 para usuario , tecla 2 para admin
 
 ## Modo Usuario 
 
-como se ve en la imagen hay 5 opciones al elegir :
+Como se ve en la imagen hay 5 opciones al elegir :
 
 <table>
 <tbody>
   <tr>
-    <td rowspan="6"><img  src="https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/menu%20Usuario.png"/></td>
+    <td rowspan="6"><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/MenuUsuario.png"/></td>
     <td>Tecla</td>
     <td>Modo Busqueda</td>
   </tr>
@@ -59,12 +59,12 @@ como se ve en la imagen hay 5 opciones al elegir :
 
 
 
-#### Buscar por pokemon : 
+#### Buscar pokemon : 
 
 <table>
 <tbody>
   <tr>
-    <td rowspan="8"><img  src="https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/buscarPokemon.png"/></td>
+    <td rowspan="8"><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/BuscarPokemon.png"/></td>
     <td>Tecla</td>
     <td>Buscar  pokemon</td>
   </tr>
@@ -99,12 +99,12 @@ como se ve en la imagen hay 5 opciones al elegir :
 
 
 
-#### Buscar por entrenador : 
+#### Buscar entrenador : 
 
 <table>
 <tbody>
   <tr>
-    <td rowspan="8"><img  src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/buscarentrenador.png"/></td>
+    <td rowspan="8"><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/BuscarEntrenador.png"/></td>
     <td>Tecla</td>
     <td>Buscar entrenador</td>
   </tr>
@@ -133,12 +133,12 @@ como se ve en la imagen hay 5 opciones al elegir :
 
 
 
-#### Buscar por objecto :
+#### Buscar objecto :
 
 <table>
 <tbody>
   <tr>
-    <td rowspan="5"><img  src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/buscar%20objecto.png"/></td>
+    <td rowspan="5"><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/BuscarObjecto.png"/></td>
     <td>Tecla</td>
     <td>Buscar objeto</td>
   </tr>
@@ -162,11 +162,11 @@ como se ve en la imagen hay 5 opciones al elegir :
 
 
 
-#### Buscar por movimiento : 
+#### Buscar movimiento : 
 <table>
 <tbody>
   <tr>
-    <td rowspan="6"><img  src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/buscra%20movimiento.png"/></td>
+    <td rowspan="6"><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/BuscarMovimiento.png"/></td>
     <td>Tecla</td>
     <td>Buscar movimiento</td>
   </tr>
@@ -196,14 +196,14 @@ como se ve en la imagen hay 5 opciones al elegir :
 
 ***
 
-## Modo Admin
+## Modo admin
 
  _Nota: Para entrar en modo Admin tienes que introducir una contraseña para comprobar si eres administrador_
 
 <table>
 <tbody>
   <tr>
-    <td rowspan="6"><img  src="https://raw.githubusercontent.com/RubenGonz/PokemonDb/develop/Imagenes/menuAdmin.png"/></td>
+    <td rowspan="6"><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/MenuAdmin.png"/></td>
     <td>Tecla</td>
     <td>Modo Busqueda</td>
   </tr>
@@ -232,7 +232,7 @@ como se ve en la imagen hay 5 opciones al elegir :
 <table>
 <tbody>
   <tr>
-    <td rowspan="7"><img  src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/insertar.png"/></td>
+    <td rowspan="7"><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/Insertar.png"/></td>
     <td>Tecla</td>
     <td>Insertar</td>
   </tr>
@@ -264,7 +264,7 @@ como se ve en la imagen hay 5 opciones al elegir :
 <table>
 <tbody>
   <tr>
-    <td rowspan="7"><img  src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/eliminar.png"/></td>
+    <td rowspan="7"><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/Eliminar.png"/></td>
     <td>Tecla</td>
     <td>Eliminar</td>
   </tr>
@@ -296,7 +296,7 @@ como se ve en la imagen hay 5 opciones al elegir :
 <table>
 <tbody>
   <tr>
-    <td rowspan="7"><img  src="https://github.com/RubenGonz/PokemonDb/blob/develop/Imagenes/modificar.png"/></td>
+    <td rowspan="7"><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/Modificar.png"/></td>
     <td>Tecla</td>
     <td>Modificar</td>
   </tr>
