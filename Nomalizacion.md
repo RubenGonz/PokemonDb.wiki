@@ -10,7 +10,7 @@
   <tr>
     <td>Pokemon</td>
     <td>Conoce</td>
-    <td><a src="https://github.com/RubenGonz/PokemonDb/wiki/Nomalizacion#movimiento"> Normalizacion </a></td>
+    <td><a src="https://github.com/RubenGonz/PokemonDb/wiki/Nomalizacion"> Normalizacion </a></td>
     <td>Provoca</td>
   </tr>
   <tr>
