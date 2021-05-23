@@ -8,34 +8,35 @@
 </thead>
 <tbody>
   <tr>
-    <td>Pokemon tiene características</td>
-    <td>Pokemon tiene estadísticas</td>
-    <td>Pokemon evoluciona pokemon</td>
-    <td>Pokemon equipa objeto</td>
+    <td><a href="#PokemonTieneCaracteristicas">Pokemon tiene características</a></td>
+    <td><a href="#PokemonTieneEstadisticasBase">Pokemon tiene estadísticas base</a></td>
+    <td><a href="#PokemonEvolucionaPokemon">Pokemon evoluciona pokemon</a></td>
+    <td><a href="#PokemonEquipaObjeto">Pokemon equipa objeto</a></td>
   </tr>
   <tr>
-    <td>Pokemon conoce movimiento</td>
-    <td>Movimiento pertenece tipo</td>
-    <td>Movimiento provoca estado</td>
-    <td>Entrenador equipa objeto</td>
+    <td><a href="#PokemonConoceMovimiento">Pokemon conoce movimiento</a></td>
+    <td><a href="#MovimientoPerteneceTipo">Movimiento pertenece tipo</a></td>
+    <td><a href="#MovimientoProvocaEstado">Movimiento provoca estado</a></td>
+    <td><a href="#EntrenadorEquipaObjeto">Entrenador equipa objeto</a></td>
   </tr>
   <tr>
-    <td>Entrenador tiene pokemon</td>
-    <td>Pokemon pertenece tipo</td>
-    <td>Alto mando pertenece tipo</td>
-    <td>Maquina contiene movimiento</td>
+    <td><a href="#EntrenadorTienePokemon">Entrenador tiene pokemon</a></td>
+    <td><a href="#PokemonPerteneceTipo">Pokemon pertenece tipo</a></td>
+    <td><a href="#AltoMandoPerteneceTipo">Alto mando pertenece tipo</a></td>
+    <td><a href="#MaquinaContieneMovimiento">Maquina contiene movimiento</a></td>
   </tr>
   <tr>
-    <td colspan="2">Isa Objeto</td>
-    <td colspan="2">Isa Entrenador</td>
+    <td colspan="2"><a href="#IsaObjeto">Isa Objeto</a></td>
+    <td colspan="2"><a href="#IsaEntrenador">Isa Entrenador</a></td>
   </tr>
   <tr>
-    <td colspan="4">Resultado final</td>
+    <td colspan="4"><a href="#ResultadoFinal">Resultado final</a></td>
   </tr>
 </tbody>
 </table>
 
 
+<a id="PokemonTieneCaracteristicas"></a>
 ### Pokemon tiene caracteristicas
 
 ![Pokemon tiene caracteristicas](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonTieneCaracteristicas.png)
