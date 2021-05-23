@@ -32,7 +32,7 @@
     <td><a href="#Tipo">Tipo</a></td>
   </tr>
 </tbody>
-
+</table>
 
 ## Pokémon 
 
