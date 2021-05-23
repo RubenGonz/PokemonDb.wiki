@@ -1,8 +1,5 @@
 ## Aqui veremos las relaciones que hay en el modelo relacional
 
-Aqui veremos las relaciones que hay en el modelo relacional
-
-
 ### Pokemon tiene caracteristicas
 
 ![Pokemon tiene caracteristicas](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonTieneCaracteristicas.png)
