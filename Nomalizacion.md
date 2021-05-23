@@ -10,7 +10,7 @@
   <tr>
     <td>Pokemon</td>
     <td>Conoce</td>
-    <td><a src="https://github.com/RubenGonz/PokemonDb/wiki/Nomalizacion"> Normalizacion </a></td>
+    <td>Movimiento</td>
     <td>Provoca</td>
   </tr>
   <tr>
@@ -158,6 +158,30 @@ También está en segunda forma normal porque está en primera forma normal y ad
 #### 3ª Forma normal
 Se encuentra en 3ª forma normal porque está en segunda forma normal y cada atributo de la entidad no depende transitivamente de la clave primaria.
 
+### Objeto_comun
+
+#### 1ª Forma normal 
+
+La tabla Pokemon esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
+
+#### 2ª Forma normal 
+También está en segunda forma normal porque está en primera forma normal y ademas todos los atributos que no son la propia clave primaria dependen de esta.
+
+#### 3ª Forma normal
+Se encuentra en 3ª forma normal porque está en segunda forma normal y cada atributo de la entidad no depende transitivamente de la clave primaria.
+
+### Maquina
+
+#### 1ª Forma normal 
+
+La tabla Pokemon esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
+
+#### 2ª Forma normal 
+También está en segunda forma normal porque está en primera forma normal y ademas todos los atributos que no son la propia clave primaria dependen de esta.
+
+#### 3ª Forma normal
+Se encuentra en 3ª forma normal porque está en segunda forma normal y cada atributo de la entidad no depende transitivamente de la clave primaria.
+
 ### Entrenador_equipa
 
 #### 1ª Forma normal 
@@ -182,18 +206,6 @@ También está en segunda forma normal porque está en primera forma normal y ad
 #### 3ª Forma normal
 Se encuentra en 3ª forma normal porque está en segunda forma normal y cada atributo de la entidad no depende transitivamente de la clave primaria.
 
-### Lider_gimnasio
-
-#### 1ª Forma normal 
-
-La tabla Pokemon esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
-
-#### 2ª Forma normal 
-También está en segunda forma normal porque está en primera forma normal y ademas todos los atributos que no son la propia clave primaria dependen de esta.
-
-#### 3ª Forma normal
-Se encuentra en 3ª forma normal porque está en segunda forma normal y cada atributo de la entidad no depende transitivamente de la clave primaria.
-
 ### Villano
 
 #### 1ª Forma normal 
@@ -206,7 +218,31 @@ También está en segunda forma normal porque está en primera forma normal y ad
 #### 3ª Forma normal
 Se encuentra en 3ª forma normal porque está en segunda forma normal y cada atributo de la entidad no depende transitivamente de la clave primaria.
 
+### Lider_gimnasio
+
+#### 1ª Forma normal 
+
+La tabla Pokemon esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
+
+#### 2ª Forma normal 
+También está en segunda forma normal porque está en primera forma normal y ademas todos los atributos que no son la propia clave primaria dependen de esta.
+
+#### 3ª Forma normal
+Se encuentra en 3ª forma normal porque está en segunda forma normal y cada atributo de la entidad no depende transitivamente de la clave primaria.
+
 ### Entrenador_casual
+
+#### 1ª Forma normal 
+
+La tabla Pokemon esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
+
+#### 2ª Forma normal 
+También está en segunda forma normal porque está en primera forma normal y ademas todos los atributos que no son la propia clave primaria dependen de esta.
+
+#### 3ª Forma normal
+Se encuentra en 3ª forma normal porque está en segunda forma normal y cada atributo de la entidad no depende transitivamente de la clave primaria.
+
+### Campeon_liga
 
 #### 1ª Forma normal 
 
@@ -254,7 +290,7 @@ También está en segunda forma normal porque está en primera forma normal y ad
 #### 3ª Forma normal
 Se encuentra en 3ª forma normal porque está en segunda forma normal y cada atributo de la entidad no depende transitivamente de la clave primaria.
 
-### Estadísticas_base
+### Estadisticas_base
 
 #### 1ª Forma normal 
 
