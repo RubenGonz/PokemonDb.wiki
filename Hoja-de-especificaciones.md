@@ -1,4 +1,4 @@
-# Aqui veremos las entidades principales con sus atributos
+## Aqui veremos las entidades principales con sus atributos
 
 <table>
 <thead>
@@ -34,6 +34,7 @@
 </tbody>
 </table>
 
+<a id="Pokemon"></a>
 ## Pokémon 
 
 Es una entidad fuerte  y tiene estos atributos:
@@ -59,6 +60,7 @@ Es una entidad fuerte  y tiene estos atributos:
 </tbody>
 </table>
 
+<a id="Movimiento"></a>
 ## Movimiento
 
 Es una entidad debil ya que depende de que la haga un pokemon y tiene estos atributos:
@@ -100,6 +102,7 @@ Es una entidad debil ya que depende de que la haga un pokemon y tiene estos atri
 </tbody>
 </table>
 
+<a id="Objeto"></a>
 ## Objeto
 
 Dentro de objetos tenemos varios tipos diferenciados que tratamos como otras entidades ( ISA):
@@ -133,6 +136,7 @@ Objeto es padre de una Isa.
 
 Dentro de la ISA entran :
 
+<a id="ObjetoComun"></a>
 ## Objetos_comunes
 
 Objetos_comunes: Es el tipo de objeto más habitual.
@@ -158,7 +162,9 @@ Objetos_comunes: Es el tipo de objeto más habitual.
 </tbody>
 </table>
 
-##  Maquina
+
+<a id="Maquina"></a>
+## Maquina
 
 Maquina: Es una máquina que hace aprender a un pokémon un movimiento en específico pero se gasta.
 
@@ -183,6 +189,7 @@ Maquina: Es una máquina que hace aprender a un pokémon un movimiento en espec�
 </tbody>
 </table>
 
+<a id="Pokeball"></a>
 ## Pokeball
 
 Pokeball: Es una esfera que sirve para capturar a los pokemon.
@@ -208,6 +215,7 @@ Pokeball: Es una esfera que sirve para capturar a los pokemon.
 </tbody>
 </table>
 
+<a id="Caracteristica"></a>
 ## Característica
 
 Es una entidad débil que depende de “Pokemon” y que tiene estos atributos:
@@ -249,6 +257,7 @@ Es una entidad débil que depende de “Pokemon” y que tiene estos atributos:
 </tbody>
 </table>
 
+<a id="EstadisticaBase"></a>
 ## Estadisticas_base
 
 Es una entidad débil que depende de “Pokemon” y que tiene estos atributos:
@@ -294,6 +303,7 @@ Es una entidad débil que depende de “Pokemon” y que tiene estos atributos:
 </tbody>
 </table>
 
+<a id="Estado"></a>
 ## Estado
 
 Es una entidad debil ya que depende de los movimientos y que tiene estos atributos:
@@ -327,6 +337,7 @@ Es una entidad debil ya que depende de los movimientos y que tiene estos atribut
 </tbody>
 </table>
 
+<a id="Entrenador"></a>
 ## Entrenador
 
 Dentro de entrenador tenemos varios tipos diferenciados que tratamos como otras entidades ( ISA):
@@ -356,6 +367,7 @@ Entrenador es padre de una Isa.
 
 Dentro de la ISA entran :
 
+<a id="Villano"></a>
 ## Villano 
 
 Villano: Es un entrenador que tiene fines malvados.
@@ -381,6 +393,7 @@ Villano: Es un entrenador que tiene fines malvados.
 </tbody>
 </table>
 
+<a id="LiderGimnasio"></a>
 ## Lider_gimnasio
 
 Lider_gimnasio: Es un entrenador que lidera un gimnasio y combate contra otros entrenadores para ver si es digno de su medalla.
@@ -406,6 +419,7 @@ Lider_gimnasio: Es un entrenador que lidera un gimnasio y combate contra otros e
 </tbody>
 </table>
 
+<a id="EntrenadorCasual"></a>
 ## Entrenador_casual
 
 Entrenador_casual: Es el entrenador mas comun que se mueve por el mapa con el fin de vencer al campeon.
@@ -431,6 +445,7 @@ Entrenador_casual: Es el entrenador mas comun que se mueve por el mapa con el fi
 </tbody>
 </table>
 
+<a id="CampeonLiga"></a>
 ## Campeon_liga
 
 Campeon_liga: Es el entrenador mas fuerte de la region.
@@ -456,6 +471,7 @@ Campeon_liga: Es el entrenador mas fuerte de la region.
 </tbody>
 </table>
 
+<a id="AltoMando"></a>
 ## Alto_mando
 
 Alto_mando: Son los entrenadores que protegen al campeon de liga.
@@ -481,6 +497,8 @@ Alto_mando: Son los entrenadores que protegen al campeon de liga.
 </tbody>
 </table>
 
+
+<a id="Tipo"></a>
 ## Tipo
 
 Es una entidad fuerte y tiene estos atributos:
