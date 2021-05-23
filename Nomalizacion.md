@@ -1,5 +1,55 @@
 ## Aqui veremos las tablas creadas debido a las reglas de la normalización.
 
+<table>
+<thead>
+  <tr>
+    <th colspan="4">Normalizacion</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Pokemon</td>
+    <td>Conoce</td>
+    <td><a src="https://github.com/RubenGonz/PokemonDb/wiki/Nomalizacion#movimiento"> Normalizacion </a></td>
+    <td>Provoca</td>
+  </tr>
+  <tr>
+    <td>Estado</td>
+    <td>Evoluciona</td>
+    <td>Pokemon_equipa</td>
+    <td>Objeto</td>
+  </tr>
+  <tr>
+    <td>Pokeball</td>
+    <td>Objeto_comun</td>
+    <td>Maquina</td>
+    <td>Entrenador_equipa</td>
+  </tr>
+  <tr>
+    <td>Entrenador</td>
+    <td>Villano</td>
+    <td>Lider_gimnasio</td>
+    <td>Entrenador_casual</td>
+  </tr>
+  <tr>
+    <td>Campeon_liga</td>
+    <td>Alto_mando</td>
+    <td>Tiene </td>
+    <td>Caracteristicas</td>
+  </tr>
+  <tr>
+    <td>Estadísticas_base</td>
+    <td>Pertenece</td>
+    <td>Tipo</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="4">Resultado final</td>
+  </tr>
+</tbody>
+</table>
+
+
 ### Pokemon
 
 #### 1ª Forma normal 
