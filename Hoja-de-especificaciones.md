@@ -1,4 +1,4 @@
-## Aqui veremos las entidades principales con sus atributos
+# Aqui veremos las entidades principales con sus atributos
 
 <table>
 <thead>
@@ -34,8 +34,7 @@
 </tbody>
 
 
-
- ## Pokémon 
+## Pokémon 
 
 Es una entidad fuerte  y tiene estos atributos:
 
