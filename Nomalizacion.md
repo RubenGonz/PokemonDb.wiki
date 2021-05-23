@@ -296,7 +296,7 @@ También está en segunda forma normal porque está en primera forma normal y ad
 #### 3ª Forma normal
 Se encuentra en 3ª forma normal porque está en segunda forma normal y cada atributo de la entidad no depende transitivamente de la clave primaria.
 
-<a id="Características"></a>
+<a id="Caracteristicas"></a>
 ### Características
 
 #### 1ª Forma normal 
