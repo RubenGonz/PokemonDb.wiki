@@ -1,3 +1,39 @@
+## Aqui veremos las entidades principales con sus atributos
+
+<table>
+<thead>
+  <tr>
+    <th colspan="4">Especificaciones</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><a href="#Pokemon">Pokemon</a></td>
+    <td><a href="#Movimiento">Movimiento</a></td>
+    <td><a href="#Objeto">Objeto</a></td>
+    <td><a href="#ObjetoComun">Objeto_comun</a></td>
+  </tr>
+  <tr>
+    <td><a href="#Maquina">Maquina</a></td>
+    <td><a href="#Pokeball">Pokeball</a></td>
+    <td><a href="#Caracteristica">Caracteristica</a></td>
+    <td><a href="#EstadisticaBase">Estadistica_base</a></td>
+  </tr>
+  <tr>
+    <td><a href="#Estado">Estado</a></td>
+    <td><a href="#Entrenador">Entrenador</a></td>
+    <td><a href="#Villano">Villano</a></td>
+    <td><a href="#LiderGimnasio">Lider_gimnasio</a></td>
+  </tr>
+  <tr>
+    <td><a href="#Entrenador_casual">Entrenador_casual</a></td>
+    <td><a href="#CampeonLiga">Campeon_liga</a></td>
+    <td><a href="#AltoMando">Alto_mando</a></td>
+    <td><a href="#Tipo">Tipo</a></td>
+  </tr>
+</tbody>
+
+
 
  ## Pokémon 
 
