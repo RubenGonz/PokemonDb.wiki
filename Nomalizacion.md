@@ -240,4 +240,6 @@ También está en segunda forma normal porque está en primera forma normal y ad
 #### 3ª Forma normal
 Se encuentra en 3ª forma normal porque está en segunda forma normal y cada atributo de la entidad no depende transitivamente de la clave primaria.
 
+## Al final la normalización queda igual ya que no se crean nuevas tablas y conserva la misma estética que en el paso a tabla:
+
 ![Normalizacion](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Diagramas/PasoATabla.png)
