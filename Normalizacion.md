@@ -71,7 +71,7 @@ Quedaria :
 
 #### 1ª Forma normal 
 
-La tabla Pokemon esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
+La tabla Conoce esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
 
 #### 2ª Forma normal 
 También está en segunda forma normal porque está en primera forma normal y ademas todos los atributos que no son la propia clave primaria dependen de esta.
@@ -88,7 +88,7 @@ Quedaria :
 
 #### 1ª Forma normal 
 
-La tabla Pokemon esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
+La tabla Movimiento esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
 
 #### 2ª Forma normal 
 También está en segunda forma normal porque está en primera forma normal y ademas todos los atributos que no son la propia clave primaria dependen de esta.
@@ -105,7 +105,7 @@ Quedaria :
 
 #### 1ª Forma normal 
 
-La tabla Pokemon esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
+La tabla Provoca esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
 
 #### 2ª Forma normal 
 También está en segunda forma normal porque está en primera forma normal y ademas todos los atributos que no son la propia clave primaria dependen de esta.
@@ -122,7 +122,7 @@ Quedaria :
 
 #### 1ª Forma normal 
 
-La tabla Pokemon esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
+La tabla Estado esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
 
 #### 2ª Forma normal 
 También está en segunda forma normal porque está en primera forma normal y ademas todos los atributos que no son la propia clave primaria dependen de esta.
@@ -139,7 +139,7 @@ Quedaria :
 
 #### 1ª Forma normal 
 
-La tabla Pokemon esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
+La tabla Evoluciona esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
 
 #### 2ª Forma normal 
 También está en segunda forma normal porque está en primera forma normal y ademas todos los atributos que no son la propia clave primaria dependen de esta.
@@ -156,7 +156,7 @@ Quedaria :
 
 #### 1ª Forma normal 
 
-La tabla Pokemon esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
+La tabla Pokemon_equipa esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
 
 #### 2ª Forma normal 
 También está en segunda forma normal porque está en primera forma normal y ademas todos los atributos que no son la propia clave primaria dependen de esta.
@@ -173,7 +173,7 @@ Quedaria :
 
 #### 1ª Forma normal 
 
-La tabla Pokemon esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
+La tabla Objeto esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
 
 #### 2ª Forma normal 
 También está en segunda forma normal porque está en primera forma normal y ademas todos los atributos que no son la propia clave primaria dependen de esta.
@@ -190,7 +190,7 @@ Quedaria :
 
 #### 1ª Forma normal 
 
-La tabla Pokemon esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
+La tabla Pokeball esta en primera forma normal porque todos los atributos de la tabla son valores atómicos.
 
 #### 2ª Forma normal 
 También está en segunda forma normal porque está en primera forma normal y ademas todos los atributos que no son la propia clave primaria dependen de esta.
