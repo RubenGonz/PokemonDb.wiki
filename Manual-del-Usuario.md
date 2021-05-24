@@ -18,44 +18,15 @@ para poder elegir una  opcion pulse la tecla 1 para usuario , tecla 2 para admin
 
 | Modo |Descripcion|
 | ------------- | ------------- |
-|  Usuario  |El modo usuario te permite buscar por diferente opciones |
-| Admin | El modo Admin te permite insertar , eliminar y modificar por diferentes opciones   |
+|  <a href="#Usuario">Usuario  |El modo usuario te permite buscar por diferente opciones |
+| <a href="#Admin"> Admin | El modo Admin te permite insertar , eliminar y modificar por diferentes opciones   |
 | Salir  | La opcion salir te permite salir del programa como su nombre lo indica  |
 
-<table>
-<thead>
-  <tr>
-    <th colspan="2">         Modo</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td><a href="#Usuario">Usuario</td>
-    <td><a href="#Admin">Admin</td>
-  </tr>
-</tbody>
-</table>
 
 ***
 
 <a id="Usuario"></a>
 ## Modo Usuario 
-
-<table>
-<thead>
-  <tr>
-    <th colspan="9">             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#Usuario">Usuario</a></th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td><a href="#Buscar pokemon">Buscar pokemon </td>
-    <td><a href="#Buscar entrenador">Buscar entrenador </td>
-    <td><a href="#Buscar objecto">Buscar objecto </td>
-    <td><a href="#Buscar movimiento">Buscar movimiento </td>
-  </tr>
-</tbody>
-</table>
 
 Como se ve en la imagen hay 5 opciones al elegir :
 
@@ -65,26 +36,32 @@ Como se ve en la imagen hay 5 opciones al elegir :
     <td rowspan="6"><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/MenuUsuario.png"/></td>
     <td>Tecla</td>
     <td>Modo Busqueda</td>
+    <td>Descripcion</td>
   </tr>
   <tr>
     <td>1 </td><a id="Buscar pokemon"></a>
     <td>Buscar Un pokemon por su numero en la pokedex</td>
+    <td></td>
   </tr>
 <tr>
     <td>2 </td>
     <td>Buscar por entrenador</td>
+    <td></td>
   </tr>
 <tr>
     <td>3 </td>
     <td>Buscar  por objeto</td>
+   <td></td>
   </tr>
 <tr>
     <td>4 </td>
     <td>Buscar por movimiento</td>
+    <td></td>
   </tr>
 <tr>
     <td>0 </td>
     <td>Salir</td>
+    <td></td>
   </tr>
 </tbody>
 </table>
@@ -228,20 +205,6 @@ Como se ve en la imagen hay 5 opciones al elegir :
 <a id="Admin"></a>
 ## Modo admin
 
-<table>
-<thead>
-  <tr>
-    <th colspan="3">        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Admin</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td><a href="#Insertar">Insertar</td>
-    <td><a href="#Eliminar">Eliminar</td>
-    <td><a href="#Modificar">Modificar</td>
-  </tr>
-</tbody>
-</table>
 
  _Nota: Para entrar en modo Admin tienes que introducir una contraseña para comprobar si eres administrador_
 
@@ -251,22 +214,27 @@ Como se ve en la imagen hay 5 opciones al elegir :
     <td rowspan="6"><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/MenuAdmin.png"/></td>
     <td>Tecla</td>
     <td>Modo Busqueda</td>
+    <td>Descripcion</td>
   </tr>
   <tr>
     <td>1 </td>
-    <td>Insertar</td>
+    <td><a href="#Eliminar">Insertar</td>
+    <td></td>
   </tr>
 <tr>
     <td>2 </td>
-    <td>Eliminar</td>
+    <td><a href="#Eliminar">Eliminar</td>
+    <td></td>
   </tr>
 <tr>
     <td>3 </td>
-    <td>Modificar</td>
+    <td><a href="#Modificar">Modificar</td>
+    <td></td>
   </tr>
 <tr>
     <td>0 </td>
     <td>Salir</td>
+    <td></td>
   </tr>
 </tbody>
 </table>
