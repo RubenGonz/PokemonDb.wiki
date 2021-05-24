@@ -11,5 +11,5 @@
     * [<img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/EnlaceRelacional.png" width="10%">Explicación del modelo relacional<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Modelo-relacional)
     * [<img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/EnlacePasoATabla.png" width="10%">Explicación del paso a tabla<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Paso-a-tabla)
     * [<img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/EnlaceNormalizacion.png" width="10%">Explicación de la normalizacion<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Normalizacion)
-  * [<img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/EnlaceNormalizacion.png" width="10%">Explicación de la normalizacion<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Normalizacion)
+  * [<img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/EnlaceNormalizacion.png" width="10%">Explicación de los procedimientos<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Procedimientos)
     
