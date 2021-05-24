@@ -228,6 +228,21 @@ Como se ve en la imagen hay 5 opciones al elegir :
 <a id="Admin"></a>
 ## Modo admin
 
+<table>
+<thead>
+  <tr>
+    <th colspan="3">        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Admin</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><a href="#Insertar">Insertar</td>
+    <td><a href="#Eliminar">Eliminar</td>
+    <td><a href="#Modificar">Modificar</td>
+  </tr>
+</tbody>
+</table>
+
  _Nota: Para entrar en modo Admin tienes que introducir una contraseña para comprobar si eres administrador_
 
 <table>
@@ -256,7 +271,7 @@ Como se ve en la imagen hay 5 opciones al elegir :
 </tbody>
 </table>
 
-
+<a id="Insertar"></a>
 #### Insertar :
 
 <table>
@@ -289,7 +304,7 @@ Como se ve en la imagen hay 5 opciones al elegir :
 </tbody>
 </table>
 
-
+<a id="Eliminar"></a>
 #### Eliminar :
 <table>
 <tbody>
@@ -321,7 +336,7 @@ Como se ve en la imagen hay 5 opciones al elegir :
 </tbody>
 </table>
 
-
+<a id="Modificar"></a>
 #### Modificar:
 <table>
 <tbody>
