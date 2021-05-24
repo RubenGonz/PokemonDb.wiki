@@ -8,6 +8,8 @@ nuestro navegador web  para descargar pokemonDb y utilizarlo
 
 Uso de la aplicacíon  
 
+
+
 ![imagen del menu principal](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/MenuPrincipal.png)
 
 como se ve en la imagen hay tres opciones al elegir :
@@ -20,10 +22,40 @@ para poder elegir una  opcion pulse la tecla 1 para usuario , tecla 2 para admin
 | Admin | El modo Admin te permite insertar , eliminar y modificar por diferentes opciones   |
 | Salir  | La opcion salir te permite salir del programa como su nombre lo indica  |
 
+<table>
+<thead>
+  <tr>
+    <th colspan="2">         Modo</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><a href="#Usuario">Usuario</td>
+    <td><a href="#Admin">Admin</td>
+  </tr>
+</tbody>
+</table>
+
 ***
 
-
+<a id="Usuario"></a>
 ## Modo Usuario 
+
+<table>
+<thead>
+  <tr>
+    <th colspan="9">             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#Usuario">Usuario</a></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><a href="#Buscar pokemon">Buscar pokemon </td>
+    <td><a href="#Buscar entrenador">Buscar entrenador </td>
+    <td><a href="#Buscar objecto">Buscar objecto </td>
+    <td><a href="#Buscar movimiento">Buscar movimiento </td>
+  </tr>
+</tbody>
+</table>
 
 Como se ve en la imagen hay 5 opciones al elegir :
 
@@ -35,7 +67,7 @@ Como se ve en la imagen hay 5 opciones al elegir :
     <td>Modo Busqueda</td>
   </tr>
   <tr>
-    <td>1 </td>
+    <td>1 </td><a id="Buscar pokemon"></a>
     <td>Buscar Un pokemon por su numero en la pokedex</td>
   </tr>
 <tr>
@@ -57,8 +89,7 @@ Como se ve en la imagen hay 5 opciones al elegir :
 </tbody>
 </table>
 
-
-
+<a id="Buscar pokemon"></a>
 #### Buscar pokemon : 
 
 <table>
@@ -97,8 +128,7 @@ Como se ve en la imagen hay 5 opciones al elegir :
 </tbody>
 </table>
 
-
-
+<a id="Buscar entrenador"></a>
 #### Buscar entrenador : 
 
 <table>
@@ -132,7 +162,7 @@ Como se ve en la imagen hay 5 opciones al elegir :
 </table>
 
 
-
+<a id="Buscar objecto"></a>
 #### Buscar objecto :
 
 <table>
@@ -161,7 +191,7 @@ Como se ve en la imagen hay 5 opciones al elegir :
 </table>
 
 
-
+<a id="Buscar movimiento"></a>
 #### Buscar movimiento : 
 <table>
 <tbody>
@@ -195,7 +225,7 @@ Como se ve en la imagen hay 5 opciones al elegir :
 
 
 ***
-
+<a id="Admin"></a>
 ## Modo admin
 
  _Nota: Para entrar en modo Admin tienes que introducir una contraseña para comprobar si eres administrador_
