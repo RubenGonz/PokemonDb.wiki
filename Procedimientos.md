@@ -17,6 +17,7 @@
 <a id="Procedimiento"></a>
 # Procedimientos : 
 
+
 ## InformacionPokemon
 
 Procedimiento que enseña todo de un pokemon al pasarle el nombre del pokemon:
@@ -35,32 +36,59 @@ El resultado de la consulta seria:
 ## MovimientosDePokemon
 
 Procedimiento que muestra los movimientos de un pokemon 
-te enseña los movimientos  de un pokemon 
-ejemplo: 
 
-Call MovimientosDePokemon("  ");  lo que va entre comillas es el nombre de pokemon 
+Enseña los movimientos de un pokemon, tenga los que tenga.
+
+Por ejemplo al escribir:
+ 
+Call MovimientosDePokemon("Dragonite");
+
+El resultado de la consulta seria:
 
 ![MovimientosDePokemon](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/MovimientosDePokemon.png)
 
-Procedimiento que muestra la evolucion de un pokemon
-te enseña la evolucion de un pokemon si es por intercambió , nivel , piedra  
-ejemplo:
 
-Call EvolucionDePokemon("  ");  lo que va entre comillas es el nombre de pokemon 
+## EvolucionDePokemon
+
+Procedimiento que muestra la evolucion de un pokemon
+
+Enseña el nombre del pokemon introducido, el nombre de la evolucion del pokemon y el modo en el que evoluciona.  
+
+Por ejemplo al escribir:
+
+Call EvolucionDePokemon("Kadabra");
+
+El resultado de la consulta seria:
 
 ![EvolucionDePokemon](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/EvolucionDePokemon.png)
 
+
+## PokemonsDeEntrenador
+
 Procedimiento que muestra los pokemon de un entrenador
-te enseña los pokemon de un entrenador la cantidad que tiene si son repetidos 
-ejemplo:
+
+Enseña los nombres de los pokemon del entrenador que le introducimos y nos especifica la cantidad de estos que tiene. 
+
+Por ejemplo al escribir:
+
+Call PokemonsDeEntrenador("Giovanni");
+
+El resultado de la consulta seria:
 
 ![PokemonsDeEntrenador](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/PokemonsDeEntrenador.png)
 
-Procedimiento que enseña los pokemon de un tipo
-te enseña los tipo de un pokemon
-ejemplo:
 
-Call PokemonDeTipo("  ");  lo que va entre comillas es el Tipo 
+## PokemonDeTipo
+
+Procedimiento que enseña los nombres de los pokemon de un tipo indicado
+
+Enseña los nombres de los pokemon que pertenezcan al tipo y el tipo
+
+Por ejemplo al escribir:
+
+Call PokemonDeTipo("Fuego"); 
+
+El resultado de la consulta seria:
 
 ![PokemonDeTipo](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/PokemonDeTipo.png)
 
@@ -68,34 +96,79 @@ Call PokemonDeTipo("  ");  lo que va entre comillas es el Tipo
 ***
 
 <a id="Vista"></a>
-### Vista: 
+# Vista: 
 
-Vista de los pokemon que son starters
-Te enseña todo los pokemon que son starters
-ejemplo:
+
+## PokemonStarters
+
+Vista de los nombres de los pokemon que tienen como categoria "starter"
+
+Enseña el nombre de los pokemon y la categoria del mismo
+
+Por ejemplo al escribir:
+
+Select * from PokemonStarters;
+
+El resultado de la consulta seria:
 
 ![PokemonStarters](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/PokemonStarters.png)
 
+
+## MovimientoConEstado
+
 Vista de los movimientos que provocan estado
-Te enseña todo los los movimientos que provocan estado
-ejemplo:
+
+Enseña los nombres de los movimientos que provocan estado y el nombre del estado que provocan
+
+Por ejemplo al escribir:
+
+Select * from MovimientoConEstado;
+
+El resultado de la consulta seria:
 
 ![MovimientoConEstado](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/MovimientoConEstado.png)
 
+
+## EntrenadoresCon8Medallas
+
 Vista de los entrenadores con todas las medallas
-Te enseña todo entrenadores con todas las medallas , el máximo de medallas son 8 
-ejemplo:
+
+Enseña el nombre de los entrenadores con todas las 8 medallas e indica la cantidad de medallas al lado 
+
+Por ejemplo al escribir:
+
+Select * from EntrenadoresCon8Medallas;
+
+El resultado de la consulta seria:
 
 ![EntrenadoresCon8Medallas](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/EntrenadoresCon8Medallas.png)
 
-Vista de los pokemon que equipan objeto
-Te enseña todo los pokemon que tiene objeto
-ejemplo:
+
+## PokemonConObjetos
+
+Vista de los pokemon que equipan objetos
+
+Enseña el nombre del pokemon y el objeto que quipa consigo
+
+Por ejemplo al escribir:
+
+Select * from PokemonConObjetos;
+
+El resultado de la consulta seria:
 
 ![PokemonConObjetos](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/PokemonConObjetos.png)
 
+
+## PokemonEvoluciona
+
 Vista de los pokemon que evolucionan con piedra
-Te enseña todo los pokemon  que evolucionan con una  piedra 
-ejemplo:
+
+Enseña el nombre del pokemon y al lado el modo en el que evoluciona 
+
+Por ejemplo al escribir:
+
+Select * from PokemonEvoluciona;
+
+El resultado de la consulta seria:
 
 ![PokemonEvoluciona](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/PokemonEvolucionaConPiedra.png)
