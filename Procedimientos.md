@@ -12,29 +12,41 @@ Los procedimientos  y vista  de PokemonDb :
 <a id="Procedimiento"></a>
 ### Procedimientos : 
  
-Procedimiento que enseña todo de un pokemon 
+Procedimiento que enseña todo de un pokemon
+te enseña  todo de un pokemon como numeroPokedex , Nombre , Peso , Altura , Especie , habilidad , Categoria , Ps , Ataque , Defensa  ,Ataque_Especial, Defensa_Especial ,Velocidad 
 ejemplo:
+
+Call InformacionPokemon("  ");  lo que va entre comillas es el nombre de pokemon 
 
 ![InformacionPokemon](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/InformacionPokemon.png)
 
 Procedimiento que muestra los movimientos de un pokemon 
+te enseña los movimientos  de un pokemon 
 ejemplo: 
+
+Call MovimientosDePokemon("  ");  lo que va entre comillas es el nombre de pokemon 
 
 ![MovimientosDePokemon](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/MovimientosDePokemon.png)
 
 Procedimiento que muestra la evolucion de un pokemon
+te enseña la evolucion de un pokemon si es por intercambió , nivel , piedra  
 ejemplo:
+
+Call EvolucionDePokemon("  ");  lo que va entre comillas es el nombre de pokemon 
 
 ![EvolucionDePokemon](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/EvolucionDePokemon.png)
 
-
 Procedimiento que muestra los pokemon de un entrenador
+te enseña los pokemon de un entrenador la cantidad que tiene si son repetidos 
 ejemplo:
 
 ![PokemonsDeEntrenador](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/PokemonsDeEntrenador.png)
 
 Procedimiento que enseña los pokemon de un tipo
+te enseña los tipo de un pokemon
 ejemplo:
+
+Call PokemonDeTipo("  ");  lo que va entre comillas es el Tipo 
 
 ![PokemonDeTipo](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/PokemonDeTipo.png)
 
@@ -45,6 +57,7 @@ ejemplo:
 ### Vista: 
 
 Vista de los pokemon que son starters
+
 ejemplo:
 
 ![PokemonStarters](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/PokemonStarters.png)
