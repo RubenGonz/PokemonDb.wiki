@@ -57,27 +57,31 @@ Call PokemonDeTipo("  ");  lo que va entre comillas es el Tipo
 ### Vista: 
 
 Vista de los pokemon que son starters
-
+Te enseña todo los pokemon que son starters
 ejemplo:
 
 ![PokemonStarters](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/PokemonStarters.png)
 
 Vista de los movimientos que provocan estado
+Te enseña todo los los movimientos que provocan estado
 ejemplo:
 
 ![MovimientoConEstado](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/MovimientoConEstado.png)
 
 Vista de los entrenadores con todas las medallas
+Te enseña todo entrenadores con todas las medallas , el máximo de medallas son 8 
 ejemplo:
 
 ![EntrenadoresCon8Medallas](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/EntrenadoresCon8Medallas.png)
 
 Vista de los pokemon que equipan objeto
+Te enseña todo los pokemon que tiene objeto
 ejemplo:
 
 ![PokemonConObjetos](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/PokemonConObjetos.png)
 
 Vista de los pokemon que evolucionan con piedra
+Te enseña todo los pokemon  que evolucionan con una  piedra 
 ejemplo:
 
 ![PokemonEvoluciona](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/PokemonEvolucionaConPiedra.png)
