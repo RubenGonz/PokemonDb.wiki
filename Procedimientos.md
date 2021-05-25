@@ -25,7 +25,7 @@
     <td><a href="#PokemonStarters">PokemonStarters</a></td>
   </tr>
   <tr>
-    <td><a href="#MovimientosConEstado">MovimientosConEstado</a></td>
+    <td><a href="#MovimientoConEstado">MovimientosConEstado</a></td>
   </tr>
   <tr>
     <td><a href="#EntrenadorCon8Medallas">EntrenadorCon8Medallas</a></td>
