@@ -3,21 +3,47 @@
 <table>
 <thead>
   <tr>
-    <th colspan="2">Tenemos:</th>
+    <th rowspan="5"><a href="#Procedimiento">Procedimientos</a></th>
+    <td><a href="#InformacionPokemon">InformacionPokemon</a></td>
+  </tr>
+  <tr>
+    <td><a href="#MovimientosDePokemon">MovimientosDePokemon</a></td>
+  </tr>
+  <tr>
+    <td><a href="#EvolucionDePokemon">EvolucionDePokemon</a></td>
+  </tr>
+  <tr>
+    <td><a href="#PokemonsDeEntrenador">PokemonsDeEntrenador</a></td>
+  </tr>
+  <tr>
+    <td><a href="#PokemonDeTipo">PokemonDeTipo</a></td>
   </tr>
 </thead>
 <tbody>
   <tr>
-    <td><a href="#Procedimiento">Procedimiento </td>
-    <td><a href="#Vista">Vista</td>
+    <th rowspan="5"><a href="#Vista">Vistas</a></th>
+    <td><a href="#PokemonStarters">PokemonStarters</a></td>
+  </tr>
+  <tr>
+    <td><a href="#MovimientosConEstado">MovimientosConEstado</a></td>
+  </tr>
+  <tr>
+    <td><a href="#EntrenadorCon8Medallas">EntrenadorCon8Medallas</a></td>
+  </tr>
+  <tr>
+    <td><a href="#PokemonConObjetos">PokemonConObjetos</a></td>
+  </tr>
+  <tr>
+    <td><a href="#PokemonEvoluciona">PokemonEvoluciona</a></td>
   </tr>
 </tbody>
 </table>
 
+
 <a id="Procedimiento"></a>
 # Procedimientos : 
 
-
+<a id="InformacionPokemon"></a>
 ## InformacionPokemon
 
 Procedimiento que enseña todo de un pokemon al pasarle el nombre del pokemon:
@@ -33,6 +59,7 @@ El resultado de la consulta seria:
 ![InformacionPokemon](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/InformacionPokemon.png)
 
 
+<a id="MovimientosDePokemon"></a>
 ## MovimientosDePokemon
 
 Procedimiento que muestra los movimientos de un pokemon 
@@ -48,6 +75,7 @@ El resultado de la consulta seria:
 ![MovimientosDePokemon](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/MovimientosDePokemon.png)
 
 
+<a id="EvolucionDePokemon"></a>
 ## EvolucionDePokemon
 
 Procedimiento que muestra la evolucion de un pokemon
@@ -63,6 +91,7 @@ El resultado de la consulta seria:
 ![EvolucionDePokemon](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/EvolucionDePokemon.png)
 
 
+<a id="PokemonsDeEntrenador"></a>
 ## PokemonsDeEntrenador
 
 Procedimiento que muestra los pokemon de un entrenador
@@ -78,6 +107,7 @@ El resultado de la consulta seria:
 ![PokemonsDeEntrenador](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/PokemonsDeEntrenador.png)
 
 
+<a id="PokemonDeTipo"></a>
 ## PokemonDeTipo
 
 Procedimiento que enseña los nombres de los pokemon de un tipo indicado
@@ -99,6 +129,7 @@ El resultado de la consulta seria:
 # Vista: 
 
 
+<a id="PokemonStarters"></a>
 ## PokemonStarters
 
 Vista de los nombres de los pokemon que tienen como categoria "starter"
@@ -114,6 +145,7 @@ El resultado de la consulta seria:
 ![PokemonStarters](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/PokemonStarters.png)
 
 
+<a id="MovimientoConEstado"></a>
 ## MovimientoConEstado
 
 Vista de los movimientos que provocan estado
@@ -129,6 +161,7 @@ El resultado de la consulta seria:
 ![MovimientoConEstado](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/MovimientoConEstado.png)
 
 
+<a id="EntrenadoresCon8Medallas"></a>
 ## EntrenadoresCon8Medallas
 
 Vista de los entrenadores con todas las medallas
@@ -144,6 +177,7 @@ El resultado de la consulta seria:
 ![EntrenadoresCon8Medallas](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/EntrenadoresCon8Medallas.png)
 
 
+<a id="PokemonConObjetos"></a>
 ## PokemonConObjetos
 
 Vista de los pokemon que equipan objetos
@@ -159,6 +193,7 @@ El resultado de la consulta seria:
 ![PokemonConObjetos](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/PokemonConObjetos.png)
 
 
+<a id="PokemonEvoluciona"></a>
 ## PokemonEvoluciona
 
 Vista de los pokemon que evolucionan con piedra
