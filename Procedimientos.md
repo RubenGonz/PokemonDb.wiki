@@ -2,7 +2,7 @@ Los procedimientos de la aplicación de PokemonDb tienes los siguientes apartado
 
 * Objeto del proyecto
 * Métodos y Herramientas Objetivo:
-*Requisitos iniciales
+* Requisitos iniciales
 * Alcance
 * Organización y gestión del proyecto
 * Planificación temporal Objetivo
