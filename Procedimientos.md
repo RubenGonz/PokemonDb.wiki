@@ -1,9 +1,1 @@
-Indice :
-
-Distribución :
-
-Objeto y alcance
-
-Referencias
-
-Desarrollo
+Los prodecimientos de la aplicacion de PokemonDb tienes los siquentes apartados: 
