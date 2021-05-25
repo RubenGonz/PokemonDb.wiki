@@ -29,7 +29,7 @@ visual estudio code (como ide )
 
 ### Alcance :   
 
-### Organización y gestión del proyecto
+### Organización y gestión del proyecto:
 
 la organización y  la gestión del proyecto va hacer de 4  2 que van a hacer el proyecto y  2 supervisores 
 las dos persona van a hacer  el proyecto :
