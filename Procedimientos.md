@@ -161,8 +161,8 @@ El resultado de la consulta seria:
 ![MovimientoConEstado](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/MovimientoConEstado.png)
 
 
-<a id="EntrenadoresCon8Medallas"></a>
-## EntrenadoresCon8Medallas
+<a id="EntrenadorCon8Medallas"></a>
+## EntrenadorCon8Medallas
 
 Vista de los entrenadores con todas las medallas
 
