@@ -10,7 +10,7 @@ Los procedimientos  y vista  de PokemonDb :
 </table>
 
 <a id="Procedimiento"></a>
-Procedimientos : 
+### Procedimientos : 
  
 Procedimiento que enseña todo de un pokemon 
 ejemplo:
@@ -38,8 +38,11 @@ ejemplo:
 
 ![PokemonDeTipo](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/PokemonDeTipo.png)
 
+
+***
+
 <a id="Vista"></a>
-Vista: 
+### Vista: 
 
 Vista de los pokemon que son starters
 ejemplo:
