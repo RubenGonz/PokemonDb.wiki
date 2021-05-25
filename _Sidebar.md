@@ -3,7 +3,7 @@
 * [<img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/EnlaceAplicacion.png" width="12%"> Aplicación PokemonDb <img/>](https://github.com/RubenGonz/PokemonDb/wiki/La-App-de-Pok%C3%A9monDb)
   * [<img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/ManualInstalacion.png" width="10%"> Manual de Instalacion<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Manual-de-instalacion)
   * [<img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/ManualUsuario.png" width="10%">Manual del usuario<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Manual-del-Usuario)
-  * [<img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/EnlaceCasosDeUso.png" width="10%">Caso de uso <img/> ](https://github.com/RubenGonz/PokemonDb/wiki/Caso-de-uso)
+  * [<img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/EnlaceCasosDeUso.png" width="10%">Caso de uso <img/> ](https://github.com/RubenGonz/PokemonDb/wiki/Explicaci%C3%B3n-del-caso-de-uso)
 
 * [<img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/EnlaceBaseDeDatos.png" width="12%">Base de datos PokemonDb<img/>](https://github.com/RubenGonz/PokemonDb/wiki/PokemonDb-base-de-datos)
   * [<img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/EnlaceEspecificaciones.png" width="10%">Hoja de especificaciones<img/>](https://github.com/RubenGonz/PokemonDb/wiki/Hoja-de-especificaciones)
