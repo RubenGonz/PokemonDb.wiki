@@ -1,24 +1,38 @@
-Los procedimientos  y vista  de PokemonDb : 
+#Los procedimientos y vistas de PokemonDb : 
 
 <table>
 <thead>
   <tr>
-    <th><a href="#Procedimiento">Procedimiento </th>
-    <th><a href="#Vista">Vista</th>
+    <th colspan="2">Tenemos:</th>
   </tr>
 </thead>
+<tbody>
+  <tr>
+    <td><a href="#Procedimiento">Procedimiento </td>
+    <td><a href="#Vista">Vista</td>
+  </tr>
+</tbody>
 </table>
 
 <a id="Procedimiento"></a>
-### Procedimientos : 
- 
-Procedimiento que enseña todo de un pokemon
-te enseña  todo de un pokemon como numeroPokedex , Nombre , Peso , Altura , Especie , habilidad , Categoria , Ps , Ataque , Defensa  ,Ataque_Especial, Defensa_Especial ,Velocidad 
-ejemplo:
+# Procedimientos : 
 
-Call InformacionPokemon("  ");  lo que va entre comillas es el nombre de pokemon 
+## InformacionPokemon
+
+Procedimiento que enseña todo de un pokemon al pasarle el nombre del pokemon:
+
+Enseña su numeroPokedex, el nombre, su peso , su altura , la especie , la habilidad principal, la categoria a la que pertenece, la vida, su ataque fisico, su defensa fisica, el ataque especial, la defensa especial y su velocidad. 
+
+Por ejemplo al escribir:
+
+Call InformacionPokemon("Dragonite");
+
+El resultado de la consulta seria:
 
 ![InformacionPokemon](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/InformacionPokemon.png)
+
+
+## MovimientosDePokemon
 
 Procedimiento que muestra los movimientos de un pokemon 
 te enseña los movimientos  de un pokemon 
