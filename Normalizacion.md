@@ -1,5 +1,6 @@
 ## Aqui veremos las tablas creadas debido a las reglas de la normalización.
 
+<div align="center">
 <table>
 <thead>
   <tr>
@@ -48,6 +49,7 @@
   </tr>
 </tbody>
 </table>
+</div>
 
 <a id="Pokemon"></a>
 ### Pokemon
