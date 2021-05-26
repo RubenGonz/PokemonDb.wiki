@@ -40,7 +40,7 @@
 <a id="PokemonTieneCaracteristicas"></a>
 ### Pokemon tiene caracteristicas
 
-<div align="center"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonTieneCaracteristicas.png"></div>
+![Pokemon tiene caracteristicas](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonTieneCaracteristicas.png)
 
 Tenemos una relacion 1:1 
 
