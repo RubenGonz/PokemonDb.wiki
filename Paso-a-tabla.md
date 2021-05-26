@@ -34,12 +34,12 @@
   </tr>
 </tbody>
 </table>
-
+</div>
 
 <a id="PokemonTieneCaracteristicas"></a>
 ### Pokemon tiene caracteristicas
 
-![Pokemon tiene caracteristicas](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonTieneCaracteristicas.png)
+<div align="center"><img src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Relaciones/PokemonTieneCaracteristicas.png"></div>
 
 Tenemos una relacion 1:1 
 
