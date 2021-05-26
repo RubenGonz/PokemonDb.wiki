@@ -1,5 +1,6 @@
 ## Aqui veremos las nuevas entidades que se crean debido a las reglas del paso a tabla.
 
+<div align="center">
 <table>
 <thead>
   <tr>
