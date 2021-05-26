@@ -1,5 +1,6 @@
 ## Aqui veremos las entidades principales con sus atributos
 
+<div align="center">
 <table>
 <thead>
   <tr>
@@ -33,6 +34,7 @@
   </tr>
 </tbody>
 </table>
+</div>
 
 <a id="Pokemon"></a>
 ## Pokémon 
