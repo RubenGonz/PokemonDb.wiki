@@ -26,11 +26,11 @@
     <td><a href="#MaquinaContieneMovimiento">Maquina contiene movimiento</a></td>
   </tr>
   <tr>
-    <td colspan="2"><a href="#IsaObjeto">Isa Objeto</a></td>
-    <td colspan="2"><a href="#IsaEntrenador">Isa Entrenador</a></td>
+    <th colspan="2"><a href="#IsaObjeto">Isa Objeto</a></th>
+    <th colspan="2"><a href="#IsaEntrenador">Isa Entrenador</a></th>
   </tr>
   <tr>
-    <td colspan="4"><a href="#ResultadoFinal">Resultado final</a></td>
+    <th colspan="4"><a href="#ResultadoFinal">Resultado final</a></th>
   </tr>
 </tbody>
 </table>
