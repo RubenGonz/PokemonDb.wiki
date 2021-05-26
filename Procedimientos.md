@@ -5,38 +5,26 @@
   <tr>
     <th rowspan="5"><a href="#Procedimiento">Procedimientos</a></th>
     <td><a href="#InformacionPokemon">InformacionPokemon</a></td>
-  </tr>
-  <tr>
-    <td><a href="#MovimientosDePokemon">MovimientosDePokemon</a></td>
-  </tr>
-  <tr>
-    <td><a href="#EvolucionDePokemon">EvolucionDePokemon</a></td>
-  </tr>
-  <tr>
-    <td><a href="#PokemonsDeEntrenador">PokemonsDeEntrenador</a></td>
-  </tr>
-  <tr>
-    <td><a href="#PokemonDeTipo">PokemonDeTipo</a></td>
-  </tr>
-</thead>
-<tbody>
-  <tr>
     <th rowspan="5"><a href="#Vista">Vistas</a></th>
     <td><a href="#PokemonStarters">PokemonStarters</a></td>
   </tr>
   <tr>
+    <td><a href="#MovimientosDePokemon">MovimientosDePokemon</a></td>
     <td><a href="#MovimientoConEstado">MovimientosConEstado</a></td>
   </tr>
   <tr>
+    <td><a href="#EvolucionDePokemon">EvolucionDePokemon</a></td>
     <td><a href="#EntrenadorCon8Medallas">EntrenadorCon8Medallas</a></td>
   </tr>
   <tr>
+    <td><a href="#PokemonsDeEntrenador">PokemonsDeEntrenador</a></td>
     <td><a href="#PokemonConObjetos">PokemonConObjetos</a></td>
   </tr>
   <tr>
+    <td><a href="#PokemonDeTipo">PokemonDeTipo</a></td>
     <td><a href="#PokemonEvoluciona">PokemonEvoluciona</a></td>
   </tr>
-</tbody>
+</thead>
 </table>
 
 
