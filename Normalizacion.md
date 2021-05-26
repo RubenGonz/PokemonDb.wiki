@@ -45,7 +45,7 @@
     <td></td>
   </tr>
   <tr>
-    <td colspan="4"><a href="#ResultadoFinal">Resultado final</a></td>
+    <th colspan="4"><a href="#ResultadoFinal">Resultado final</a></th>
   </tr>
 </tbody>
 </table>
