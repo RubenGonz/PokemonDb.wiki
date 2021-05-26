@@ -1,5 +1,6 @@
 ## Aqui veremos las relaciones que hay en el modelo relacional
 
+<div align="center">
 <table>
 <thead>
   <tr>
@@ -34,7 +35,7 @@
   </tr>
 </tbody>
 </table>
-
+</div>
 
 <a id="PokemonTieneCaracteristicas"></a>
 ### Pokemon tiene caracteristicas
