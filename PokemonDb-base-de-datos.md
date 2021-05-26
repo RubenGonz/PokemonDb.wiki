@@ -20,8 +20,8 @@ El objetivo de crear base de datos es poder extraer información con resultados 
          </td>
     </tr>
     <tr>
-        <td> <a href="https://github.com/RubenGonz/PokemonDb/wiki/Hoja-de-especificaciones">Hoja de especificaciones</a> </td>
-        <td> <a href="https://github.com/RubenGonz/PokemonDb/wiki/Estructura-de-la-base-de-datos">Estructura de la base de datos</a> </td>
-        <td> <a href="https://github.com/RubenGonz/PokemonDb/wiki/Procedimientos">Explicación de los procedimientos</a> </td>
+        <th> <a href="https://github.com/RubenGonz/PokemonDb/wiki/Hoja-de-especificaciones">Hoja de especificaciones</a> </th>
+        <th> <a href="https://github.com/RubenGonz/PokemonDb/wiki/Estructura-de-la-base-de-datos">Estructura de la base de datos</a> </th>
+        <th> <a href="https://github.com/RubenGonz/PokemonDb/wiki/Procedimientos">Explicación de los procedimientos</a> </th>
     </tr>
 </table>
