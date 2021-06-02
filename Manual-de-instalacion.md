@@ -89,5 +89,14 @@ acceder a la página web y para poder realizar sus compras.
 
  ### [Descargar PokemonDb](https://drive.google.com/file/d/17xxjRkus36oG_6Ysku2PfVXFijJQv47U/view?usp=sharing)
  
+### Windows  
 
+`cd java -jar PokemonApp-1.0-SNAPSHOT.jar`
 
+### Linux
+
+`cd java -jar PokemonApp-1.0-SNAPSHOT.jar`
+
+### Mac
+
+`cd java -jar PokemonApp-1.0-SNAPSHOT.jar`
