@@ -17,6 +17,7 @@ Los requisitos mínimos de hardware serían los siguientes:
 
 > Al menos 2 GB de memoria RAM
 
+
 **Para que funcione el programa y la base de datos previamente necesitamos tener instalado una**
 **serie de recursos:**
 
