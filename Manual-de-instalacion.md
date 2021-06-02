@@ -87,7 +87,7 @@ cuando se compila el programa y se nos cargará la base de datos automáticament
 También se necesitará que el cliente tenga como único requisito una conexión a Internet para poder
 acceder a la página web y para poder realizar sus compras.
 
- ### [Descargar PokemonDb](nodisponible)
- _Actualmente no disponible_
+ ### [Descargar PokemonDb](https://drive.google.com/file/d/1X5UtnmM2NvYjGAU_VAob3izv7DGeOF4L/view?usp=sharing)
+ 
 
 
