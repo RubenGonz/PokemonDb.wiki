@@ -266,7 +266,7 @@ Como se ve en la imagen hay 5 opciones al elegir :
 
 <table>
 <tbody>
-<tr><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20movimiento%20por%20su%20nombre%20.png"/>
+<tr>
 <td>Buscar Movimiento por su nombre</td>
 <td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20movimiento%20por%20su%20nombre%20.png"/></td>
 </tr>
@@ -302,8 +302,7 @@ Como se ve en la imagen hay 5 opciones al elegir :
   </tr>
   <tr>
     <td>1 </td>
-    <td><a href="#Eliminar">Insertar</td>
-    
+    <td><a href="#Insertar">Insertar</td>
   </tr>
 <tr>
     <td>2 </td>
@@ -356,6 +355,27 @@ Como se ve en la imagen hay 5 opciones al elegir :
 </tbody>
 </table>
 
+<table>
+<tbody>
+<tr>
+<td>Insertar por pokemon</td>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/insertar%20pokemon.png"/></td>
+</tr>
+<tr>
+<td>Insertar por entrenador</td>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/insertar%20entrenador.png"/></td>
+</tr>
+<tr>
+<td>Insertar por objecto</td>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/insertar%20objecto.png"/></td>
+</tr>
+<tr>
+<td>Insertar por movimiento</td>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/insertar%20movimiento.png"/></td>
+</tr>
+</tbody>
+</table>
+
 <a id="Eliminar"></a>
 #### Eliminar :
 <table>
@@ -385,6 +405,27 @@ Como se ve en la imagen hay 5 opciones al elegir :
     <td>0 </td>
     <td>Salir</td>
   </tr>
+</tbody>
+</table>
+
+<table>
+<tbody>
+<tr>
+<td>Eliminar por pokemon</td>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/eliminar%20pokemon.png"/></td>
+</tr>
+<tr>
+<td>Eliminar por entrenador</td>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/eliminar%20entrenador%20.png"/></td>
+</tr>
+<tr>
+<td>Eliminar por objecto</td>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/eliminar%20objecto.png"/></td>
+</tr>
+<tr>
+<td>Eliminar por movimiento</td>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/eliminar%20movimiento.png"/></td>
+</tr>
 </tbody>
 </table>
 
