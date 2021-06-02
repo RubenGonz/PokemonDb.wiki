@@ -65,6 +65,17 @@ Para la instalación de java en mac debemos dirigirnos a la pagina oficial de Ja
 
 [Descargar Java jdk](https://www.oracle.com/es/java/technologies/javase/javase-jdk8-downloads.html)
 
+1. Descargue el archivo  
+2. Haga doble clic en el archivo .dmg para iniciarlo
+3. Haga doble clic en el icono de paquete para iniciar el asistente de instalación
+
+  ![java en mac](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/java%20en%20mac%20inicio.png)
+
+4.El asistente de instalación muestra la pantalla de bienvenida de instalación de Java. Haga clic en Siguiente 
+5. Una vez finalizada la instalación, aparece una pantalla de confirmación. Haga clic en Cerrar para terminar el proceso de instalación.
+
+![java en mac](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/java%20en%20mac%20fin.png)
+
 
 
 ### **Ejecución**
