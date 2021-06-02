@@ -23,7 +23,10 @@ Los requisitos mínimos de hardware serían los siguientes:
 
 ### Windows 
 Para la instalación de java en Windows debemos dirigirnos a la pagina oficial de Java y descargar la versión de java que queramos y nos sirva para el programa.
- [Descargar Java](https://www.java.com/es/download/ie_manual.jsp)
+
+[Descargar Java jre](https://www.java.com/es/download/ie_manual.jsp)
+
+[Descargar Java jdk](https://www.oracle.com/es/java/technologies/javase/javase-jdk8-downloads.html)
 
 Una vez descargado esto ejecutaremos el archivo descargado y permitimos que haga cambios en nuestro PC y le damos al botón de instalar. 
 Para commprobarla abriremos una cmd y ejecutaremos el siguiente comando:
@@ -38,21 +41,18 @@ Para la instalación de java en Linux debemos abrir una terminal y poner los sig
 
 `sudo apt-update`
 
-![update](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/linux.png)
-
 para que se actualizen los repositorios
 
 `sudo apt-get install default-jdk`
 
-![jdk](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/jdk.png)
-
 `sudo apt-get install default-jre`
  
-![sudo default](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/linux1.png)
 
 Para comprobar que tenemos instalado Java en nuestro sistema solo debemos de ejecutar:
 
 `java --version`
+
+El cual nos devolverá una respuesta con nuestra versión de java instalada.
 
 ![-version](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/java%20linux.png)
 
@@ -60,7 +60,10 @@ Para comprobar que tenemos instalado Java en nuestro sistema solo debemos de eje
 ### Mac 
 
 Para la instalación de java en mac debemos dirigirnos a la pagina oficial de Java y descargar la versión de java que queramos y nos sirva para el programa. 
-[Descargar Java](https://www.java.com/es/download/ie_manual.jsp)
+
+[Descargar Java jre](https://www.java.com/es/download/ie_manual.jsp)
+
+[Descargar Java jdk](https://www.oracle.com/es/java/technologies/javase/javase-jdk8-downloads.html)
 
 
 
