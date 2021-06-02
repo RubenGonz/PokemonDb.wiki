@@ -98,75 +98,35 @@ Como se ve en la imagen hay 5 opciones al elegir :
   </tr>
 </tbody>
 </table>
-
-
 <table>
 <tbody>
 <tr>
-<td>Buscar Un pokemon por su numero en la pokedex : </td>
-</tr>
-<tr>
+<td>Buscar Un pokemon por su numero en la pokedex :</td>
 <td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20pokemon%20numero%20%20pokedex.png"/></td>
 </tr>
-</tbody>
-</table>
-
-
-<table>
-<tbody>
 <tr>
-<td>Buscar Un pokemon por su nombre : </td>
-</tr>
-<tr>
+<td>Buscar Un pokemon por su nombre :</td>
 <td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20pokemon%20por%20nombre.png"/></td>
 </tr>
-</tbody>
-</table>
-
-<table>
-<tbody>
 <tr>
-<td>Buscar Pokemons por su tipo : </td>
-</tr>
-<tr>
+<td>Buscar Pokemons por su tipo :</td>
 <td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20pokemon%20por%20su%20tipo.png"/></td>
 </tr>
-</tbody>
-</table>
-
-
-<table>
-<tbody>
 <tr>
-<td> Buscar Los pokemon de un entrenador : </td>
-</tr>
-<tr>
+<td>Buscar Los pokemon de un entrenador :</td>
 <td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20%20pokemon%20por%20su%20entrenador.png"/></td>
 </tr>
-</tbody>
-</table>
-
-<table>
-<tbody>
 <tr>
-<td> Buscar Pokemons que tienen un movimiento : </td>
-</tr>
-<tr>
+<td>Buscar Pokemons que tienen un movimiento :</td>
 <td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20pokemon%20por%20su%20movimiento%20.png"/></td>
 </tr>
-</tbody>
-</table>
-
-<table>
-<tbody>
 <tr>
-<td> Buscar Los pokemon que tiene un entrenador : </td>
-</tr>
-<tr>
+<td>Buscar Los pokemon que tiene un entrenador :</td>
 <td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20pokemon%20que%20tiene%20un%20entrenador%20.png"/></td>
 </tr>
 </tbody>
 </table>
+
 
 <a id="Buscar entrenador"></a>
 #### Buscar entrenador : 
@@ -201,48 +161,22 @@ Como se ve en la imagen hay 5 opciones al elegir :
 </tbody>
 </table>
 
-
 <table>
 <tbody>
 <tr>
-<td>Buscar Un entrenador por nombre : </td>
-</tr>
-<tr>
+<td>Buscar Un entrenador por nombre</td>
 <td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20entrenador%20por%20su%20nombre%20.png"/></td>
 </tr>
-</tbody>
-</table>
-
-
-<table>
-<tbody>
 <tr>
 <td>Buscar Un entrenador por sus pokemons : </td>
-</tr>
-<tr>
 <td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20entrenador%20por%20su%20pokemon.png"/></td>
 </tr>
-</tbody>
-</table>
-
-<table>
-<tbody>
 <tr>
-<td>Buscar Un entrenador por la cantidad de medallas que tiene </td>
-</tr>
-<tr>
+<td>Buscar Un entrenador por la cantidad de medallas que tiene :</td>
 <td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20entrenador%20por%20la%20cantidad%20de%20medallas%20que%20tiene%20.png"/></td>
 </tr>
-</tbody>
-</table>
-
-
-<table>
-<tbody>
 <tr>
-<td> Buscar Los objectos que tiene un entrenador </td>
-</tr>
-<tr>
+<td>Buscar Los objectos que tiene un entrenador </td>
 <td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20los%20objecto%20que%20tiene%20un%20entrenador%20.png"/></td>
 </tr>
 </tbody>
@@ -274,6 +208,42 @@ Como se ve en la imagen hay 5 opciones al elegir :
     <td>0 </td>
     <td>Salir</td>
   </tr>
+</tbody>
+</table>
+
+
+<table>
+<tbody>
+<tr>
+<td>Buscar Un objeto por su nombre : </td>
+</tr>
+<tr>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20pokemon%20por%20nombre.png"/></td>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<tbody>
+<tr>
+<td>Buscar Objetos por el modo de obtencion : </td>
+</tr>
+<tr>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20pokemon%20por%20nombre.png"/></td>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<tbody>
+<tr>
+<td>Buscar Una maquina por el movimiento que tiene : </td>
+</tr>
+<tr>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20pokemon%20por%20nombre.png"/></td>
+</tr>
 </tbody>
 </table>
 
