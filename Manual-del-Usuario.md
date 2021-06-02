@@ -36,32 +36,26 @@ Como se ve en la imagen hay 5 opciones al elegir :
     <td rowspan="6"><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/MenuUsuario.png"/></td>
     <td>Tecla</td>
     <td>Modo Busqueda</td>
-    <td>Descripcion</td>
   </tr>
   <tr>
     <td>1 </td><a id="Buscar pokemon"></a>
     <td>Buscar Un pokemon por su numero en la pokedex</td>
-    <td></td>
   </tr>
 <tr>
     <td>2 </td>
     <td>Buscar por entrenador</td>
-    <td></td>
   </tr>
 <tr>
     <td>3 </td>
     <td>Buscar  por objeto</td>
-   <td></td>
   </tr>
 <tr>
     <td>4 </td>
     <td>Buscar por movimiento</td>
-    <td></td>
   </tr>
 <tr>
     <td>0 </td>
     <td>Salir</td>
-    <td></td>
   </tr>
 </tbody>
 </table>
@@ -105,6 +99,75 @@ Como se ve en la imagen hay 5 opciones al elegir :
 </tbody>
 </table>
 
+
+<table>
+<tbody>
+<tr>
+<td>Buscar Un pokemon por su numero en la pokedex : </td>
+</tr>
+<tr>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20pokemon%20numero%20%20pokedex.png"/></td>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<tbody>
+<tr>
+<td>Buscar Un pokemon por su nombre : </td>
+</tr>
+<tr>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20pokemon%20por%20nombre.png"/></td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<tbody>
+<tr>
+<td>Buscar Pokemons por su tipo : </td>
+</tr>
+<tr>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20pokemon%20por%20su%20tipo.png"/></td>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<tbody>
+<tr>
+<td> Buscar Los pokemon de un entrenador : </td>
+</tr>
+<tr>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20%20pokemon%20por%20su%20entrenador.png"/></td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<tbody>
+<tr>
+<td> Buscar Pokemons que tienen un movimiento : </td>
+</tr>
+<tr>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20pokemon%20por%20su%20movimiento%20.png"/></td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<tbody>
+<tr>
+<td> Buscar Los pokemon que tiene un entrenador : </td>
+</tr>
+<tr>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20pokemon%20que%20tiene%20un%20entrenador%20.png"/></td>
+</tr>
+</tbody>
+</table>
+
 <a id="Buscar entrenador"></a>
 #### Buscar entrenador : 
 
@@ -135,6 +198,53 @@ Como se ve en la imagen hay 5 opciones al elegir :
     <td>0 </td>
     <td>Salir</td>
   </tr>
+</tbody>
+</table>
+
+
+<table>
+<tbody>
+<tr>
+<td>Buscar Un entrenador por nombre : </td>
+</tr>
+<tr>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20entrenador%20por%20su%20nombre%20.png"/></td>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<tbody>
+<tr>
+<td>Buscar Un entrenador por sus pokemons : </td>
+</tr>
+<tr>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20entrenador%20por%20su%20pokemon.png"/></td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<tbody>
+<tr>
+<td>Buscar Un entrenador por la cantidad de medallas que tiene </td>
+</tr>
+<tr>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20entrenador%20por%20la%20cantidad%20de%20medallas%20que%20tiene%20.png"/></td>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<tbody>
+<tr>
+<td> Buscar Los objectos que tiene un entrenador </td>
+</tr>
+<tr>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20los%20objecto%20que%20tiene%20un%20entrenador%20.png"/></td>
+</tr>
 </tbody>
 </table>
 
