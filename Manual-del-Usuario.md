@@ -461,5 +461,26 @@ Como se ve en la imagen hay 5 opciones al elegir :
 </tbody>
 </table>
 
+<table>
+<tbody>
+<tr>
+<td>Modificar por pokemon</td>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/modificar%20movimiento.png"/></td>
+</tr>
+<tr>
+<td>Modificar por entrenador</td>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/modificar%20objeto.png"/></td>
+</tr>
+<tr>
+<td>Modificar por objecto</td>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/modificar%20entrenador.png"/></td>
+</tr>
+<tr>
+<td>Modificar por movimiento</td>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/modificar%20pokemon.png"/></td>
+</tr>
+</tbody>
+</table>
+
 
 
