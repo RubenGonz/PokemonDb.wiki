@@ -211,41 +211,25 @@ Como se ve en la imagen hay 5 opciones al elegir :
 </tbody>
 </table>
 
-
 <table>
 <tbody>
 <tr>
-<td>Buscar Un objeto por su nombre : </td>
-</tr>
-<tr>
+<td>Buscar Un objeto por su nombre :</td>
 <td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20pokemon%20por%20nombre.png"/></td>
 </tr>
-</tbody>
-</table>
-
-
-<table>
-<tbody>
 <tr>
-<td>Buscar Objetos por el modo de obtencion : </td>
-</tr>
-<tr>
+<td>Buscar Objetos por el modo de obtencion :</td>
 <td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20pokemon%20por%20nombre.png"/></td>
 </tr>
-</tbody>
-</table>
-
-
-<table>
-<tbody>
 <tr>
 <td>Buscar Una maquina por el movimiento que tiene : </td>
-</tr>
-<tr>
 <td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20pokemon%20por%20nombre.png"/></td>
 </tr>
 </tbody>
 </table>
+
+
+
 
 
 <a id="Buscar movimiento"></a>
@@ -280,6 +264,26 @@ Como se ve en la imagen hay 5 opciones al elegir :
 </tbody>
 </table>
 
+<table>
+<tbody>
+<tr>
+<td>Buscar Movimiento por su nombre</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>Buscar Los movimientos que tiene un pokemon</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>Buscar Los movimientos por el estado que procova</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>Buscar Los moviminetos por su categoria</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
 
 ***
 <a id="Admin"></a>
@@ -294,27 +298,27 @@ Como se ve en la imagen hay 5 opciones al elegir :
     <td rowspan="6"><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/MenuAdmin.png"/></td>
     <td>Tecla</td>
     <td>Modo Busqueda</td>
-    <td>Descripcion</td>
+
   </tr>
   <tr>
     <td>1 </td>
     <td><a href="#Eliminar">Insertar</td>
-    <td></td>
+    
   </tr>
 <tr>
     <td>2 </td>
     <td><a href="#Eliminar">Eliminar</td>
-    <td></td>
+    
   </tr>
 <tr>
     <td>3 </td>
     <td><a href="#Modificar">Modificar</td>
-    <td></td>
+    
   </tr>
 <tr>
     <td>0 </td>
     <td>Salir</td>
-    <td></td>
+    
   </tr>
 </tbody>
 </table>
