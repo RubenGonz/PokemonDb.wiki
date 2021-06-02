@@ -280,7 +280,7 @@ Como se ve en la imagen hay 5 opciones al elegir :
 </tr>
 <tr>
 <td>Buscar Los moviminetos por su categoria</td>
-<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/Buscar%20Los%20moviminetos%20por%20su%20catego"/></td>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/Buscar%20Los%20moviminetos%20por%20su%20categoria.png"/></td>
 </tr>
 </tbody>
 </table>
