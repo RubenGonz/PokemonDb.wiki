@@ -21,15 +21,33 @@ Los requisitos mínimos de hardware serían los siguientes:
 **Para que funcione el programa y la base de datos previamente necesitamos tener instalado una**
 **serie de recursos:**
 
+### Windows 
+Para la instalación de java en Windows debemos dirigirnos a la pagina oficial de Java y descargar la versión de java que queramos y nos sirva para el programa.
+ [Descargar Java](https://www.java.com/es/download/ie_manual.jsp)
 
-* Java -> [Descargar Java](https://www.java.com/es/download/ie_manual.jsp)
+Una vez descargado esto ejecutaremos el archivo descargado y permitimos que haga cambios en nuestro PC y le damos al botón de instalar. 
+Para commprobarla abriremos una cmd y ejecutaremos el siguiente comando:
 
-* JDK 11.x -> [Descargar JDK](https://www.oracle.com/es/java/technologies/javase-downloads.html)
-Un servicio de base de datos, MySQL, SQL Lite, Oracle, etc.
+`java -version`
 
-  * Enlaces para descargar los servicios: [Descargar MySQL](https://www.mysql.com/downloads/), [Descargar SQL Lite](https://www.sqlite.org/download.html)..
+![java -version](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/java%20-version.png)
 
-* Maven -> [Descargar Maven](https://maven.apache.org/download.cgi)
+### Linux 
+
+Para la instalación de java en Linux debemos abrir una terminal y poner los siguientes comandos:
+
+`sudo apt-update`
+
+para que se actualizen los repositorios
+
+`sudo apt-get install default-jre`
+
+### Mac 
+
+Para la instalación de java en mac debemos dirigirnos a la pagina oficial de Java y descargar la versión de java que queramos y nos sirva para el programa. 
+[Descargar Java](https://www.java.com/es/download/ie_manual.jsp)
+
+
 
 ### **Ejecución**
 
