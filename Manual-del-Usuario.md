@@ -266,21 +266,21 @@ Como se ve en la imagen hay 5 opciones al elegir :
 
 <table>
 <tbody>
-<tr>
+<tr><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20movimiento%20por%20su%20nombre%20.png"/>
 <td>Buscar Movimiento por su nombre</td>
-<td>&nbsp;</td>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/buscar%20movimiento%20por%20su%20nombre%20.png"/></td>
 </tr>
 <tr>
 <td>Buscar Los movimientos que tiene un pokemon</td>
-<td>&nbsp;</td>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/Buscar%20Los%20movimientos%20que%20tiene%20un%20pokemon.png"/></td>
 </tr>
 <tr>
 <td>Buscar Los movimientos por el estado que procova</td>
-<td>&nbsp;</td>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/Buscar%20Los%20movimientos%20por%20el%20estado%20que%20procova.png"/></td>
 </tr>
 <tr>
 <td>Buscar Los moviminetos por su categoria</td>
-<td>&nbsp;</td>
+<td><img  src="https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/Buscar%20Los%20moviminetos%20por%20su%20catego"/></td>
 </tr>
 </tbody>
 </table>
