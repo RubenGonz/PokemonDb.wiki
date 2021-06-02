@@ -38,9 +38,24 @@ Para la instalación de java en Linux debemos abrir una terminal y poner los sig
 
 `sudo apt-update`
 
+![update](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/linux.png)
+
 para que se actualizen los repositorios
 
+`sudo apt-get install default-jdk`
+
+![jdk](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/jdk.png)
+
 `sudo apt-get install default-jre`
+ 
+![sudo default](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/linux1.png)
+
+Para comprobar que tenemos instalado Java en nuestro sistema solo debemos de ejecutar:
+
+`java --version`
+
+![-version](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/java%20linux.png)
+
 
 ### Mac 
 
