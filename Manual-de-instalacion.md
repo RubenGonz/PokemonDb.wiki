@@ -13,9 +13,9 @@ Los requisitos previos de software instalado para poder ejecutar el programa ser
 > Máquina Virtual Java  6.0  o superior
 
 Los requisitos mínimos de hardware serían los siguientes:
-> Procesador, al menos , Procesador Intel Core  i3-5005U
+> Procesador, al menos , Procesador Intel Core  i5-5005U
 
-> Al menos 2 GB de memoria RAM
+> Al menos 4 GB de memoria RAM
 
 
 **Para que funcione el programa y la base de datos previamente necesitamos tener instalado una**
