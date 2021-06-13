@@ -1,18 +1,40 @@
-## Bienvenido/a al espacio oficial  de  nuestro Manual de uso 
- 
-Para acceder a esta aplicación solo tendremos que dirigirnos a [PokemonDb](https://github.com/RubenGonz/PokemonDb) desde
-nuestro navegador web  para descargar pokemonDb y utilizarlo 
-> _Si no lo tiene instalado  dirigete a [PokemonDb intalaccion](https://github.com/RubenGonz/PokemonDb/wiki/Manual-de-instalacion)_
+## Bienvenido al espacio oficial del manual de usuario 
+
+Si no sabe como acceder a la aplicación debe leerse el [manual de instalaccion](https://github.com/RubenGonz/PokemonDb/wiki/Manual-de-instalacion)
+
+## El menu principal de la aplicación web será:
 
 
+![Imagen del menu principal](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/WebMenuPrincipal.png)
 
-Uso de la aplicacíon  
+Aquí le aparecerá una interfaz con contenido sobre la aplicación y varios enlaces a otras partes de la página web en la cabecera y los contribuidores en el footer.
 
+Para usar la aplicación tendrá que estar registrado o conocer la clave del administrador.
 
+Para registrarnos necesitaremos ir la parte superior derecha de la página y pulsar en Sign Up donde nos dirigirá a esta página:
 
-![imagen del menu principal](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/MenuPrincipal.png)
+![Imagen del menu del registro](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/WebSignUp.png)
 
-como se ve en la imagen hay tres opciones al elegir :
+Aquí tendremos que introducir obligatoriamente los 3 campos que nos indica y pulsar en el botón central.
+
+Lo siguiente sería loguearse en la página, puede usar el enlace de la cabecera que dice login. El aspecto de esta página es:
+
+![Imagen del menu del registro](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/WebLogin.png)
+
+Aquí le saldrán los dos posibles roles que puede tener un usuario que se definen como invitado donde solo se podrán realizar busquedas en la base de datos y administrador que modifica la información de la base de datos.
+
+La visión del invitado será:
+
+![Imagen del menu del invitado](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/WebInvitado.png)
+
+Aquí pulsando en cualquiera de las opciones te mostrará estos menu:
+
+La visión del administrador será:
+
+![Imagen del menu del administrador](https://github.com/RubenGonz/PokemonDb/blob/main/Imagenes/Wiki/WebAdministrador.png)
+
+Aquí tendrá que escribir la contraseña de administrador para poder acceder a las funciones de administrador.
+
 
 para poder elegir una  opcion pulse la tecla 1 para usuario , tecla 2 para admin y tecla 3 para salir
 
